@@ -55,9 +55,105 @@ const TEAM = { id: 'Tim EmasKuy', en: 'EmasKuy Team' };
 
 export const ARTICLES: Article[] = [
   {
-    slug: 'gold-rebounds-3650-from-15-month-low-antam-spread-narrows',
+    slug: 'gold-week-ahead-nfp-survey-split-3650',
     category: 'market',
     featured: true,
+    title: {
+      id: 'Emas Tutup Pekan di $3.650, Analis Terbelah Jelang Data Payrolls',
+      en: 'Gold Ends the Week at $3,650 as Analysts Split Ahead of Payrolls',
+    },
+    excerpt: {
+      id: 'Emas bergerak dari $3.426 ke sekitar $3.689 dalam sepekan dan menutup pekan di dekat $3.650. Survei Kitco terbelah, Fed hampir pasti menaikkan suku bunga pada Desember, dan data payrolls Jumat depan menjadi ujian berikutnya. Antam stagnan di Rp2.514.000, sementara Galeri24 dan UBS naik.',
+      en: 'Gold moved between $3,426 and about $3,689 this week and ended near $3,650. Kitco’s survey is split, a December Fed hike is near-certain, and next Friday’s payrolls report is the next test. Antam held at Rp2,514,000, while Galeri24 and UBS rose.',
+    },
+    sections: [
+      {
+        heading: { id: 'Pekan dengan Rentang Lebar', en: 'A Week with a Wide Range' },
+        paragraphs: [
+          {
+            id: 'Menurut Kitco, emas dibuka pekan ini di $3.532,80, sempat menyentuh $3.689,08 pada Senin, lalu jatuh ke $3.426,35 pada Rabu, level terendah sejak Agustus 2025. Pada Jumat, emas naik kembali dan menutup pekan di sedikit di atas $3.650. Jarak dari low ke high pekan ini sekitar $263, atau sekitar 7,7%.',
+            en: 'According to Kitco, gold opened the week at $3,532.80, touched $3,689.08 on Monday, then fell to $3,426.35 on Wednesday, the lowest since August 2025. On Friday, gold climbed back and ended the week just above $3,650. The gap from this week’s low to its high is about $263, or about 7.7%.',
+          },
+          {
+            id: 'Trading Economics mencatat emas naik 2,16% ke $3.644 pada Jumat, dan Journalarta mencatat penutupan $3.652 dengan rentang harian $3.558 sampai $3.685. Meski hijau di akhir pekan, emas masih turun 10,42% dalam sebulan menurut Trading Economics. Pasar tutup akhir pekan dan dibuka lagi Senin, 30 November, pukul 06.00 WIB.',
+            en: 'Trading Economics shows gold up 2.16% at $3,644 on Friday, and Journalarta records a $3,652 close with a daily range of $3,558 to $3,685. Despite the green finish, gold is still down 10.42% on the month, according to Trading Economics. The market is closed for the weekend and reopens Monday, November 30, at 6:00 a.m. WIB.',
+          },
+        ],
+      },
+      {
+        heading: { id: 'Analis Terbelah, Fed Tetap Hawkish', en: 'Analysts Split, the Fed Stays Hawkish' },
+        paragraphs: [
+          {
+            id: 'Survei mingguan Kitco menunjukkan 6 dari 15 analis Wall Street (40%) memperkirakan emas naik pekan depan, 5 (33%) memperkirakan turun, dan 4 (27%) memperkirakan datar. Di Main Street, 43% dari 159 responden memperkirakan turun dan 36% naik. Artinya, pantulan Jumat belum mengubah suasana pasar secara meyakinkan.',
+            en: 'Kitco’s weekly survey shows 6 of 15 Wall Street analysts (40%) expect gold to rise next week, 5 (33%) expect a decline and 4 (27%) expect it to trade sideways. On Main Street, 43% of 159 respondents expect a decline and 36% a rise. In other words, Friday’s bounce has not convincingly changed the market mood.',
+          },
+          {
+            id: 'Latar belakangnya tetap ketat. Jefferies, dikutip Kitco, menyebut peluang kenaikan suku bunga Fed 25 bps pada Desember sekitar 97%. Trading Economics mencatat yield 10 tahun AS di dekat 4,94% dan dolar dekat level tertinggi 22 bulan, dengan pasar memperkirakan kenaikan lagi pada awal 2027. Suku bunga yang naik menambah biaya peluang memegang emas.',
+            en: 'The backdrop stays tight. Jefferies, quoted by Kitco, puts the odds of a 25 bp Fed hike in December at about 97%. Trading Economics shows the US 10-year yield near 4.94% and the dollar close to a 22-month high, with markets expecting another hike in early 2027. Rising rates add to the opportunity cost of holding gold.',
+          },
+        ],
+      },
+      {
+        heading: { id: 'Level dan Agenda Pekan Depan', en: 'Levels and Next Week’s Calendar' },
+        paragraphs: [
+          {
+            id: 'Marc Chandler dari Bannockburn melihat resistance terdekat di $3.700–$3.705. Jesse Colombo menilai zona $3.900–$4.100 yang dulu menjadi support kini berubah menjadi resistance, dengan zona support di $3.200–$3.500. Di sisi bearish, Alex Kuptsikevich dari FxPro memperkirakan tren turun bisa berlanjut ke arah $3.300.',
+            en: 'Bannockburn’s Marc Chandler sees nearest resistance at $3,700–$3,705. Jesse Colombo says the $3,900–$4,100 zone that used to be support has turned into resistance, with a support zone at $3,200–$3,500. On the bearish side, FxPro’s Alex Kuptsikevich expects the downtrend could extend toward $3,300.',
+          },
+          {
+            id: 'Agenda data AS pekan depan padat: ISM manufaktur dan JOLTS pada Selasa, ADP pada Rabu, klaim pengangguran dan ISM jasa pada Kamis, lalu nonfarm payrolls November dan sentimen awal UMich Desember pada Jumat. Data kerja yang kuat bisa memperkuat ekspektasi kenaikan suku bunga lanjutan pada Januari.',
+            en: 'Next week’s US data calendar is busy: ISM manufacturing and JOLTS on Tuesday, ADP on Wednesday, jobless claims and ISM services on Thursday, then November nonfarm payrolls and the preliminary December UMich sentiment on Friday. Strong jobs data could reinforce expectations of a further hike in January.',
+          },
+        ],
+      },
+      {
+        heading: { id: 'Antam Stagnan, Galeri24 dan UBS Naik', en: 'Antam Holds, Galeri24 and UBS Rise' },
+        paragraphs: [
+          {
+            id: 'Menurut Logam Mulia yang dikutip Liputan6, Antam 1 gram stagnan di Rp2.514.000 pada Minggu, dan buyback tetap Rp2.171.000 per gram. Spread tetap Rp343.000, atau sekitar 13,6% dari harga jual. Artinya, harga Antam belum ikut bergerak setelah pantulan emas dunia pada Jumat.',
+            en: 'According to Logam Mulia as quoted by Liputan6, Antam’s 1-gram bar held at Rp2,514,000 on Sunday, and buyback stayed at Rp2,171,000 per gram. The spread remains Rp343,000, or about 13.6% of the selling price. In other words, Antam’s price has not moved after Friday’s rebound in world gold.',
+          },
+          {
+            id: 'Galeri24 naik ke Rp2.372.000 dari Rp2.356.000, dengan buyback Rp2.233.000, sehingga spread-nya Rp139.000 atau sekitar 5,9%. UBS naik ke Rp2.395.000 dari Rp2.378.000, dengan buyback Rp2.208.000, spread sekitar 7,8%. Galeri24 kini Rp142.000 lebih murah dari Antam dan buyback-nya Rp62.000 lebih tinggi, tetapi buyback itu berlaku di Pegadaian/Galeri24, bukan di butik Antam.',
+            en: 'Galeri24 rose to Rp2,372,000 from Rp2,356,000, with a Rp2,233,000 buyback, a spread of Rp139,000, or about 5.9%. UBS rose to Rp2,395,000 from Rp2,378,000, with a Rp2,208,000 buyback, a spread of about 7.8%. Galeri24 is now Rp142,000 cheaper than Antam and its buyback is Rp62,000 higher, but that buyback applies at Pegadaian/Galeri24, not at Antam boutiques.',
+          },
+        ],
+      },
+      {
+        heading: { id: 'Playbook: Tunggu Payrolls, Jangan Kejar Pantulan', en: 'Playbook: Wait for Payrolls, Don’t Chase the Bounce' },
+        paragraphs: [
+          {
+            id: 'Skenario pertama: data AS yang lebih lemah dan Fed yang memberi sinyal jeda membuat emas menembus $3.705 dan menguji zona $3.900. Skenario kedua: payrolls yang kuat menghidupkan lagi ekspektasi kenaikan Januari dan menarik emas kembali ke $3.426. Pasar belum memilih arah, dan survei yang terbelah mencerminkan itu.',
+            en: 'Scenario one: softer US data and a Fed that signals a pause push gold through $3,705 and toward the $3,900 zone. Scenario two: strong payrolls revive expectations of a January hike and pull gold back toward $3,426. The market has not chosen a direction yet, and the split survey reflects that.',
+          },
+          {
+            id: 'Bagi yang ingin menambah, cicilan rutin (DCA) mengurangi risiko membeli tepat sebelum data besar, dan perbedaan spread antar merek layak dibandingkan sesuai horizon Anda. Artikel ini analisis edukatif, bukan nasihat keuangan personal. Sesuaikan keputusan dengan tujuan dan profil risiko Anda.',
+            en: 'For those looking to add, regular instalments (DCA) reduce the risk of buying just before a big data release, and the spread differences between brands are worth comparing for your horizon. This article is educational analysis, not personal financial advice. Match decisions to your own goals and risk profile.',
+          },
+        ],
+      },
+    ],
+    pullQuote: {
+      id: 'Rentang $263 dalam sepekan, dan pasar masih menunggu payrolls untuk memilih arah.',
+      en: 'A $263 range in one week, and the market is still waiting for payrolls to choose a direction.',
+    },
+    callout: 'rates',
+    image: withBase('/article-gold-week-ahead-nfp.png'),
+    publishedAt: Date.parse('2026-11-29T03:15:00Z'),
+    readMinutes: 5,
+    author: TEAM,
+    sources: [
+      { title: 'Kitco: Wall Street’s bullish bets tick higher after gold bounces back above $3,600, Main Street maintains bearish bias with payrolls on deck', url: 'https://www.kitco.com/news/article/2026-11-27/wall-streets-bullish-bets-tick-higher-after-gold-bounces-back-above-3600' },
+      { title: 'Kitco: Gold and silver bounce from 15-month lows, but Fed risks loom large', url: 'https://www.kitco.com/news/article/2026-11-27/gold-and-silver-bounce-15-month-lows-fed-risks-loom-large' },
+      { title: 'Trading Economics: Gold Trims Gains as Dollar Strength Weighs', url: 'https://tradingeconomics.com/commodity/gold' },
+      { title: 'Journalarta: Harga Emas Dunia Hari Ini Sabtu 28 November 2026: US$3.652 per Ons', url: 'https://journalarta.com/news/2026/11/28/harga-emas-dunia-hari-ini-sabtu-28-november-2026-us3652/' },
+      { title: 'Liputan6: Cek Harga Terbaru Emas Antam Hari Ini 29 November 2026', url: 'https://www.liputan6.com/bisnis/read/8344603/cek-harga-terbaru-emas-antam-hari-ini-29-november-2026' },
+      { title: 'Galeri 24: Harga emas hari ini', url: 'https://galeri24.co.id/harga-emas/' },
+    ],
+  },
+  {
+    slug: 'gold-rebounds-3650-from-15-month-low-antam-spread-narrows',
+    category: 'market',
     title: {
       id: 'Emas Memantul ke $3.650 dari Level Terendah 15 Bulan, Spread Antam Menyempit ke 13,6%',
       en: 'Gold Rebounds to $3,650 from a 15-Month Low as Antam’s Spread Narrows to 13.6%',

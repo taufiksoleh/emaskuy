@@ -1,30 +1,49 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T10:10:00+07:00",
+  "generatedAt": "2026-11-29T10:10:00+07:00",
   "sentiment": "neutral",
   "bullets": [
     {
-      "id": "Emas memantul tajam pada Jumat: Trading Economics mencatat emas naik 2,16% ke $3.644, sementara Journalarta mencatat penutupan $3.652 dengan rentang harian $3.558–$3.686. Pantulan ini datang setelah emas menyentuh level terendah 15 bulan di dekat $3.427 awal pekan. Short covering menjelang libur AS dan membaiknya permintaan fisik di China dan India ikut mendorong kenaikan.",
-      "en": "Gold bounced sharply on Friday: Trading Economics shows gold up 2.16% at $3,644, while Journalarta records a $3,652 close with a $3,558–$3,686 daily range. The bounce came after gold touched a 15-month low near $3,427 earlier in the week. Short covering ahead of the US holiday and improving physical demand in China and India helped drive the gain."
+      "id": "Emas menutup pekan di dekat $3.650 setelah rentang lebar: Kitco mencatat low $3.426 pada Rabu, level terendah sejak Agustus 2025, lalu pantulan hingga sekitar $3.685–$3.689. Trading Economics mencatat emas naik 2,16% ke $3.644 pada Jumat, tetapi masih turun 10,42% dalam sebulan dan jauh di bawah rekor $5.608 pada Januari.",
+      "en": "Gold ended the week near $3,650 after a wide range: Kitco records a Wednesday low of $3,426, the lowest since August 2025, followed by a rebound to about $3,685–$3,689. Trading Economics shows gold up 2.16% at $3,644 on Friday, but still down 10.42% on the month and far below its $5,608 January record."
     },
     {
-      "id": "Latar belakangnya masih ketat. Core PCE Oktober naik 3,3% secara tahunan dan PDB kuartal III AS direvisi ke 4,3%, sehingga pasar memperkirakan kenaikan suku bunga Fed 25 bps pada Desember hampir pasti, dengan kemungkinan kenaikan lagi pada Januari. Yield 10 tahun AS di dekat 4,94% dan dolar dekat level tertinggi 22 bulan. Emas masih turun sekitar 10,4% dalam sebulan dan sekitar 35% di bawah rekor $5.608 pada Januari.",
-      "en": "The backdrop is still tight. October core PCE rose 3.3% year on year and US Q3 GDP was revised to 4.3%, so markets see a 25 bp Fed hike in December as near-certain, with a possible further hike in January. The US 10-year yield is near 4.94% and the dollar is close to a 22-month high. Gold is still down about 10.4% on the month and about 35% below its $5,608 January record."
+      "id": "Survei mingguan Kitco terbelah: 40% analis Wall Street memperkirakan emas naik dan 33% turun, sementara 43% responden Main Street memperkirakan turun. Jefferies menyebut peluang kenaikan suku bunga Fed 25 bps pada Desember sekitar 97%. Yield 10 tahun AS di dekat 4,94% dan dolar dekat level tertinggi 22 bulan masih menahan emas.",
+      "en": "Kitco’s weekly survey is split: 40% of Wall Street analysts expect gold to rise and 33% to fall, while 43% of Main Street respondents expect a decline. Jefferies puts the odds of a 25 bp Fed hike in December at about 97%. The US 10-year yield near 4.94% and a dollar close to a 22-month high are still holding gold back."
     },
     {
-      "id": "Level yang diamati: high Jumat di dekat $3.686 sebagai resistance terdekat, lalu low pekan ini di dekat $3.427 sebagai support. Pasar emas tutup akhir pekan dan dibuka lagi Senin, 30 November, pukul 06.00 WIB. Trader akan mencermati arah dolar, sinyal Fed menjelang rapat Desember, dan permintaan China, termasuk dampak usulan tarif baru AS 20% atas impor China.",
-      "en": "Levels in focus: Friday’s high near $3,686 as nearest resistance, then this week’s low near $3,427 as support. The gold market is closed for the weekend and reopens Monday, November 30, at 6:00 a.m. WIB. Traders will watch the dollar, Fed signals ahead of the December meeting, and China demand, including the impact of a proposed new 20% US tariff on Chinese imports."
+      "id": "Level yang diamati: resistance terdekat $3.700–$3.705 menurut Marc Chandler, lalu zona $3.900–$4.100 yang kini menjadi resistance menurut Jesse Colombo; support di low $3.426 lalu zona $3.200–$3.500. Pekan depan: ISM manufaktur dan JOLTS (Selasa), ADP (Rabu), ISM jasa (Kamis), dan nonfarm payrolls November (Jumat). Pasar dibuka lagi Senin pukul 06.00 WIB.",
+      "en": "Levels in focus: nearest resistance at $3,700–$3,705 per Marc Chandler, then the $3,900–$4,100 zone that Jesse Colombo now sees as resistance; support at the $3,426 low, then the $3,200–$3,500 zone. Next week: ISM manufacturing and JOLTS (Tuesday), ADP (Wednesday), ISM services (Thursday) and November nonfarm payrolls (Friday). The market reopens Monday at 6:00 a.m. WIB."
     },
     {
-      "id": "Antam 1 gram naik Rp13.000 ke Rp2.514.000 dan buyback naik Rp4.000 ke Rp2.171.000, sehingga spread Rp343.000 (sekitar 13,6%), lebih sempit dari Rp408.000 pada Rabu. Galeri24 dijual Rp2.356.000 dengan buyback Rp2.216.000 (spread sekitar 5,9%), dan UBS Rp2.378.000 dengan buyback Rp2.192.000 (sekitar 7,8%).",
-      "en": "Antam’s 1-gram bar rose Rp13,000 to Rp2,514,000 and buyback rose Rp4,000 to Rp2,171,000, leaving a Rp343,000 spread (about 13.6%), narrower than Rp408,000 on Wednesday. Galeri24 sells at Rp2,356,000 with a Rp2,216,000 buyback (a spread of about 5.9%), and UBS at Rp2,378,000 with a Rp2,192,000 buyback (about 7.8%)."
+      "id": "Antam 1 gram stagnan di Rp2.514.000 dengan buyback Rp2.171.000, sehingga spread tetap Rp343.000 (sekitar 13,6%). Galeri24 naik ke Rp2.372.000 dengan buyback Rp2.233.000 (spread sekitar 5,9%), dan UBS naik ke Rp2.395.000 dengan buyback Rp2.208.000 (sekitar 7,8%). Galeri24 kini Rp142.000 lebih murah dari Antam.",
+      "en": "Antam’s 1-gram bar held at Rp2,514,000 with a Rp2,171,000 buyback, keeping the spread at Rp343,000 (about 13.6%). Galeri24 rose to Rp2,372,000 with a Rp2,233,000 buyback (a spread of about 5.9%), and UBS rose to Rp2,395,000 with a Rp2,208,000 buyback (about 7.8%). Galeri24 is now Rp142,000 cheaper than Antam."
     }
   ],
   "sources": [
-    { "title": "Trading Economics: Gold Trims Gains as Dollar Strength Weighs", "url": "https://tradingeconomics.com/commodity/gold" },
-    { "title": "Journalarta: Harga Emas Dunia Hari Ini Sabtu 28 November 2026: US$3.652 per Ons", "url": "https://journalarta.com/news/2026/11/28/harga-emas-dunia-hari-ini-sabtu-28-november-2026-us3652/" },
-    { "title": "Investor.id: Harga Emas Antam (ANTM) Kembali Bergerak Naik, Ini Update-nya", "url": "https://investor.id/market/463637/harga-emas-antam-antm-kembali-bergerak-naik-ini-updatenya" },
-    { "title": "Koran Jakarta: Sabtu, Harga Emas Antam Rp2,514 juta/Gram, Harga Buyback Rp2,171 Juta/Gram", "url": "https://koran-jakarta.com/2026-11-28/sabtu-harga-emas-antam-rp2514-jutagram-harga-buyback-rp2171-jutagram" },
-    { "title": "Galeri 24: Harga emas hari ini", "url": "https://galeri24.co.id/harga-emas/" }
+    {
+      "title": "Kitco: Wall Street’s bullish bets tick higher after gold bounces back above $3,600, Main Street maintains bearish bias with payrolls on deck",
+      "url": "https://www.kitco.com/news/article/2026-11-27/wall-streets-bullish-bets-tick-higher-after-gold-bounces-back-above-3600"
+    },
+    {
+      "title": "Kitco: Gold and silver bounce from 15-month lows, but Fed risks loom large",
+      "url": "https://www.kitco.com/news/article/2026-11-27/gold-and-silver-bounce-15-month-lows-fed-risks-loom-large"
+    },
+    {
+      "title": "Trading Economics: Gold Trims Gains as Dollar Strength Weighs",
+      "url": "https://tradingeconomics.com/commodity/gold"
+    },
+    {
+      "title": "Journalarta: Harga Emas Dunia Hari Ini Sabtu 28 November 2026: US$3.652 per Ons",
+      "url": "https://journalarta.com/news/2026/11/28/harga-emas-dunia-hari-ini-sabtu-28-november-2026-us3652/"
+    },
+    {
+      "title": "Liputan6: Cek Harga Terbaru Emas Antam Hari Ini 29 November 2026",
+      "url": "https://www.liputan6.com/bisnis/read/8344603/cek-harga-terbaru-emas-antam-hari-ini-29-november-2026"
+    },
+    {
+      "title": "Galeri 24: Harga emas hari ini",
+      "url": "https://galeri24.co.id/harga-emas/"
+    }
   ]
 }

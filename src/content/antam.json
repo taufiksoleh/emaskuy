@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "priceDate": "2026-11-28",
-  "updatedAt": "2026-11-28T10:05:00+07:00",
+  "priceDate": "2026-11-29",
+  "updatedAt": "2026-11-29T10:05:00+07:00",
   "source": {
-    "name": "Logam Mulia (dikutip Koran Jakarta)",
-    "url": "https://koran-jakarta.com/2026-11-28/sabtu-harga-emas-antam-rp2514-jutagram-harga-buyback-rp2171-jutagram"
+    "name": "Logam Mulia (dikutip Liputan6)",
+    "url": "https://www.liputan6.com/bisnis/read/8344603/cek-harga-terbaru-emas-antam-hari-ini-29-november-2026"
   },
   "note": {
-    "id": "Harga Antam 1 gram naik Rp13.000 ke Rp2.514.000 pada Sabtu, dan buyback naik Rp4.000 ke Rp2.171.000/gram menurut Logam Mulia. Spread Rp343.000 (sekitar 13,6%), lebih sempit dari Rp408.000 pada Rabu.",
-    "en": "Antam’s 1-gram price rose Rp13,000 to Rp2,514,000 on Saturday, and buyback rose Rp4,000 to Rp2,171,000/gram, according to Logam Mulia. The spread is Rp343,000 (about 13.6%), narrower than Rp408,000 on Wednesday."
+    "id": "Harga Antam 1 gram stagnan di Rp2.514.000 pada Minggu, dan buyback tetap Rp2.171.000/gram menurut Logam Mulia. Spread Rp343.000 (sekitar 13,6%), sama seperti Sabtu.",
+    "en": "Antam’s 1-gram price held at Rp2,514,000 on Sunday, and buyback stayed at Rp2,171,000/gram, according to Logam Mulia. The spread is Rp343,000 (about 13.6%), the same as Saturday."
   },
   "antam": {
     "buybackPerGram": 2171000,
@@ -65,12 +65,12 @@
   },
   "others": {
     "galeri24": {
-      "sellPerGram": 2356000,
-      "buybackPerGram": 2216000
+      "sellPerGram": 2372000,
+      "buybackPerGram": 2233000
     },
     "ubs": {
-      "sellPerGram": 2378000,
-      "buybackPerGram": 2192000
+      "sellPerGram": 2395000,
+      "buybackPerGram": 2208000
     }
   },
   "history": [
@@ -336,6 +336,11 @@
     },
     {
       "date": "2026-11-28",
+      "sell1g": 2514000,
+      "buyback": 2171000
+    },
+    {
+      "date": "2026-11-29",
       "sell1g": 2514000,
       "buyback": 2171000
     }
