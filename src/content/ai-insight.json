@@ -1,45 +1,49 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T10:25:00+07:00",
-  "sentiment": "neutral",
+  "generatedAt": "2026-12-01T09:54:00+07:00",
+  "sentiment": "bearish",
   "bullets": [
     {
-      "id": "Emas membuka pekan dengan kenaikan lanjutan: Trading Economics mencatat emas naik 0,51% ke $3.662,54 pada Senin, 30 November, menambah pantulan Jumat. Reli saham teknologi dan AI meredakan tekanan likuiditas pada logam mulia. Meski begitu, emas masih turun sekitar 7,2% dalam sebulan dan sekitar 34,7% di bawah rekor $5.608 pada Januari.",
-      "en": "Gold opened the week with further gains: Trading Economics shows gold up 0.51% at $3,662.54 on Monday, November 30, adding to Friday’s rebound. A rally in tech and AI stocks eased liquidity pressure on precious metals. Even so, gold is still down about 7.2% on the month and about 34.7% below its $5,608 January record."
+      "id": "Emas gagal bertahan di atas $3.700 dan berbalik turun: Kitco mencatat spot emas ditutup Senin di sekitar $3.625,80, turun $27,20 (0,74%), dengan rentang $3.607,70–$3.703,70. Chicago PMI November melonjak ke 57,4 dari 55,3, di atas perkiraan sekitar 55,0. Trading Economics mencatat emas di $3.617,04 pada Selasa pagi, turun 0,27%, sesi turun kedua beruntun.",
+      "en": "Gold failed to hold above $3,700 and turned lower: Kitco shows spot gold ending Monday near $3,625.80, down $27.20 (0.74%), in a $3,607.70–$3,703.70 range. The November Chicago PMI jumped to 57.4 from 55.3, above expectations near 55.0. Trading Economics shows gold at $3,617.04 on Tuesday morning, down 0.27%, a second straight losing session."
     },
     {
-      "id": "Latar suku bunga tetap ketat. Menurut Trading Economics, pasar sudah sepenuhnya memperhitungkan kenaikan suku bunga Fed 25 bps pada rapat Desember, dan memberi peluang sekitar 68% untuk kenaikan 50 bps pada Januari. Yield 10 tahun AS bertahan di 4,94%, dan indeks dolar berada di sekitar 104,2.",
-      "en": "The rate backdrop stays tight. According to Trading Economics, markets have fully priced in a 25 bp Fed hike at the December meeting and put about a 68% probability on a 50 bp hike in January. The US 10-year yield held at 4.94%, and the dollar index is around 104.2."
+      "id": "Dolar dan yield menekan. Yield 10 tahun AS naik ke sekitar 4,97–4,98% dan yield 2 tahun ke sekitar 4,77%, sementara indeks dolar di 104,4. Trading Economics menyebut peluang kenaikan Fed 25 bps pada 8–9 Desember sekitar 92%, sisanya untuk 50 bps. Menurut Reuters, emas turun sekitar 5,7% di November, penurunan bulanan ketiga beruntun, dan kini sekitar 35,5% di bawah rekor $5.608.",
+      "en": "The dollar and yields weighed. The US 10-year yield rose to about 4.97–4.98% and the 2-year to about 4.77%, while the dollar index sits at 104.4. Trading Economics puts the odds of a 25 bp Fed hike on December 8–9 at about 92%, with the rest on 50 bp. Per Reuters, gold fell about 5.7% in November, a third straight monthly decline, and is now about 35.5% below its $5,608 record."
     },
     {
-      "id": "Level teknis dari Kitco: resistance $3.697, lalu target $3.780–$3.800; support $3.595, lalu $3.520. Marc Chandler melihat resistance terdekat di $3.700–$3.705. Agenda pekan ini: Chicago PMI (Senin), ISM manufaktur dan JOLTS (Selasa), ADP (Rabu), klaim pengangguran dan ISM jasa (Kamis), lalu nonfarm payrolls November pada Jumat, 4 Desember.",
-      "en": "Technical levels from Kitco: resistance at $3,697, then a $3,780–$3,800 target; support at $3,595, then $3,520. Marc Chandler sees nearest resistance at $3,700–$3,705. This week’s calendar: Chicago PMI (Monday), ISM manufacturing and JOLTS (Tuesday), ADP (Wednesday), jobless claims and ISM services (Thursday), then November nonfarm payrolls on Friday, December 4."
+      "id": "Level teknis Kitco: resistance pertama $3.630, lalu $3.650, dengan target $3.700 dan $3.705,91 bila pulih. Support pertama $3.607,70, lalu $3.578,21 dan zona $3.500–$3.520. Agenda: ISM manufaktur November dan JOLTS Oktober pada Selasa malam WIB, lalu nonfarm payrolls November pada Jumat, sebelum rapat Fed 8–9 Desember.",
+      "en": "Kitco’s technical levels: first resistance at $3,630, then $3,650, with $3,700 and $3,705.91 as targets on a recovery. First support at $3,607.70, then $3,578.21 and the $3,500–$3,520 zone. Calendar: November ISM manufacturing and October JOLTS on Tuesday evening WIB, then November nonfarm payrolls on Friday, ahead of the December 8–9 Fed meeting."
     },
     {
-      "id": "Antam 1 gram naik Rp5.000 ke Rp2.519.000 dan buyback naik Rp17.000 ke Rp2.188.000, sehingga spread menyempit ke Rp331.000 (sekitar 13,1%). Galeri24 tetap Rp2.372.000 dengan buyback Rp2.233.000 (spread sekitar 5,9%), dan UBS tetap Rp2.395.000 dengan buyback Rp2.208.000 (sekitar 7,8%). Galeri24 kini Rp147.000 lebih murah dari Antam.",
-      "en": "Antam’s 1-gram bar rose Rp5,000 to Rp2,519,000 and buyback rose Rp17,000 to Rp2,188,000, narrowing the spread to Rp331,000 (about 13.1%). Galeri24 held at Rp2,372,000 with a Rp2,233,000 buyback (a spread of about 5.9%), and UBS held at Rp2,395,000 with a Rp2,208,000 buyback (about 7.8%). Galeri24 is now Rp147,000 cheaper than Antam."
+      "id": "Antam 1 gram turun Rp22.000 ke Rp2.497.000 dan buyback turun Rp38.000 ke Rp2.150.000, sehingga spread melebar ke Rp347.000 (sekitar 13,9%). Galeri24 tercatat Rp2.388.000 dengan buyback Rp2.249.000 (spread sekitar 5,8%), dan UBS Rp2.411.000 dengan buyback Rp2.225.000 (sekitar 7,7%). Secara struktural, Kitco mencatat bank sentral China membeli 26 ton pada Oktober, terbanyak sejak Oktober 2023.",
+      "en": "Antam’s 1-gram bar fell Rp22,000 to Rp2,497,000 and buyback fell Rp38,000 to Rp2,150,000, widening the spread to Rp347,000 (about 13.9%). Galeri24 is at Rp2,388,000 with a Rp2,249,000 buyback (a spread of about 5.8%), and UBS at Rp2,411,000 with a Rp2,225,000 buyback (about 7.7%). Structurally, Kitco notes China’s central bank bought 26 tonnes in October, its most since October 2023."
     }
   ],
   "sources": [
     {
-      "title": "Trading Economics: Gold Extends Gains Amid Equity Rally",
+      "title": "Kitco: Gold, silver end November lower despite Hormuz tensions, technology-led stock gains - Kitco PM Report",
+      "url": "https://www.kitco.com/news/article/2026-11-30/gold-silver-end-november-lower-despite-hormuz-tensions-technology-led-stock"
+    },
+    {
+      "title": "Reuters via Kitco: Gold gains ground but interest rate bets set it up for third monthly decline",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-11-30/gold-gains-ground-interest-rate-bets-set-it-third-monthly-decline"
+    },
+    {
+      "title": "Kitco: Gold slips below $3,650, silver weakens as Fed tightening expectations persist - Kitco AM Report",
+      "url": "https://www.kitco.com/news/article/2026-11-30/gold-slips-below-3650-silver-weakens-fed-tightening-expectations-persist"
+    },
+    {
+      "title": "Trading Economics: Gold Eases as Hawkish Fed Bets Support Dollar",
       "url": "https://tradingeconomics.com/commodity/gold"
     },
     {
-      "title": "Kitco: Gold climbs above $3,650, silver surges as Wall Street rebounds sharply - Kitco PM Report",
-      "url": "https://www.kitco.com/news/article/2026-11-27/gold-climbs-above-3650-silver-surges-wall-street-rebounds-sharply-kitco-pm"
-    },
-    {
-      "title": "Kitco: Wall Street’s bullish bets tick higher after gold bounces back above $3,600, Main Street maintains bearish bias with payrolls on deck",
-      "url": "https://www.kitco.com/news/article/2026-11-27/wall-streets-bullish-bets-tick-higher-after-gold-bounces-back-above-3600"
-    },
-    {
-      "title": "Trading Economics: US 10-Year Treasury yield",
+      "title": "Trading Economics: US 10-Year Yield Edges Higher",
       "url": "https://tradingeconomics.com/united-states/government-bond-yield"
     },
     {
-      "title": "Investor.id: Harga Emas Antam (ANTM) Kembali Menanjak, Buyback Lebih Kencang",
-      "url": "https://investor.id/market/463816/harga-emas-antam-antm-kembali-menanjak-buyback-lebih-kencang"
+      "title": "Liputan6: Harga Emas Antam 1 Desember 2026 Anjlok Rp 22 Ribu, Cek Rincian di Sini",
+      "url": "https://www.liputan6.com/bisnis/read/8345749/harga-emas-antam-1-desember-2026-anjlok-rp-22-ribu-cek-rincian-di-sini"
     },
     {
       "title": "Galeri 24: Harga emas hari ini",
