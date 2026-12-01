@@ -55,9 +55,106 @@ const TEAM = { id: 'Tim EmasKuy', en: 'EmasKuy Team' };
 
 export const ARTICLES: Article[] = [
   {
-    slug: 'gold-extends-rebound-3660-antam-buyback-jumps',
+    slug: 'gold-fails-at-3700-slips-to-3620-antam-falls',
     category: 'market',
     featured: true,
+    title: {
+      id: 'Emas Gagal Tembus $3.700, Antam Turun Rp22.000 ke Rp2.497.000',
+      en: 'Gold Fails at $3,700 as Antam Falls Rp22,000 to Rp2,497,000',
+    },
+    excerpt: {
+      id: 'Emas sempat menyentuh $3.703 lalu berbalik ke sekitar $3.620 setelah Chicago PMI melonjak dan yield 10 tahun naik ke 4,98%. Peluang kenaikan Fed pekan depan di atas 90%. Antam 1 gram turun Rp22.000, buyback turun Rp38.000, dan spread melebar ke 13,9%.',
+      en: 'Gold touched $3,703, then turned back to about $3,620 after the Chicago PMI jumped and the 10-year yield rose to 4.98%. The odds of a Fed hike next week are above 90%. Antam’s 1-gram bar fell Rp22,000, buyback fell Rp38,000, and the spread widened to 13.9%.',
+    },
+    sections: [
+      {
+        heading: { id: 'Pantulan Terhenti di $3.700', en: 'The Rebound Stalls at $3,700' },
+        paragraphs: [
+          {
+            id: 'Kitco mencatat emas sempat naik ke $3.703,70 pada sesi Asia Senin, tetapi gagal bertahan di atas $3.700. Spot emas ditutup sekitar $3.625,80, turun $27,20 atau 0,74%, dengan low harian di $3.607,70. Trading Economics mencatat emas di $3.617,04 pada Selasa pagi, turun 0,27%, sesi turun kedua beruntun.',
+            en: 'Kitco shows gold rising to $3,703.70 in Monday’s Asian session but failing to hold above $3,700. Spot gold ended near $3,625.80, down $27.20, or 0.74%, with a daily low of $3,607.70. Trading Economics shows gold at $3,617.04 on Tuesday morning, down 0.27%, a second straight losing session.',
+          },
+          {
+            id: 'Pemicunya data yang lebih kuat. Chicago PMI November melonjak ke 57,4 dari 55,3, di atas perkiraan sekitar 55,0. Data ini menambah alasan bagi Fed untuk tetap menaikkan suku bunga, meski reli saham teknologi mengangkat Nasdaq 1,45% pada hari yang sama.',
+            en: 'The trigger was stronger data. The November Chicago PMI jumped to 57.4 from 55.3, above expectations near 55.0. That adds to the case for the Fed to keep hiking, even as a tech-stock rally lifted the Nasdaq 1.45% the same day.',
+          },
+        ],
+      },
+      {
+        heading: { id: 'Dolar, Yield, dan Fed yang Hawkish', en: 'The Dollar, Yields and a Hawkish Fed' },
+        paragraphs: [
+          {
+            id: 'Kitco mencatat yield 10 tahun AS naik ke sekitar 4,98% dan yield 2 tahun ke sekitar 4,77% setelah Chicago PMI. Indeks dolar berada di sekitar 104,4, dekat level tertinggi tahun ini. Yield yang tinggi menambah biaya peluang memegang emas, yang tidak memberi bunga.',
+            en: 'Kitco shows the US 10-year yield rising to about 4.98% and the 2-year to about 4.77% after the Chicago PMI. The dollar index is around 104.4, near its highest level of the year. High yields add to the opportunity cost of holding gold, which pays no interest.',
+          },
+          {
+            id: 'Trading Economics menyebut peluang kenaikan Fed 25 bps pada rapat 8–9 Desember sekitar 92%, dengan sisanya untuk kenaikan 50 bps. Pasar uang juga melihat tiga kenaikan lagi hingga pertengahan tahun depan. Reuters mengutip analis yang menilai ruang naik emas terbatas selama ekspektasi kenaikan suku bunga menopang dolar.',
+            en: 'Trading Economics puts the odds of a 25 bp Fed hike at the December 8–9 meeting at about 92%, with the rest on a 50 bp hike. Money markets also see three more hikes by the middle of next year. Reuters quotes an analyst who sees gold’s upside as limited while expectations of rate hikes support the dollar.',
+          },
+        ],
+      },
+      {
+        heading: { id: 'November Merah dan Level Kunci', en: 'A Red November and the Key Levels' },
+        paragraphs: [
+          {
+            id: 'Menurut Reuters, emas turun sekitar 5,7% di November, penurunan bulanan ketiga beruntun, setelah sempat menyentuh $3.426,35 pekan lalu, level terendah sejak Agustus 2025. Di $3.617, emas sekitar 35,5% di bawah rekor $5.608 pada Januari.',
+            en: 'According to Reuters, gold fell about 5.7% in November, its third straight monthly decline, after touching $3,426.35 last week, the lowest since August 2025. At $3,617, gold is about 35.5% below its $5,608 January record.',
+          },
+          {
+            id: 'Kitco memetakan resistance pertama di $3.630, lalu $3.650, dengan target $3.700 dan $3.705,91 bila pemulihan bertahan. Di bawah, support pertama ada di $3.607,70, lalu $3.578,21 dan zona $3.500–$3.520. Agenda berikutnya: ISM manufaktur November dan JOLTS Oktober pada Selasa malam WIB, lalu nonfarm payrolls November pada Jumat.',
+            en: 'Kitco maps first resistance at $3,630, then $3,650, with $3,700 and $3,705.91 as targets if the recovery holds. Below, first support is at $3,607.70, then $3,578.21 and the $3,500–$3,520 zone. Next on the calendar: November ISM manufacturing and October JOLTS on Tuesday evening WIB, then November nonfarm payrolls on Friday.',
+          },
+        ],
+      },
+      {
+        heading: { id: 'Antam Turun, Spread Melebar', en: 'Antam Falls and the Spread Widens' },
+        paragraphs: [
+          {
+            id: 'Menurut Logam Mulia yang dikutip Liputan6, Antam 1 gram turun Rp22.000 ke Rp2.497.000 pada Selasa pukul 08.46 WIB. Buyback turun lebih dalam, Rp38.000 ke Rp2.150.000 per gram. Spread melebar dari Rp331.000 ke Rp347.000, atau sekitar 13,9% dari harga jual. Harga 1 gram kini Rp671.000 di bawah rekor Rp3.168.000 pada 29 Januari.',
+            en: 'According to Logam Mulia as quoted by Liputan6, Antam’s 1-gram bar fell Rp22,000 to Rp2,497,000 on Tuesday at 08:46 WIB. Buyback fell further, by Rp38,000 to Rp2,150,000 per gram. The spread widened from Rp331,000 to Rp347,000, or about 13.9% of the selling price. The 1-gram price is now Rp671,000 below its Rp3,168,000 record on January 29.',
+          },
+          {
+            id: 'Di Galeri24, emas Galeri24 1 gram tercatat Rp2.388.000 dengan buyback Rp2.249.000, spread Rp139.000 atau sekitar 5,8%. UBS tercatat Rp2.411.000 dengan buyback Rp2.225.000, spread sekitar 7,7%. Galeri24 kini Rp109.000 lebih murah dari Antam dan buyback-nya Rp99.000 lebih tinggi, tetapi buyback itu berlaku di Pegadaian/Galeri24, bukan di butik Antam.',
+            en: 'At Galeri24, the Galeri24 1-gram bar is at Rp2,388,000 with a Rp2,249,000 buyback, a spread of Rp139,000, or about 5.8%. UBS is at Rp2,411,000 with a Rp2,225,000 buyback, a spread of about 7.7%. Galeri24 is now Rp109,000 cheaper than Antam and its buyback is Rp99,000 higher, but that buyback applies at Pegadaian/Galeri24, not at Antam boutiques.',
+          },
+        ],
+      },
+      {
+        heading: { id: 'Playbook: Tunggu Data, Bukan Tebak Arah', en: 'Playbook: Wait for the Data, Don’t Guess the Direction' },
+        paragraphs: [
+          {
+            id: 'Skenario pertama: ISM dan payrolls yang melemah meredam taruhan kenaikan lanjutan, dan emas kembali menguji $3.650–$3.700. Skenario kedua: data kuat dan yield 10 tahun mendekati 5% menekan emas ke $3.578 atau zona $3.500–$3.520. Di latar belakang, Kitco mencatat bank sentral China membeli 26 ton pada Oktober, terbanyak sejak Oktober 2023, penopang jangka panjang yang belum mampu melawan Fed.',
+            en: 'Scenario one: weaker ISM and payrolls data dampen bets on further hikes, and gold retests $3,650–$3,700. Scenario two: strong data and a 10-year yield near 5% push gold to $3,578 or the $3,500–$3,520 zone. In the background, Kitco notes China’s central bank bought 26 tonnes in October, its most since October 2023, long-term support that has not yet been able to outweigh the Fed.',
+          },
+          {
+            id: 'Bagi yang ingin menambah, cicilan rutin (DCA) mengurangi risiko membeli tepat sebelum data besar, dan spread Antam yang melebar berarti titik impas sedikit lebih jauh. Artikel ini analisis edukatif, bukan nasihat keuangan personal. Sesuaikan keputusan dengan tujuan dan profil risiko Anda.',
+            en: 'For those looking to add, regular instalments (DCA) reduce the risk of buying just before a big data release, and Antam’s wider spread means the break-even point is slightly further away. This article is educational analysis, not personal financial advice. Match decisions to your own goals and risk profile.',
+          },
+        ],
+      },
+    ],
+    pullQuote: {
+      id: 'Emas menyentuh $3.703 lalu ditolak: selama Fed masih menaikkan suku bunga, $3.700 tetap jadi tembok.',
+      en: 'Gold touched $3,703 and was turned away: as long as the Fed is still hiking, $3,700 remains a wall.',
+    },
+    callout: 'rates',
+    image: withBase('/article-gold-fails-at-3700.png'),
+    publishedAt: Date.parse('2026-12-01T02:54:00Z'),
+    readMinutes: 5,
+    author: TEAM,
+    sources: [
+      { title: 'Kitco: Gold, silver end November lower despite Hormuz tensions, technology-led stock gains - Kitco PM Report', url: 'https://www.kitco.com/news/article/2026-11-30/gold-silver-end-november-lower-despite-hormuz-tensions-technology-led-stock' },
+      { title: 'Reuters via Kitco: Gold gains ground but interest rate bets set it up for third monthly decline', url: 'https://www.kitco.com/news/off-the-wire/2026-11-30/gold-gains-ground-interest-rate-bets-set-it-third-monthly-decline' },
+      { title: 'Kitco: Gold slips below $3,650, silver weakens as Fed tightening expectations persist - Kitco AM Report', url: 'https://www.kitco.com/news/article/2026-11-30/gold-slips-below-3650-silver-weakens-fed-tightening-expectations-persist' },
+      { title: 'Trading Economics: Gold Eases as Hawkish Fed Bets Support Dollar', url: 'https://tradingeconomics.com/commodity/gold' },
+      { title: 'Trading Economics: US 10-Year Yield Edges Higher', url: 'https://tradingeconomics.com/united-states/government-bond-yield' },
+      { title: 'Liputan6: Harga Emas Antam 1 Desember 2026 Anjlok Rp 22 Ribu, Cek Rincian di Sini', url: 'https://www.liputan6.com/bisnis/read/8345749/harga-emas-antam-1-desember-2026-anjlok-rp-22-ribu-cek-rincian-di-sini' },
+      { title: 'Galeri 24: Harga emas hari ini', url: 'https://galeri24.co.id/harga-emas/' },
+    ],
+  },
+  {
+    slug: 'gold-extends-rebound-3660-antam-buyback-jumps',
+    category: 'market',
     title: {
       id: 'Emas Lanjut Naik ke $3.660, Buyback Antam Melonjak Rp17.000',
       en: 'Gold Extends Its Rebound to $3,660 as Antam’s Buyback Jumps Rp17,000',
