@@ -55,9 +55,107 @@ const TEAM = { id: 'Tim EmasKuy', en: 'EmasKuy Team' };
 
 export const ARTICLES: Article[] = [
   {
+    slug: 'gold-third-straight-loss-below-3600-jolts-ism',
+    category: 'macro',
+    featured: true,
+    title: {
+      id: 'Emas Turun Tiga Hari Beruntun ke Bawah $3.600 Usai Data JOLTS dan ISM',
+      en: 'Gold Falls for a Third Day, Slipping Below $3,600 After JOLTS and ISM Data',
+    },
+    excerpt: {
+      id: 'Lowongan kerja AS tertinggi sejak Mei 2024 dan ISM manufaktur di atas konsensus mendorong yield 10 tahun ke sekitar 5,07%. Emas tergelincir di bawah $3.600 untuk penurunan sesi ketiga. Antam 1 gram turun Rp2.000 ke Rp2.495.000, dan spread melebar ke sekitar 14,0%.',
+      en: 'US job openings at their highest since May 2024 and an ISM manufacturing reading above consensus pushed the 10-year yield to about 5.07%. Gold slipped below $3,600 for a third straight losing session. Antam’s 1-gram bar fell Rp2,000 to Rp2,495,000, and the spread widened to about 14.0%.',
+    },
+    sections: [
+      {
+        heading: { id: 'Data Kuat, Emas Berbalik Turun', en: 'Strong Data, Gold Turns Lower' },
+        paragraphs: [
+          {
+            id: 'Emas sempat naik ke $3.677,20 pada Selasa, 1 Desember, tetapi berbalik setelah data AS. Kitco mencatat ISM manufaktur November di 55,4, sedikit turun dari 55,5 tetapi di atas konsensus 55. Pesanan baru naik ke 56,9 dan ketenagakerjaan ke 54,2, sementara indeks harga turun ke 70,2 dari 75,2.',
+            en: 'Gold rose as high as $3,677.20 on Tuesday, December 1, but reversed after the US data. Kitco shows the November ISM manufacturing index at 55.4, slightly down from 55.5 but above the 55 consensus. New orders rose to 56.9 and employment to 54.2, while the prices index fell to 70.2 from 75.2.',
+          },
+          {
+            id: 'Lowongan kerja JOLTS Oktober naik ke sekitar 7,7 juta dari 7,5 juta, tertinggi sejak Mei 2024. Spot emas ditutup Selasa di $3.605,40, turun 0,56%. Pada Rabu pagi, Bloomberg Technoz mencatat spot di $3.595,5 pukul 07:37 WIB, dan Trading Economics menyebut emas tergelincir di bawah $3.600 untuk penurunan sesi ketiga berturut-turut.',
+            en: 'October JOLTS job openings rose to about 7.7 million from 7.5 million, the highest since May 2024. Spot gold ended Tuesday at $3,605.40, down 0.56%. On Wednesday morning, Bloomberg Technoz recorded spot at $3,595.5 at 07:37 WIB, and Trading Economics says gold slipped below $3,600 for a third consecutive losing session.',
+          },
+        ],
+      },
+      {
+        heading: { id: 'Yield 5% dan Minyak Menambah Tekanan', en: 'A 5% Yield and Oil Add to the Pressure' },
+        paragraphs: [
+          {
+            id: 'Data yang kuat mengangkat yield. Trading Economics mencatat yield 10 tahun AS di sekitar 5,07% dan yield 2 tahun di 4,86%. Minyak juga melonjak: Kitco mencatat WTI naik sekitar 4,9% ke $86,40 dan Brent sekitar 4% ke $94. Minyak yang lebih mahal menambah kekhawatiran inflasi, yang memperkuat alasan Fed untuk terus menaikkan suku bunga.',
+            en: 'The strong data lifted yields. Trading Economics shows the US 10-year yield at about 5.07% and the 2-year at 4.86%. Oil also surged: Kitco shows WTI up about 4.9% at $86.40 and Brent up about 4% at $94. Pricier oil adds to inflation worries, which strengthens the case for the Fed to keep raising rates.',
+          },
+          {
+            id: 'Menurut Kitco, futures kini memberi peluang 90,9% untuk kenaikan 25 bps pada rapat Fed 8–9 Desember dan 9,1% untuk 50 bps. Peluang kenaikan besar itu hanya sekitar 2,4% sepekan sebelumnya. Bagi emas yang tidak memberi bunga, yield di atas 5% membuat biaya peluang memegangnya makin mahal.',
+            en: 'According to Kitco, futures now put a 90.9% probability on a 25 bp hike at the Fed’s December 8–9 meeting and 9.1% on 50 bp. The odds of the larger move were only about 2.4% a week earlier. For gold, which pays no interest, yields above 5% make the opportunity cost of holding it steeper.',
+          },
+        ],
+      },
+      {
+        heading: { id: 'Level Penting Menjelang Payrolls', en: 'Key Levels Ahead of Payrolls' },
+        paragraphs: [
+          {
+            id: 'Kitco memetakan resistance di $3.630, lalu $3.650, dengan target $3.780–$3.800 bila pantulan kembali. Di bawah, support ada di $3.600, lalu $3.584,14, dan zona lebih dalam di $3.500–$3.520. Emas kini sekitar 36% di bawah rekor $5.608 pada Januari.',
+            en: 'Kitco maps resistance at $3,630, then $3,650, with a $3,780–$3,800 target if the rebound resumes. Below, support sits at $3,600, then $3,584.14, with a deeper zone at $3,500–$3,520. Gold is now about 36% below its $5,608 January record.',
+          },
+          {
+            id: 'Agenda berikutnya: ADP dan ISM jasa November pada Rabu waktu AS, lalu nonfarm payrolls November pada Jumat, 4 Desember. Setelah JOLTS yang kuat, payrolls yang juga kuat bisa menaikkan peluang kenaikan 50 bps, sedangkan data yang lebih lemah bisa memberi ruang pantulan.',
+            en: 'Next up: November ADP and ISM services on Wednesday US time, then November nonfarm payrolls on Friday, December 4. After strong JOLTS, equally strong payrolls could raise the odds of a 50 bp hike, while weaker data could leave room for a bounce.',
+          },
+        ],
+      },
+      {
+        heading: { id: 'Antam Turun Dua Hari, Spread Melebar', en: 'Antam Down Two Days, Spread Wider' },
+        paragraphs: [
+          {
+            id: 'Menurut Logam Mulia yang dikutip ANTARA, Antam 1 gram turun Rp2.000 ke Rp2.495.000 pada Rabu, setelah turun Rp22.000 pada Selasa menurut CNN Indonesia. Buyback turun Rp4.000 ke Rp2.146.000 per gram, setelah anjlok Rp38.000 sehari sebelumnya. Spread kini Rp349.000, atau sekitar 14,0% dari harga jual, lebih lebar dari 13,1% pada Senin.',
+            en: 'According to Logam Mulia as quoted by ANTARA, Antam’s 1-gram bar fell Rp2,000 to Rp2,495,000 on Wednesday, after a Rp22,000 drop on Tuesday reported by CNN Indonesia. Buyback fell Rp4,000 to Rp2,146,000 per gram, after a Rp38,000 slide the day before. The spread is now Rp349,000, or about 14.0% of the selling price, wider than 13.1% on Monday.',
+          },
+          {
+            id: 'Galeri24 di Rp2.361.000 dengan buyback Rp2.225.000, spread Rp136.000 atau sekitar 5,8%. UBS di Rp2.384.000 dengan buyback Rp2.201.000, spread sekitar 7,7%. Galeri24 kini Rp134.000 lebih murah dari Antam dan buyback-nya Rp79.000 lebih tinggi, tetapi buyback itu berlaku di Pegadaian/Galeri24, bukan di butik Antam.',
+            en: 'Galeri24 is at Rp2,361,000 with a Rp2,225,000 buyback, a spread of Rp136,000, or about 5.8%. UBS is at Rp2,384,000 with a Rp2,201,000 buyback, a spread of about 7.7%. Galeri24 is now Rp134,000 cheaper than Antam and its buyback is Rp79,000 higher, but that buyback applies at Pegadaian/Galeri24, not at Antam boutiques.',
+          },
+        ],
+      },
+      {
+        heading: { id: 'Playbook: Tunggu Payrolls dan Fed', en: 'Playbook: Wait for Payrolls and the Fed' },
+        paragraphs: [
+          {
+            id: 'Skenario pertama: payrolls dan ADP yang kuat mendorong yield lebih tinggi, dan emas menguji $3.584 lalu zona $3.500–$3.520. Skenario kedua: data kerja yang melemah meredam taruhan 50 bps, dan emas kembali ke $3.630–$3.650. Dengan Fed yang masih menaikkan suku bunga, arah besar kemungkinan baru jelas setelah rapat 8–9 Desember.',
+            en: 'Scenario one: strong payrolls and ADP push yields higher, and gold tests $3,584, then the $3,500–$3,520 zone. Scenario two: weaker jobs data dampens 50 bp bets, and gold returns to $3,630–$3,650. With the Fed still hiking, the bigger direction may only become clear after the December 8–9 meeting.',
+          },
+          {
+            id: 'Bagi yang ingin menambah, cicilan rutin (DCA) mengurangi risiko membeli tepat sebelum data besar, dan spread Antam 14% berarti harga perlu naik cukup jauh sebelum posisi baru impas. Artikel ini analisis edukatif, bukan nasihat keuangan personal. Sesuaikan keputusan dengan tujuan dan profil risiko Anda.',
+            en: 'For those looking to add, regular instalments (DCA) reduce the risk of buying just before a big data release, and Antam’s 14% spread means prices need to rise quite a way before a new position breaks even. This article is educational analysis, not personal financial advice. Match decisions to your own goals and risk profile.',
+          },
+        ],
+      },
+    ],
+    pullQuote: {
+      id: 'Lowongan kerja tertinggi sejak Mei 2024 dan yield di atas 5%: emas kehilangan pijakan di $3.600.',
+      en: 'Job openings at a high since May 2024 and yields above 5%: gold lost its footing at $3,600.',
+    },
+    callout: 'rates',
+    image: withBase('/article-gold-third-straight-loss-3600.png'),
+    publishedAt: Date.parse('2026-12-02T03:20:00Z'),
+    readMinutes: 5,
+    author: TEAM,
+    sources: [
+      { title: 'Kitco: Gold retreats toward $3,600 as yields rise, silver holds gains amid Wall Street rally - Kitco PM Report', url: 'https://www.kitco.com/news/article/2026-12-01/gold-retreats-toward-3600-yields-rise-silver-holds-gains-amid-wall-street' },
+      { title: 'Kitco: Gold price turns negative after ISM Manufacturing PMI dips to 55.4, prices moderate', url: 'https://www.kitco.com/news/article/2026-12-01/gold-price-turns-negative-after-ism-manufacturing-pmi-dips-554-prices' },
+      { title: 'Trading Economics: Gold Slides for Third Straight Session', url: 'https://tradingeconomics.com/commodity/gold' },
+      { title: 'Trading Economics: US 10-Year Treasury yield', url: 'https://tradingeconomics.com/united-states/government-bond-yield' },
+      { title: 'Bloomberg Technoz: Harga Emas Antam Hari Ini Turun, Tapi Tak Banyak', url: 'https://bloombergtechnoz.com/detail-news/129485/harga-emas-antam-hari-ini-turun-tapi-tak-banyak' },
+      { title: 'ANTARA: Harga emas Antam Rabu ini turun tipis Rp2.000 jadi Rp2,495 juta/gram', url: 'https://www.antaranews.com/berita/5892507/harga-emas-antam-rabu-ini-turun-tipis-rp2000-jadi-rp2495-juta-gram' },
+      { title: 'CNN Indonesia: Harga Emas Antam Turun Rp22 Ribu ke Level Rp2,497 Juta Hari Ini', url: 'https://cnnindonesia.com/ekonomi/20261201103248-92-1433547/harga-emas-antam-turun-rp22-ribu-ke-level-rp2497-juta-hari-ini' },
+      { title: 'Galeri 24: Harga emas hari ini', url: 'https://galeri24.co.id/harga-emas/' },
+    ],
+  },
+  {
     slug: 'gold-extends-rebound-3660-antam-buyback-jumps',
     category: 'market',
-    featured: true,
     title: {
       id: 'Emas Lanjut Naik ke $3.660, Buyback Antam Melonjak Rp17.000',
       en: 'Gold Extends Its Rebound to $3,660 as Antam’s Buyback Jumps Rp17,000',
