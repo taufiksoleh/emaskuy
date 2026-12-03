@@ -55,9 +55,105 @@ const TEAM = { id: 'Tim EmasKuy', en: 'EmasKuy Team' };
 
 export const ARTICLES: Article[] = [
   {
-    slug: 'gold-extends-rebound-3660-antam-buyback-jumps',
+    slug: 'gold-bounces-3650-adp-miss-antam-buyback-up',
     category: 'market',
     featured: true,
+    title: {
+      id: 'Emas Memantul ke $3.650 Usai ADP Meleset, Buyback Antam Naik Rp25.000',
+      en: 'Gold Bounces to $3,650 After an ADP Miss as Antam’s Buyback Rises Rp25,000',
+    },
+    excerpt: {
+      id: 'Data ADP yang sedikit di bawah perkiraan mengangkat emas lebih dari 1% ke sekitar $3.650. Namun yield 10 tahun AS di 5,08% dan dolar di level tertinggi 21 bulan masih menahan. Antam 1 gram naik Rp10.000 ke Rp2.505.000, buyback naik Rp25.000, dan spread menyempit ke 13,3%.',
+      en: 'ADP data that came in slightly below forecast lifted gold more than 1% to about $3,650. But the US 10-year yield at 5.08% and the dollar at a 21-month high are still holding it back. Antam’s 1-gram bar rose Rp10,000 to Rp2,505,000, buyback rose Rp25,000, and the spread narrowed to 13.3%.',
+    },
+    sections: [
+      {
+        heading: { id: 'ADP Sedikit Meleset, Emas Memantul', en: 'ADP Misses Slightly and Gold Bounces' },
+        paragraphs: [
+          {
+            id: 'ADP melaporkan sektor swasta AS menambah 76.000 pekerjaan pada November, sedikit di bawah perkiraan 80.000. Angka Oktober juga direvisi turun ke 67.000 dari 86.000. Kitco mencatat spot emas naik lebih dari 1% ke $3.645,50 setelah data tersebut.',
+            en: 'ADP reported that the US private sector added 76,000 jobs in November, slightly below the 80,000 forecast. October’s figure was also revised down to 67,000 from 86,000. Kitco shows spot gold up more than 1% at $3,645.50 after the release.',
+          },
+          {
+            id: 'Pada Kamis pagi, Trading Economics mencatat emas di $3.664,69, naik 0,11% dari penutupan sebelumnya $3.660,69. Pantulan ini datang dari area $3.600, yang menurut Kitco masih menjadi support penting.',
+            en: 'On Thursday morning, Trading Economics shows gold at $3,664.69, up 0.11% from the previous close of $3,660.69. The bounce came from the $3,600 area, which Kitco says remains important support.',
+          },
+        ],
+      },
+      {
+        heading: { id: 'Mengapa Pantulan Belum Cukup', en: 'Why the Bounce Is Not Enough' },
+        paragraphs: [
+          {
+            id: 'Data kerja yang sedikit lebih lemah belum mengubah arah Fed. Trading Economics mencatat pasar memberi peluang 91% untuk kenaikan suku bunga 25 bps bulan ini dan 9% untuk kenaikan 50 bps. Menurut FedWatch yang dikutip Trading Economics, peluang kenaikan lagi pada Januari di atas 70%.',
+            en: 'Slightly weaker jobs data has not changed the Fed’s direction. Trading Economics shows markets putting a 91% probability on a 25 bp hike this month and 9% on a 50 bp hike. According to FedWatch as quoted by Trading Economics, the odds of another hike in January are above 70%.',
+          },
+          {
+            id: 'Yield 10 tahun AS naik ke 5,08%, dekat level tertinggi dua pekan, dan indeks dolar sekitar 104,97, tertinggi dalam 21 bulan. Yield tinggi menambah biaya peluang memegang emas, dan dolar kuat membuat emas lebih mahal bagi pembeli di luar AS.',
+            en: 'The US 10-year yield rose to 5.08%, near a two-week high, and the dollar index is around 104.97, a 21-month high. High yields add to the opportunity cost of holding gold, and a strong dollar makes gold more expensive for buyers outside the US.',
+          },
+        ],
+      },
+      {
+        heading: { id: 'Gambaran Besar dan Level Kunci', en: 'The Big Picture and Key Levels' },
+        paragraphs: [
+          {
+            id: 'Emas masih turun sekitar 9,7% dalam sebulan dan sekitar 34,7% di bawah rekor $5.608 pada Januari. Alex Kuptsikevich dari FxPro menyebut penurunan November sebagai yang terburuk sejak 2016. Fawad Razaqzada dari FOREX.com menilai emas perlu bertahan di atas $3.720 untuk memperbaiki gambaran teknis.',
+            en: 'Gold is still down about 9.7% on the month and about 34.7% below its $5,608 January record. FxPro’s Alex Kuptsikevich calls November’s drop the worst since 2016. FOREX.com’s Fawad Razaqzada says gold needs to hold above $3,720 to improve its technical picture.',
+          },
+          {
+            id: 'Di bawah, Razaqzada menyebut $3.500 sebagai garis batas; bila jebol, emas bisa menuju kisaran $3.000-an bawah. Agenda berikutnya: ISM jasa dan klaim pengangguran pada Kamis, nonfarm payrolls November pada Jumat dengan perkiraan 90.000, lalu rapat Fed 8–9 Desember.',
+            en: 'Below, Razaqzada calls $3,500 the line in the sand; a break could expose the low $3,000s. Next on the calendar: ISM services and jobless claims on Thursday, November nonfarm payrolls on Friday with 90,000 expected, then the Fed meeting on December 8–9.',
+          },
+        ],
+      },
+      {
+        heading: { id: 'Antam Naik, Spread Menyempit', en: 'Antam Rises and the Spread Narrows' },
+        paragraphs: [
+          {
+            id: 'Menurut Logam Mulia yang dikutip detik, Antam 1 gram naik Rp10.000 ke Rp2.505.000 pada Kamis. Buyback naik lebih kencang, Rp25.000 ke Rp2.171.000 per gram. Spread menyempit ke Rp334.000, atau sekitar 13,3% dari harga jual.',
+            en: 'According to Logam Mulia as quoted by detik, Antam’s 1-gram bar rose Rp10,000 to Rp2,505,000 on Thursday. Buyback rose faster, by Rp25,000 to Rp2,171,000 per gram. The spread narrowed to Rp334,000, or about 13.3% of the selling price.',
+          },
+          {
+            id: 'Galeri24 dijual Rp2.351.000 dengan buyback Rp2.215.000, spread Rp136.000 atau sekitar 5,8%. UBS dijual Rp2.373.000 dengan buyback Rp2.191.000, spread sekitar 7,7%. Galeri24 Rp154.000 lebih murah dari Antam dan buyback-nya Rp44.000 lebih tinggi, tetapi buyback itu berlaku di Pegadaian/Galeri24, bukan di butik Antam.',
+            en: 'Galeri24 sells at Rp2,351,000 with a Rp2,215,000 buyback, a spread of Rp136,000, or about 5.8%. UBS sells at Rp2,373,000 with a Rp2,191,000 buyback, a spread of about 7.7%. Galeri24 is Rp154,000 cheaper than Antam and its buyback is Rp44,000 higher, but that buyback applies at Pegadaian/Galeri24, not at Antam boutiques.',
+          },
+        ],
+      },
+      {
+        heading: { id: 'Playbook: Payrolls Jadi Penentu', en: 'Playbook: Payrolls Will Decide' },
+        paragraphs: [
+          {
+            id: 'Skenario pertama: payrolls di bawah perkiraan meredam taruhan kenaikan Januari, dan emas mencoba menembus $3.720. Skenario kedua: payrolls di sekitar 90.000 atau lebih, seperti diingatkan Razaqzada, bisa memperkuat ekspektasi kenaikan Januari dan menekan emas kembali ke $3.600 atau $3.500.',
+            en: 'Scenario one: payrolls below forecast dampen bets on a January hike, and gold tries to break $3,720. Scenario two: payrolls around 90,000 or higher, as Razaqzada warns, could firm up expectations of a January hike and push gold back to $3,600 or $3,500.',
+          },
+          {
+            id: 'Bagi yang ingin menambah, cicilan rutin (DCA) mengurangi risiko membeli tepat sebelum data besar, dan buyback yang naik lebih cepat dari harga jual sedikit memperbaiki titik impas Antam. Artikel ini analisis edukatif, bukan nasihat keuangan personal. Sesuaikan keputusan dengan tujuan dan profil risiko Anda.',
+            en: 'For those looking to add, regular instalments (DCA) reduce the risk of buying just before a big data release, and a buyback rising faster than the selling price slightly improves Antam’s break-even point. This article is educational analysis, not personal financial advice. Match decisions to your own goals and risk profile.',
+          },
+        ],
+      },
+    ],
+    pullQuote: {
+      id: 'ADP memberi emas napas, tetapi yield 5% dan dolar terkuat dalam 21 bulan belum memberi jalan.',
+      en: 'ADP gave gold some breathing room, but 5% yields and the strongest dollar in 21 months have not cleared the way.',
+    },
+    callout: 'rates',
+    image: withBase('/article-gold-adp-bounce-3650.png'),
+    publishedAt: Date.parse('2026-12-03T02:55:00Z'),
+    readMinutes: 5,
+    author: TEAM,
+    sources: [
+      { title: 'Kitco: Gold prices trading near session highs as ADP says 76k jobs created in November', url: 'https://www.kitco.com/news/article/2026-12-02/gold-prices-trading-near-session-highs-adp-says-76k-jobs-created-november' },
+      { title: 'Kitco: Gold risks falling into the low $3,000s as hawkish Fed fuels U.S. dollar rally - Analysts', url: 'https://www.kitco.com/news/article/2026-12-02/gold-risks-falling-low-3000s-hawkish-fed-fuels-us-dollar-rally-analysts' },
+      { title: 'Trading Economics: Gold Eases as Traders Await US Jobs Report', url: 'https://tradingeconomics.com/commodity/gold' },
+      { title: 'Trading Economics: US 10-Year Yield Holds Above 5%', url: 'https://tradingeconomics.com/united-states/government-bond-yield' },
+      { title: 'detik: Harga Emas Antam Hari Ini Naik, Buyback Lompat Rp 25.000', url: 'https://finance.detik.com/berita-ekonomi-bisnis/d-8780979/harga-emas-antam-hari-ini-naik-buyback-lompat-rp-25-000' },
+      { title: 'Galeri 24: Harga emas hari ini', url: 'https://galeri24.co.id/harga-emas/' },
+    ],
+  },
+  {
+    slug: 'gold-extends-rebound-3660-antam-buyback-jumps',
+    category: 'market',
     title: {
       id: 'Emas Lanjut Naik ke $3.660, Buyback Antam Melonjak Rp17.000',
       en: 'Gold Extends Its Rebound to $3,660 as Antam’s Buyback Jumps Rp17,000',
