@@ -55,9 +55,108 @@ const TEAM = { id: 'Tim EmasKuy', en: 'EmasKuy Team' };
 
 export const ARTICLES: Article[] = [
   {
-    slug: 'gold-bounces-3650-adp-miss-antam-buyback-up',
+    slug: 'gold-tops-3700-ism-crypto-selloff-antam-buyback-jumps',
     category: 'market',
     featured: true,
+    title: {
+      id: 'Emas Tembus $3.700 Usai ISM dan Aksi Jual Kripto, Buyback Antam Melonjak Rp53.000',
+      en: 'Gold Tops $3,700 After ISM and a Crypto Sell-Off as Antam’s Buyback Jumps Rp53,000',
+    },
+    excerpt: {
+      id: 'Emas naik hampir 3% ke sekitar $3.765, tertinggi sejak 18 November, didorong ISM jasa yang kuat dan pelarian dana dari kripto. Namun Fed tetap diperkirakan menaikkan suku bunga pekan depan dan payrolls jadi penentu. Antam 1 gram naik Rp20.000 ke Rp2.525.000, buyback melonjak Rp53.000, dan spread menyempit ke 11,9%.',
+      en: 'Gold rose almost 3% to about $3,765, its highest since November 18, helped by strong ISM services data and money fleeing crypto. But the Fed is still expected to hike next week and payrolls will decide. Antam’s 1-gram bar rose Rp20,000 to Rp2,525,000, buyback jumped Rp53,000, and the spread narrowed to 11.9%.',
+    },
+    sections: [
+      {
+        heading: { id: 'ISM Kuat dan Kripto Jatuh, Emas Melonjak', en: 'Strong ISM and a Crypto Slide Lift Gold' },
+        paragraphs: [
+          {
+            id: 'ISM jasa AS naik ke 55,8 pada November dari 54,5, di atas perkiraan yang stagnan. Aktivitas bisnis naik ke 59,4 dan pesanan baru ke 61,9, tetapi indeks ketenagakerjaan turun ke 48,9, kembali ke zona kontraksi. Kitco mencatat spot emas naik 2,90% ke $3.764,79 pada Kamis.',
+            en: 'The US ISM services index rose to 55.8 in November from 54.5, above a flat forecast. Business activity rose to 59.4 and new orders to 61.9, but the employment index fell to 48.9, back in contraction. Kitco shows spot gold up 2.90% at $3,764.79 on Thursday.',
+          },
+          {
+            id: 'Menurut Reuters, bitcoin jatuh ke level terendah dua tahun dan nilai pasar kripto global turun di bawah $2 triliun. Phillip Streible dari Blue Line Futures menyebut ada rotasi dana dari kripto ke aset keras. Emas mencapai level tertinggi sejak 18 November.',
+            en: 'According to Reuters, bitcoin fell to a two-year low and the global crypto market value dropped below $2 trillion. Blue Line Futures’ Phillip Streible described a rotation of funds out of crypto into hard assets. Gold reached its highest level since November 18.',
+          },
+        ],
+      },
+      {
+        heading: { id: 'Fed Tetap Hawkish', en: 'The Fed Is Still Hawkish' },
+        paragraphs: [
+          {
+            id: 'Lonjakan emas belum mengubah arah Fed. Trading Economics mencatat pasar sudah memperhitungkan kenaikan suku bunga 25 bps pada rapat pekan depan. Klaim pengangguran turun ke 181.000, terendah sejak 1969, tanda pasar kerja yang masih ketat.',
+            en: 'Gold’s jump has not changed the Fed’s direction. Trading Economics shows markets have priced in a 25 bp hike at next week’s meeting. Jobless claims fell to 181,000, the lowest since 1969, a sign that the labour market is still tight.',
+          },
+          {
+            id: 'Yield 10 tahun AS bertahan di sekitar 5,08% dan indeks dolar di 105,09. Bart Melek dari TD Securities menilai minyak yang turun dan data kerja yang lebih lemah memberi Fed ruang untuk tidak lebih agresif dari yang sudah diperkirakan. Itu yang menopang emas, bukan ekspektasi pemangkasan.',
+            en: 'The US 10-year yield is holding around 5.08% and the dollar index is at 105.09. TD Securities’ Bart Melek says lower oil and weaker hiring give the Fed room not to be more aggressive than already priced. That is what supports gold, not expectations of a cut.',
+          },
+        ],
+      },
+      {
+        heading: { id: 'Gambaran Besar dan Level Kunci', en: 'The Big Picture and Key Levels' },
+        paragraphs: [
+          {
+            id: 'Pada Jumat pagi, Trading Economics mencatat emas terkoreksi 0,70% ke $3.707,76. Emas masih turun sekitar 9,3% dalam sebulan dan sekitar 33,9% di bawah rekor $5.608 pada Januari. Kenaikan Kamis sempat menembus $3.720, level yang sebelumnya disebut Fawad Razaqzada dari FOREX.com perlu dipertahankan.',
+            en: 'On Friday morning, Trading Economics shows gold down 0.70% at $3,707.76. Gold is still down about 9.3% on the month and about 33.9% below its $5,608 January record. Thursday’s rally briefly broke $3,720, the level FOREX.com’s Fawad Razaqzada had said gold needs to hold.',
+          },
+          {
+            id: 'David Morrison dari Trade Nation menyebut $3.800 sebagai target naik berikutnya, dan emas perlu menembus serta bertahan di atas $4.000 untuk menarik pembeli. Di bawah, $3.600 dan $3.500 tetap menjadi support. Payrolls November rilis Jumat malam WIB, lalu rapat Fed 8–9 Desember.',
+            en: 'Trade Nation’s David Morrison names $3,800 as the next upside target, and says gold needs to break and hold above $4,000 to draw in buyers. Below, $3,600 and $3,500 remain support. November payrolls come out on Friday evening WIB, then the Fed meets on December 8–9.',
+          },
+        ],
+      },
+      {
+        heading: { id: 'Buyback Antam Naik Lebih Kencang', en: 'Antam’s Buyback Rises Faster' },
+        paragraphs: [
+          {
+            id: 'Menurut Logam Mulia yang dikutip Liputan6 dan Bloomberg Technoz, Antam 1 gram naik Rp20.000 ke Rp2.525.000 pada Jumat. Buyback melonjak Rp53.000 ke Rp2.224.000 per gram. Spread menyempit dari Rp334.000 menjadi Rp301.000, atau sekitar 11,9% dari harga jual.',
+            en: 'According to Logam Mulia as quoted by Liputan6 and Bloomberg Technoz, Antam’s 1-gram bar rose Rp20,000 to Rp2,525,000 on Friday. Buyback jumped Rp53,000 to Rp2,224,000 per gram. The spread narrowed from Rp334,000 to Rp301,000, or about 11.9% of the selling price.',
+          },
+          {
+            id: 'Galeri24 dijual Rp2.363.000 dengan buyback Rp2.227.000, spread Rp136.000 atau sekitar 5,8%. UBS dijual Rp2.387.000 dengan buyback Rp2.203.000, spread sekitar 7,7%. Galeri24 Rp162.000 lebih murah dari Antam, dan selisih buyback keduanya tinggal Rp3.000.',
+            en: 'Galeri24 sells at Rp2,363,000 with a Rp2,227,000 buyback, a spread of Rp136,000, or about 5.8%. UBS sells at Rp2,387,000 with a Rp2,203,000 buyback, a spread of about 7.7%. Galeri24 is Rp162,000 cheaper than Antam, and the gap between their buybacks is now just Rp3,000.',
+          },
+        ],
+      },
+      {
+        heading: { id: 'Playbook: Menunggu Payrolls', en: 'Playbook: Waiting for Payrolls' },
+        paragraphs: [
+          {
+            id: 'Skenario pertama: payrolls lemah memperkuat pandangan bahwa Fed tidak perlu lebih agresif, dan emas menguji $3.800. Skenario kedua: payrolls kuat, sejalan dengan klaim pengangguran yang rendah, menekan emas kembali ke $3.600. Di latar belakang, bank sentral tetap membeli: bank sentral Polandia mencatat 700 ton emas pada akhir November.',
+            en: 'Scenario one: weak payrolls reinforce the view that the Fed need not be more aggressive, and gold tests $3,800. Scenario two: strong payrolls, in line with low jobless claims, push gold back to $3,600. In the background, central banks are still buyers: Poland’s central bank reported 700 tonnes of gold at the end of November.',
+          },
+          {
+            id: 'Bagi yang ingin menambah, cicilan rutin (DCA) mengurangi risiko membeli tepat sebelum data besar, dan spread Antam yang menyempit ke 11,9% sedikit memperbaiki titik impas. Artikel ini analisis edukatif, bukan nasihat keuangan personal. Sesuaikan keputusan dengan tujuan dan profil risiko Anda.',
+            en: 'For those looking to add, regular instalments (DCA) reduce the risk of buying just before a big data release, and Antam’s spread narrowing to 11.9% slightly improves the break-even point. This article is educational analysis, not personal financial advice. Match decisions to your own goals and risk profile.',
+          },
+        ],
+      },
+    ],
+    pullQuote: {
+      id: 'Emas naik karena dana keluar dari kripto dan Fed tidak perlu lebih agresif, bukan karena pasar mengharapkan pemangkasan.',
+      en: 'Gold rose because money left crypto and the Fed need not get more aggressive, not because markets expect a cut.',
+    },
+    callout: 'rates',
+    image: withBase('/article-gold-ism-crypto-3700.png'),
+    publishedAt: Date.parse('2026-12-04T02:50:00Z'),
+    readMinutes: 5,
+    author: TEAM,
+    sources: [
+      { title: 'Kitco: Gold rises to $3,765/oz after ISM Services PMI improves to 55.8 in November', url: 'https://www.kitco.com/news/article/2026-12-03/gold-rises-3765oz-after-ism-services-pmi-improves-558-november' },
+      { title: 'Korea Times (Reuters): Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off', url: 'https://www.koreatimes.co.kr/world/20261204/gold-rallies-to-over-2-week-high-on-softer-fed-rate-outlook-crypto-sell-off' },
+      { title: 'Stock Analysis: Gold rises 2.7% to a two-week high as investors move from bitcoin into bullion', url: 'https://stockanalysis.com/news/gold-two-week-high-bitcoin-selloff/' },
+      { title: 'Trading Economics: Gold', url: 'https://tradingeconomics.com/commodity/gold' },
+      { title: 'Trading Economics: United States 10-Year Bond Yield', url: 'https://tradingeconomics.com/united-states/government-bond-yield' },
+      { title: 'Kitco: Gold risks falling into the low $3,000s as hawkish Fed fuels U.S. dollar rally - Analysts', url: 'https://www.kitco.com/news/article/2026-12-02/gold-risks-falling-low-3000s-hawkish-fed-fuels-us-dollar-rally-analysts' },
+      { title: 'Liputan6: Harga Emas Antam 4 Desember 2026 Terbang Rp 20 Ribu', url: 'https://www.liputan6.com/bisnis/read/8348120/harga-emas-antam-4-desember-2026-terbang-rp-20-ribu-cek-rincian-di-sini' },
+      { title: 'Bloomberg Technoz: Harga Emas Antam Hari Ini Melonjak, Buyback Lebih Nanjak', url: 'https://www.bloombergtechnoz.com/detail-news/129698/harga-emas-antam-hari-ini-melonjak-buyback-lebih-nanjak' },
+      { title: 'Galeri 24: Harga emas hari ini', url: 'https://galeri24.co.id/harga-emas/' },
+    ],
+  },
+  {
+    slug: 'gold-bounces-3650-adp-miss-antam-buyback-up',
+    category: 'market',
     title: {
       id: 'Emas Memantul ke $3.650 Usai ADP Meleset, Buyback Antam Naik Rp25.000',
       en: 'Gold Bounces to $3,650 After an ADP Miss as Antam’s Buyback Rises Rp25,000',
