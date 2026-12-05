@@ -55,9 +55,105 @@ const TEAM = { id: 'Tim EmasKuy', en: 'EmasKuy Team' };
 
 export const ARTICLES: Article[] = [
   {
+    slug: 'gold-near-3800-payrolls-contract-antam-2540000',
+    category: 'macro',
+    featured: true,
+    title: {
+      id: 'Payrolls Minus 6.000, Emas Mendekati $3.800 dan Antam Naik ke Rp2.540.000',
+      en: 'Payrolls Shrink by 6,000 as Gold Nears $3,800 and Antam Rises to Rp2,540,000',
+    },
+    excerpt: {
+      id: 'Lapangan kerja AS turun 6.000 pada November, jauh dari perkiraan naik sekitar 90.000. Emas sempat jatuh ke $3.630 lalu ditutup naik 1,69% ke $3.797, meski Fed masih hampir pasti menaikkan suku bunga pekan depan. Antam 1 gram naik Rp15.000 ke Rp2.540.000, buyback naik Rp35.000, dan spread menyempit ke 11,1%.',
+      en: 'US employment fell by 6,000 in November, far from the roughly 90,000 gain expected. Gold briefly fell to $3,630, then closed up 1.69% at $3,797, even though the Fed is still almost certain to hike next week. Antam’s 1-gram bar rose Rp15,000 to Rp2,540,000, buyback rose Rp35,000, and the spread narrowed to 11.1%.',
+    },
+    sections: [
+      {
+        heading: { id: 'Payrolls Berkontraksi, Emas Berbalik Naik', en: 'Payrolls Contract and Gold Turns Higher' },
+        paragraphs: [
+          {
+            id: 'Nonfarm payrolls AS turun 6.000 pada November, kontraksi pertama sejak Agustus. Pasar memperkirakan kenaikan sekitar 90.000. Angka Oktober juga dipangkas 21.000 ke 144.000, dan upah per jam hanya naik 0,2% ke $38,10, di bawah perkiraan 0,3%. Tingkat pengangguran justru turun ke 4,0% dari 4,1%.',
+            en: 'US nonfarm payrolls fell by 6,000 in November, the first contraction since August. Markets had expected a gain of about 90,000. October was also cut by 21,000 to 144,000, and hourly wages rose just 0.2% to $38.10, below the 0.3% forecast. The unemployment rate actually fell to 4.0% from 4.1%.',
+          },
+          {
+            id: 'Reaksi emas tidak lurus. Harga sempat jatuh ke $3.630, dan Kitco mencatat spot di $3.693,20 pada siang hari waktu AS. Namun emas berbalik naik: Trading Economics mencatat penutupan naik 1,69% ke $3.797, dan emas berjangka mencatat kenaikan mingguan sekitar 3%.',
+            en: 'Gold’s reaction was not a straight line. The price briefly fell to $3,630, and Kitco showed spot at $3,693.20 around midday US time. But gold turned higher: Trading Economics shows a close up 1.69% at $3,797, and gold futures posted a weekly gain of about 3%.',
+          },
+        ],
+      },
+      {
+        heading: { id: 'Fed Tetap Naik, tapi Ruangnya Menyempit', en: 'The Fed Still Hikes, but Its Room Narrows' },
+        paragraphs: [
+          {
+            id: 'Data lemah tidak mengubah taruhan utama. CME FedWatch masih memperhitungkan sekitar 95% peluang kenaikan 25 bps pada rapat Fed pekan depan, dan sekitar 5% untuk 50 bps. Yang berubah adalah arah setelahnya: pertumbuhan kerja yang melambat dan upah yang melunak memberi Fed alasan untuk tidak terlalu agresif.',
+            en: 'The weak data did not change the main bet. CME FedWatch still prices about a 95% chance of a 25 bp hike at next week’s Fed meeting, and about 5% for 50 bps. What changed is the path after that: slower job growth and softer wages give the Fed a reason not to be too aggressive.',
+          },
+          {
+            id: 'Pasar obligasi dan dolar ikut bergerak. Yield Treasury 10 tahun turun 9 bps ke 5%, dan indeks dolar melemah 0,23% ke 104,81. Bagi emas yang tidak memberi bunga, yield dan dolar yang lebih rendah berarti biaya peluang memegangnya sedikit berkurang.',
+            en: 'Bonds and the dollar moved too. The 10-year Treasury yield fell 9 bps to 5%, and the dollar index slipped 0.23% to 104.81. For gold, which pays no interest, lower yields and a weaker dollar slightly reduce the opportunity cost of holding it.',
+          },
+        ],
+      },
+      {
+        heading: { id: 'Gambaran Besar dan Level Penting', en: 'The Big Picture and Key Levels' },
+        paragraphs: [
+          {
+            id: 'Kenaikan pekan ini belum menghapus tren turun. Emas masih turun sekitar 7,1% dalam sebulan dan sekitar 32% di bawah rekor $5.608 pada Januari. Resistance pertama ada di $3.800, lalu $3.870 (low 30 Oktober), $3.955 (rata-rata 50 hari) dan $4.000.',
+            en: 'This week’s gain has not erased the downtrend. Gold is still down about 7.1% on the month and about 32% below its $5,608 January record. First resistance is at $3,800, then $3,870 (the October 30 low), $3,955 (the 50-day average) and $4,000.',
+          },
+          {
+            id: 'Di bawah, support ada di $3.630 (low Jumat), $3.570 (low 2 Desember) dan $3.421 (low 25 November). Terri-Leigh Bennett dari CMS Prime menilai selama $3.700 bertahan, penurunan kemungkinan dibeli. Pekan depan, keputusan Fed dan data inflasi konsumen AS akan menguji apakah pantulan ini berlanjut.',
+            en: 'Below, support sits at $3,630 (Friday’s low), $3,570 (the December 2 low) and $3,421 (the November 25 low). CMS Prime’s Terri-Leigh Bennett says that as long as $3,700 holds, dips are likely to be bought. Next week, the Fed decision and US consumer inflation data will test whether this bounce continues.',
+          },
+        ],
+      },
+      {
+        heading: { id: 'Antam Naik Dua Hari, Spread Makin Sempit', en: 'Antam Rises for a Second Day as the Spread Narrows' },
+        paragraphs: [
+          {
+            id: 'Logam Mulia menaikkan Antam 1 gram Rp15.000 ke Rp2.540.000 pada Sabtu pukul 07.18 WIB. Buyback naik lebih besar, Rp35.000, ke Rp2.259.000 per gram. Spread menyempit ke Rp281.000, sekitar 11,1%, dari Rp301.000 atau 11,9% sehari sebelumnya.',
+            en: 'Logam Mulia raised Antam’s 1-gram bar by Rp15,000 to Rp2,540,000 at 07:18 WIB on Saturday. Buyback rose more, by Rp35,000, to Rp2,259,000 per gram. The spread narrowed to Rp281,000, about 11.1%, from Rp301,000 or 11.9% a day earlier.',
+          },
+          {
+            id: 'Merek lain juga naik. Galeri24 naik Rp22.000 ke Rp2.385.000 dengan buyback Rp2.247.000 (spread sekitar 5,8%), dan UBS naik Rp21.000 ke Rp2.408.000 dengan buyback Rp2.223.000 (sekitar 7,7%). Galeri24 masih Rp155.000 lebih murah dari Antam per gram, dan UBS Rp132.000 lebih murah.',
+            en: 'Other brands rose too. Galeri24 rose Rp22,000 to Rp2,385,000 with a Rp2,247,000 buyback (a spread of about 5.8%), and UBS rose Rp21,000 to Rp2,408,000 with a Rp2,223,000 buyback (about 7.7%). Galeri24 is still Rp155,000 cheaper than Antam per gram, and UBS Rp132,000 cheaper.',
+          },
+        ],
+      },
+      {
+        heading: { id: 'Playbook untuk Investor Rupiah', en: 'A Playbook for Rupiah Investors' },
+        paragraphs: [
+          {
+            id: 'Ada dua skenario untuk pekan depan. Jika Fed menaikkan 25 bps tetapi memberi sinyal lebih hati-hati, emas bisa menguji $3.800 hingga $3.870. Jika Fed atau data inflasi terdengar lebih keras, area $3.630 dan $3.570 kembali relevan.',
+            en: 'There are two scenarios for next week. If the Fed hikes 25 bps but signals more caution, gold could test $3,800 to $3,870. If the Fed or the inflation data sounds tougher, the $3,630 and $3,570 areas come back into play.',
+          },
+          {
+            id: 'Bagi yang ingin menambah, cicilan rutin (DCA) mengurangi risiko membeli tepat sebelum keputusan Fed, dan spread Antam yang menyempit ke 11,1% sedikit memperbaiki titik impas. Artikel ini analisis edukatif, bukan nasihat keuangan personal. Sesuaikan keputusan dengan tujuan dan profil risiko Anda.',
+            en: 'For those looking to add, regular instalments (DCA) reduce the risk of buying just before the Fed decision, and Antam’s spread narrowing to 11.1% slightly improves the break-even point. This article is educational analysis, not personal financial advice. Match decisions to your own goals and risk profile.',
+          },
+        ],
+      },
+    ],
+    pullQuote: {
+      id: 'Payrolls yang lemah tidak menghentikan kenaikan Fed pekan depan, tetapi membuat pasar ragu Fed bisa terus menaikkan suku bunga.',
+      en: 'Weak payrolls won’t stop next week’s Fed hike, but they make markets doubt the Fed can keep raising rates.',
+    },
+    callout: 'rates',
+    image: withBase('/article-gold-payrolls-contract-3800.png'),
+    publishedAt: Date.parse('2026-12-05T03:25:00Z'),
+    readMinutes: 5,
+    author: TEAM,
+    sources: [
+      { title: 'Kitco: Gold price bounce from near session lows after U.S. economy lost 6k jobs in November', url: 'https://www.kitco.com/news/article/2026-12-04/gold-price-bounce-near-session-lows-after-us-economy-lost-6k-jobs-november' },
+      { title: 'Trading Economics: Gold', url: 'https://tradingeconomics.com/commodity/gold' },
+      { title: 'TMGM (FXStreet): Gold rallies as US payrolls shrink, Fed hawkish bets unchanged', url: 'https://www.tmgm.com/en-eu/analysis/market-news/article/gold-rallies-as-us-payrolls-shrink-fed-hawkish-bets-unchanged-202612041727' },
+      { title: 'GoldPrice.org: Gold rebounds as weak jobs report complicates Fed outlook', url: 'https://goldprice.org/news/gold-rebounds-weak-jobs-report-complicates-fed-outlook' },
+      { title: 'Surabaya Inside: Harga Emas Hari Ini, 5 Desember 2026: Antam Naik Rp15 Ribu per Gram', url: 'https://www.surabayainside.com/47305/harga-emas-hari-ini-5-desember-2026-antam-naik-rp15-ribu-per-gram' },
+      { title: 'Galeri 24: Harga emas hari ini', url: 'https://galeri24.co.id/harga-emas/' },
+    ],
+  },
+  {
     slug: 'gold-tops-3700-ism-crypto-selloff-antam-buyback-jumps',
     category: 'market',
-    featured: true,
     title: {
       id: 'Emas Tembus $3.700 Usai ISM dan Aksi Jual Kripto, Buyback Antam Melonjak Rp53.000',
       en: 'Gold Tops $3,700 After ISM and a Crypto Sell-Off as Antam’s Buyback Jumps Rp53,000',
