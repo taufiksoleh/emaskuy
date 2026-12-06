@@ -1,22 +1,18 @@
 {
   "schemaVersion": 1,
-  "priceDate": "2026-12-05",
-  "updatedAt": "2026-12-05T10:20:00+07:00",
+  "priceDate": "2026-12-06",
+  "updatedAt": "2026-12-06T10:05:00+07:00",
   "source": {
-    "name": "Logam Mulia (dikutip Surabaya Inside)",
-    "url": "https://www.surabayainside.com/47305/harga-emas-hari-ini-5-desember-2026-antam-naik-rp15-ribu-per-gram"
+    "name": "Logam Mulia (dikutip Kumparan)",
+    "url": "https://kumparan.com/kumparanbisnis/harga-emas-dalam-sepekan-antam-naik-rp-21-ribu-galeri24-melesat-rp-35-ribu-28i4Uq1u0Bn"
   },
   "note": {
-    "id": "Harga Antam 1 gram naik Rp15.000 ke Rp2.540.000 pada Sabtu, dan buyback naik Rp35.000 ke Rp2.259.000/gram menurut Logam Mulia (07.18 WIB). Spread menyempit ke Rp281.000 (sekitar 11,1%).",
-    "en": "Antam’s 1-gram price rose Rp15,000 to Rp2,540,000 on Saturday, and buyback rose Rp35,000 to Rp2,259,000/gram, according to Logam Mulia (07:18 WIB). The spread narrowed to Rp281,000 (about 11.1%)."
+    "id": "Harga Antam 1 gram stagnan di Rp2.540.000 pada Minggu, dan buyback tetap Rp2.259.000/gram. Spread Rp281.000 (sekitar 11,1%). Dalam sepekan, harga 1 gram naik Rp21.000 dan buyback naik Rp71.000.",
+    "en": "Antam’s 1-gram price was unchanged at Rp2,540,000 on Sunday, and buyback held at Rp2,259,000/gram. The spread is Rp281,000 (about 11.1%). Over the week, the 1-gram price rose Rp21,000 and buyback rose Rp71,000."
   },
   "antam": {
     "buybackPerGram": 2259000,
     "sizes": [
-      {
-        "grams": 0.5,
-        "sell": 1320000
-      },
       {
         "grams": 1,
         "sell": 2540000
@@ -65,12 +61,12 @@
   },
   "others": {
     "galeri24": {
-      "sellPerGram": 2385000,
-      "buybackPerGram": 2247000
+      "sellPerGram": 2407000,
+      "buybackPerGram": 2267000
     },
     "ubs": {
-      "sellPerGram": 2408000,
-      "buybackPerGram": 2223000
+      "sellPerGram": 2430000,
+      "buybackPerGram": 2243000
     }
   },
   "history": [
@@ -371,6 +367,11 @@
     },
     {
       "date": "2026-12-05",
+      "sell1g": 2540000,
+      "buyback": 2259000
+    },
+    {
+      "date": "2026-12-06",
       "sell1g": 2540000,
       "buyback": 2259000
     }
