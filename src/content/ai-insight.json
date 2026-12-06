@@ -1,26 +1,30 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T10:25:00+07:00",
-  "sentiment": "bullish",
+  "generatedAt": "2026-12-06T10:10:00+07:00",
+  "sentiment": "neutral",
   "bullets": [
     {
-      "id": "Payrolls AS November turun 6.000, kontraksi pertama sejak Agustus, jauh di bawah perkiraan kenaikan sekitar 90.000; revisi Oktober dipangkas ke 144.000 dan upah per jam hanya naik 0,2%. Emas sempat jatuh ke $3.630, lalu berbalik naik: Trading Economics mencatat emas ditutup naik 1,69% ke $3.797 pada Jumat, dan emas berjangka mencatat kenaikan mingguan sekitar 3%.",
-      "en": "US November payrolls fell by 6,000, the first contraction since August and far below the roughly 90,000 gain expected; October was revised down to 144,000 and hourly wages rose just 0.2%. Gold briefly fell to $3,630, then turned higher: Trading Economics shows gold closing up 1.69% at $3,797 on Friday, and gold futures posted a weekly gain of about 3%."
+      "id": "Emas menutup pekan di sekitar $3.797, naik 1,69% pada Jumat setelah payrolls AS turun 6.000. Kitco mencatat spot di $3.794,89 saat survei mingguannya ditulis, naik 6,41% dalam sepekan. Kenaikan itu belum menghapus tren turun: emas masih turun sekitar 7,1% dalam sebulan dan sekitar 32% di bawah rekor $5.608 pada Januari.",
+      "en": "Gold ended the week around $3,797, up 1.69% on Friday after US payrolls fell by 6,000. Kitco showed spot at $3,794.89 when its weekly survey was written, up 6.41% on the week. The gain has not erased the downtrend: gold is still down about 7.1% on the month and about 32% below its $5,608 January record."
     },
     {
-      "id": "Yield Treasury 10 tahun turun 9 bps ke 5% dan indeks dolar melemah 0,23% ke 104,81. Meski begitu, CME FedWatch masih memperhitungkan sekitar 95% peluang kenaikan suku bunga 25 bps pada rapat Fed pekan depan; data yang lemah terutama memangkas peluang kenaikan 50 bps. Emas masih turun sekitar 7,1% dalam sebulan dan sekitar 32% di bawah rekor $5.608 pada Januari.",
-      "en": "The 10-year Treasury yield fell 9 bps to 5% and the dollar index slipped 0.23% to 104.81. Even so, CME FedWatch still prices about a 95% chance of a 25 bp hike at next week’s Fed meeting; the weak data mainly cut the odds of a 50 bp move. Gold is still down about 7.1% on the month and about 32% below its $5,608 January record."
+      "id": "Sentimen berbalik: dalam survei Kitco, 5 dari 11 analis Wall Street (45%) memperkirakan emas naik pekan depan, 2 (18%) turun dan 4 (36%) netral. Di Main Street, 52% dari 130 responden memperkirakan naik dan 31% turun, kembali bullish setelah tiga pekan bearish. Namun suku bunga berjangka masih memperhitungkan penuh kenaikan Fed 25 bps pekan depan.",
+      "en": "Sentiment has turned: in Kitco’s survey, 5 of 11 Wall Street analysts (45%) expect gold to rise next week, 2 (18%) expect a fall and 4 (36%) are neutral. On Main Street, 52% of 130 respondents expect gains and 31% losses, back to bullish after three bearish weeks. Still, rate futures fully price a 25 bp Fed hike next week."
     },
     {
-      "id": "Level yang diawasi: resistance di $3.800, lalu $3.870 (low 30 Oktober), $3.955 (SMA 50 hari) dan $4.000. Support di $3.630 (low Jumat), $3.570 (low 2 Desember) dan $3.421 (low 25 November). Terri-Leigh Bennett dari CMS Prime menilai selama $3.700 bertahan, penurunan kemungkinan dibeli. Agenda pekan depan: keputusan Fed dan data inflasi konsumen AS.",
-      "en": "Levels to watch: resistance at $3,800, then $3,870 (the October 30 low), $3,955 (the 50-day SMA) and $4,000. Support sits at $3,630 (Friday’s low), $3,570 (the December 2 low) and $3,421 (the November 25 low). CMS Prime’s Terri-Leigh Bennett says that as long as $3,700 holds, dips are likely to be bought. Next week: the Fed decision and US consumer inflation data."
+      "id": "Level yang diawasi: Marc Chandler dari Bannockburn melihat emas tertahan di dekat $3.786 dengan support sekitar $3.740, dan gagal menembus ke atas bisa mendorongnya kembali di bawah $3.600. Terri-Leigh Bennett dari CMS Prime menilai selama $3.700 bertahan, penurunan kemungkinan dibeli. Agenda utama: keputusan Fed pada Rabu (9/12) dan CPI AS November pada Kamis (10/12).",
+      "en": "Levels to watch: Bannockburn’s Marc Chandler sees gold stalling near $3,786 with support around $3,740, and says a failure to break higher could push it back below $3,600. CMS Prime’s Terri-Leigh Bennett says that as long as $3,700 holds, dips are likely to be bought. Key events: the Fed decision on Wednesday (Dec 9) and US November CPI on Thursday (Dec 10)."
     },
     {
-      "id": "Antam 1 gram naik Rp15.000 ke Rp2.540.000 dan buyback naik Rp35.000 ke Rp2.259.000, sehingga spread menyempit ke Rp281.000 (sekitar 11,1%). Galeri24 naik Rp22.000 ke Rp2.385.000 dengan buyback Rp2.247.000 (spread sekitar 5,8%), dan UBS naik Rp21.000 ke Rp2.408.000 dengan buyback Rp2.223.000 (sekitar 7,7%).",
-      "en": "Antam’s 1-gram bar rose Rp15,000 to Rp2,540,000 and buyback rose Rp35,000 to Rp2,259,000, narrowing the spread to Rp281,000 (about 11.1%). Galeri24 rose Rp22,000 to Rp2,385,000 with a Rp2,247,000 buyback (a spread of about 5.8%), and UBS rose Rp21,000 to Rp2,408,000 with a Rp2,223,000 buyback (about 7.7%)."
+      "id": "Antam 1 gram stagnan di Rp2.540.000 dengan buyback Rp2.259.000 (spread sekitar 11,1%); dalam sepekan harga naik Rp21.000 dan buyback Rp71.000. Galeri24 naik Rp22.000 ke Rp2.407.000 dengan buyback Rp2.267.000 (spread sekitar 5,8%), dan UBS naik Rp22.000 ke Rp2.430.000 dengan buyback Rp2.243.000 (sekitar 7,7%).",
+      "en": "Antam’s 1-gram bar was unchanged at Rp2,540,000 with a Rp2,259,000 buyback (a spread of about 11.1%); over the week the price rose Rp21,000 and buyback Rp71,000. Galeri24 rose Rp22,000 to Rp2,407,000 with a Rp2,267,000 buyback (a spread of about 5.8%), and UBS rose Rp22,000 to Rp2,430,000 with a Rp2,243,000 buyback (about 7.7%)."
     }
   ],
   "sources": [
+    {
+      "title": "Kitco: Wall Street abandons bearish bias after gold flirts with $3,800, Main Street reclaims bullish belief ahead of the Fed",
+      "url": "https://www.kitco.com/news/article/2026-12-04/wall-street-abandons-bearish-bias-after-gold-flirts-3800-main-street"
+    },
     {
       "title": "Kitco: Gold price bounce from near session lows after U.S. economy lost 6k jobs in November",
       "url": "https://www.kitco.com/news/article/2026-12-04/gold-price-bounce-near-session-lows-after-us-economy-lost-6k-jobs-november"
@@ -30,16 +34,8 @@
       "url": "https://tradingeconomics.com/commodity/gold"
     },
     {
-      "title": "TMGM (FXStreet): Gold rallies as US payrolls shrink, Fed hawkish bets unchanged",
-      "url": "https://www.tmgm.com/en-eu/analysis/market-news/article/gold-rallies-as-us-payrolls-shrink-fed-hawkish-bets-unchanged-202612041727"
-    },
-    {
-      "title": "GoldPrice.org: Gold rebounds as weak jobs report complicates Fed outlook",
-      "url": "https://goldprice.org/news/gold-rebounds-weak-jobs-report-complicates-fed-outlook"
-    },
-    {
-      "title": "Surabaya Inside: Harga Emas Hari Ini, 5 Desember 2026: Antam Naik Rp15 Ribu per Gram",
-      "url": "https://www.surabayainside.com/47305/harga-emas-hari-ini-5-desember-2026-antam-naik-rp15-ribu-per-gram"
+      "title": "Kumparan: Harga Emas dalam Sepekan: Antam Naik Rp 21 Ribu, Galeri24 Melesat Rp 35 Ribu",
+      "url": "https://kumparan.com/kumparanbisnis/harga-emas-dalam-sepekan-antam-naik-rp-21-ribu-galeri24-melesat-rp-35-ribu-28i4Uq1u0Bn"
     },
     {
       "title": "Galeri 24: Harga emas hari ini",

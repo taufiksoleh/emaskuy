@@ -55,9 +55,104 @@ const TEAM = { id: 'Tim EmasKuy', en: 'EmasKuy Team' };
 
 export const ARTICLES: Article[] = [
   {
+    slug: 'gold-weekly-gain-3800-fed-week-antam-flat',
+    category: 'market',
+    featured: true,
+    title: {
+      id: 'Emas Naik 6% Sepekan ke $3.797, Analis Kembali Bullish Jelang Pekan Fed',
+      en: 'Gold Gains 6% on the Week to $3,797 as Analysts Turn Bullish Ahead of Fed Week',
+    },
+    excerpt: {
+      id: 'Emas menutup pekan di sekitar $3.797 setelah naik 6,41% dalam sepekan, dan survei Kitco menunjukkan sikap bearish Wall Street hampir hilang. Namun Fed masih diperkirakan menaikkan suku bunga Rabu, disusul CPI Kamis. Antam 1 gram stagnan di Rp2.540.000, sementara Galeri24 dan UBS naik Rp22.000.',
+      en: 'Gold ended the week around $3,797 after a 6.41% weekly gain, and Kitco’s survey shows Wall Street’s bearish bias has almost vanished. But the Fed is still expected to hike on Wednesday, followed by CPI on Thursday. Antam’s 1-gram bar was flat at Rp2,540,000, while Galeri24 and UBS rose Rp22,000.',
+    },
+    sections: [
+      {
+        heading: { id: 'Pekan Terbaik dalam Beberapa Bulan', en: 'A Strong Week After a Long Slide' },
+        paragraphs: [
+          {
+            id: 'Emas ditutup naik 1,69% ke $3.797 pada Jumat, menurut Trading Economics, setelah payrolls AS November turun 6.000. Kitco mencatat spot di $3.794,89 saat survei mingguannya ditulis, naik 6,41% dalam sepekan. Pada Sabtu dan Minggu pasar global tutup, jadi level ini menjadi titik awal pekan depan.',
+            en: 'Gold closed up 1.69% at $3,797 on Friday, according to Trading Economics, after US November payrolls fell by 6,000. Kitco showed spot at $3,794.89 when its weekly survey was written, up 6.41% on the week. Global markets are shut on Saturday and Sunday, so this level is the starting point for next week.',
+          },
+          {
+            id: 'Kenaikan sepekan itu belum mengubah gambaran besar. Emas masih turun sekitar 7,1% dalam sebulan dan sekitar 9,6% dalam setahun. Dari rekor $5.608 pada Januari, harga sekarang masih sekitar 32% lebih rendah.',
+            en: 'That weekly gain has not changed the big picture. Gold is still down about 7.1% on the month and about 9.6% on the year. From the $5,608 January record, the price is still about 32% lower.',
+          },
+        ],
+      },
+      {
+        heading: { id: 'Sentimen Berbalik, tapi Belum Bulat', en: 'Sentiment Turns, but Not Unanimously' },
+        paragraphs: [
+          {
+            id: 'Survei mingguan Kitco menunjukkan perubahan suasana. Dari 11 analis Wall Street, 5 (45%) memperkirakan emas naik pekan depan, hanya 2 (18%) memperkirakan turun, dan 4 (36%) memilih menunggu Fed. Di Main Street, 67 dari 130 responden (52%) memperkirakan naik dan 40 (31%) turun, kembali bullish setelah tiga pekan bearish.',
+            en: 'Kitco’s weekly survey shows a change in mood. Of 11 Wall Street analysts, 5 (45%) expect gold to rise next week, only 2 (18%) expect a fall, and 4 (36%) are waiting for the Fed. On Main Street, 67 of 130 respondents (52%) expect gains and 40 (31%) losses, back to bullish after three bearish weeks.',
+          },
+          {
+            id: 'Alasan para bull beragam. James Stanley dari Forex.com melihat tanda-tanda dasar mulai terbentuk, dan Rich Checkan dari Asset Strategies International menilai emas memantul dari kondisi jenuh jual. Sebaliknya, Alex Kuptsikevich dari FxPro memperingatkan pantulan ini bisa berbalik kapan saja.',
+            en: 'The bulls’ reasons vary. Forex.com’s James Stanley sees the makings of a bottom, and Asset Strategies International’s Rich Checkan says gold is rebounding from oversold levels. On the other side, FxPro’s Alex Kuptsikevich warns that the rebound could reverse at any moment.',
+          },
+        ],
+      },
+      {
+        heading: { id: 'Rabu Fed, Kamis CPI: Level yang Diawasi', en: 'Fed on Wednesday, CPI on Thursday: Levels to Watch' },
+        paragraphs: [
+          {
+            id: 'Suku bunga berjangka masih memperhitungkan penuh kenaikan Fed 25 bps pada Rabu (9/12), dan pasar memperkirakan setidaknya dua kenaikan. Kevin Grady dari Phoenix Futures and Options menilai Fed bisa saja menahan suku bunga, dan emas akan menguat bila itu terjadi. Sehari kemudian, CPI AS November akan menguji apakah inflasi masih membenarkan kenaikan lanjutan.',
+            en: 'Rate futures still fully price a 25 bp Fed hike on Wednesday (Dec 9), and markets expect at least two increases. Phoenix Futures and Options’ Kevin Grady thinks the Fed could hold rates instead, and expects gold to rally if it does. A day later, US November CPI will test whether inflation still justifies further hikes.',
+          },
+          {
+            id: 'Marc Chandler dari Bannockburn melihat emas tertahan di dekat $3.786 dengan support sekitar $3.740; jika gagal menembus ke atas, emas bisa kembali di bawah $3.600. Terri-Leigh Bennett dari CMS Prime menilai selama $3.700 bertahan, penurunan kemungkinan dibeli.',
+            en: 'Bannockburn’s Marc Chandler sees gold stalling near $3,786 with support around $3,740; if it fails to break higher, gold could fall back below $3,600. CMS Prime’s Terri-Leigh Bennett says that as long as $3,700 holds, dips are likely to be bought.',
+          },
+        ],
+      },
+      {
+        heading: { id: 'Antam Diam, Galeri24 dan UBS Naik', en: 'Antam Holds While Galeri24 and UBS Rise' },
+        paragraphs: [
+          {
+            id: 'Logam Mulia tidak mengubah harga Antam pada Minggu: 1 gram tetap Rp2.540.000 dan buyback Rp2.259.000 per gram, dengan spread Rp281.000 atau sekitar 11,1%. Dalam sepekan sejak 30 November, harga jual naik Rp21.000, sedangkan buyback naik jauh lebih besar, Rp71.000.',
+            en: 'Logam Mulia left Antam’s prices unchanged on Sunday: the 1-gram bar stayed at Rp2,540,000 and buyback at Rp2,259,000 per gram, a spread of Rp281,000 or about 11.1%. Over the week since November 30, the selling price rose Rp21,000, while buyback rose far more, by Rp71,000.',
+          },
+          {
+            id: 'Galeri24 naik Rp22.000 ke Rp2.407.000 dengan buyback Rp2.267.000 (spread sekitar 5,8%), dan UBS naik Rp22.000 ke Rp2.430.000 dengan buyback Rp2.243.000 (sekitar 7,7%). Galeri24 kini Rp133.000 lebih murah dari Antam per gram dan UBS Rp110.000 lebih murah. Buyback Galeri24 bahkan Rp8.000 di atas buyback Antam.',
+            en: 'Galeri24 rose Rp22,000 to Rp2,407,000 with a Rp2,267,000 buyback (a spread of about 5.8%), and UBS rose Rp22,000 to Rp2,430,000 with a Rp2,243,000 buyback (about 7.7%). Galeri24 is now Rp133,000 cheaper than Antam per gram and UBS Rp110,000 cheaper. Galeri24’s buyback is even Rp8,000 above Antam’s.',
+          },
+        ],
+      },
+      {
+        heading: { id: 'Playbook untuk Investor Rupiah', en: 'A Playbook for Rupiah Investors' },
+        paragraphs: [
+          {
+            id: 'Ada dua skenario. Jika Fed menaikkan 25 bps tetapi memberi sinyal lebih hati-hati, atau CPI melunak, emas bisa mencoba menembus $3.800. Jika Fed atau CPI terdengar lebih keras, area $3.740 dan $3.700 menjadi ujian pertama, dan $3.600 kembali relevan bila keduanya jebol.',
+            en: 'There are two scenarios. If the Fed hikes 25 bps but signals more caution, or CPI cools, gold could try to break above $3,800. If the Fed or CPI sounds tougher, the $3,740 and $3,700 areas are the first test, and $3,600 comes back into play if both give way.',
+          },
+          {
+            id: 'Karena harga Antam baru bergerak mengikuti pasar global pada hari kerja, pekan dengan dua data besar seperti ini cocok untuk cicilan rutin (DCA) ketimbang pembelian sekaligus. Bandingkan juga spread antarmerek sebelum membeli. Artikel ini analisis edukatif, bukan nasihat keuangan personal. Sesuaikan keputusan dengan tujuan dan profil risiko Anda.',
+            en: 'Because Antam’s prices follow global markets on working days, a week with two big events like this suits regular instalments (DCA) better than a lump-sum purchase. Compare spreads across brands before buying, too. This article is educational analysis, not personal financial advice. Match decisions to your own goals and risk profile.',
+          },
+        ],
+      },
+    ],
+    pullQuote: {
+      id: 'Bearish Wall Street hampir hilang, tetapi keputusan Fed dan CPI pekan depan yang akan menentukan apakah $3.800 bisa ditembus.',
+      en: 'Wall Street’s bears have nearly vanished, but next week’s Fed decision and CPI will decide whether $3,800 can be broken.',
+    },
+    callout: 'rates',
+    image: withBase('/article-gold-fed-week-3800.png'),
+    publishedAt: Date.parse('2026-12-06T03:15:00Z'),
+    readMinutes: 5,
+    author: TEAM,
+    sources: [
+      { title: 'Kitco: Wall Street abandons bearish bias after gold flirts with $3,800, Main Street reclaims bullish belief ahead of the Fed', url: 'https://www.kitco.com/news/article/2026-12-04/wall-street-abandons-bearish-bias-after-gold-flirts-3800-main-street' },
+      { title: 'Kitco: Gold price bounce from near session lows after U.S. economy lost 6k jobs in November', url: 'https://www.kitco.com/news/article/2026-12-04/gold-price-bounce-near-session-lows-after-us-economy-lost-6k-jobs-november' },
+      { title: 'Trading Economics: Gold', url: 'https://tradingeconomics.com/commodity/gold' },
+      { title: 'Kumparan: Harga Emas dalam Sepekan: Antam Naik Rp 21 Ribu, Galeri24 Melesat Rp 35 Ribu', url: 'https://kumparan.com/kumparanbisnis/harga-emas-dalam-sepekan-antam-naik-rp-21-ribu-galeri24-melesat-rp-35-ribu-28i4Uq1u0Bn' },
+      { title: 'Galeri 24: Harga emas hari ini', url: 'https://galeri24.co.id/harga-emas/' },
+    ],
+  },
+  {
     slug: 'gold-near-3800-payrolls-contract-antam-2540000',
     category: 'macro',
-    featured: true,
     title: {
       id: 'Payrolls Minus 6.000, Emas Mendekati $3.800 dan Antam Naik ke Rp2.540.000',
       en: 'Payrolls Shrink by 6,000 as Gold Nears $3,800 and Antam Rises to Rp2,540,000',
