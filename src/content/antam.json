@@ -1,61 +1,65 @@
 {
   "schemaVersion": 1,
-  "priceDate": "2026-12-06",
-  "updatedAt": "2026-12-06T10:05:00+07:00",
+  "priceDate": "2026-12-07",
+  "updatedAt": "2026-12-07T10:05:00+07:00",
   "source": {
-    "name": "Logam Mulia (dikutip Kumparan)",
-    "url": "https://kumparan.com/kumparanbisnis/harga-emas-dalam-sepekan-antam-naik-rp-21-ribu-galeri24-melesat-rp-35-ribu-28i4Uq1u0Bn"
+    "name": "Logam Mulia (dikutip CNN Indonesia)",
+    "url": "https://www.cnnindonesia.com/ekonomi/20261207090000-92-1435710/harga-emas-antam-berkilau-ke-level-rp2550-juta-hari-ini"
   },
   "note": {
-    "id": "Harga Antam 1 gram stagnan di Rp2.540.000 pada Minggu, dan buyback tetap Rp2.259.000/gram. Spread Rp281.000 (sekitar 11,1%). Dalam sepekan, harga 1 gram naik Rp21.000 dan buyback naik Rp71.000.",
-    "en": "Antam’s 1-gram price was unchanged at Rp2,540,000 on Sunday, and buyback held at Rp2,259,000/gram. The spread is Rp281,000 (about 11.1%). Over the week, the 1-gram price rose Rp21,000 and buyback rose Rp71,000."
+    "id": "Harga Antam 1 gram naik Rp10.000 ke Rp2.550.000 pada Senin, dan buyback naik Rp16.000 ke Rp2.275.000/gram. Spread Rp275.000 (sekitar 10,8%), lebih sempit dari kemarin.",
+    "en": "Antam’s 1-gram price rose Rp10,000 to Rp2,550,000 on Monday, and buyback rose Rp16,000 to Rp2,275,000/gram. The spread is Rp275,000 (about 10.8%), narrower than yesterday."
   },
   "antam": {
-    "buybackPerGram": 2259000,
+    "buybackPerGram": 2275000,
     "sizes": [
       {
+        "grams": 0.5,
+        "sell": 1325000
+      },
+      {
         "grams": 1,
-        "sell": 2540000
+        "sell": 2550000
       },
       {
         "grams": 2,
-        "sell": 5020000
+        "sell": 5040000
       },
       {
         "grams": 3,
-        "sell": 7505000
+        "sell": 7535000
       },
       {
         "grams": 5,
-        "sell": 12475000
+        "sell": 12525000
       },
       {
         "grams": 10,
-        "sell": 24895000
+        "sell": 24995000
       },
       {
         "grams": 25,
-        "sell": 62112000
+        "sell": 62362000
       },
       {
         "grams": 50,
-        "sell": 124145000
+        "sell": 124645000
       },
       {
         "grams": 100,
-        "sell": 248212000
+        "sell": 249212000
       },
       {
         "grams": 250,
-        "sell": 620265000
+        "sell": 622765000
       },
       {
         "grams": 500,
-        "sell": 1240320000
+        "sell": 1245320000
       },
       {
         "grams": 1000,
-        "sell": 2480600000
+        "sell": 2490600000
       }
     ]
   },
@@ -374,6 +378,11 @@
       "date": "2026-12-06",
       "sell1g": 2540000,
       "buyback": 2259000
+    },
+    {
+      "date": "2026-12-07",
+      "sell1g": 2550000,
+      "buyback": 2275000
     }
   ]
 }
