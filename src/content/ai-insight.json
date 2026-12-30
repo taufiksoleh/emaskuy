@@ -1,49 +1,45 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T10:15:00+07:00",
-  "sentiment": "neutral",
+  "generatedAt": "2026-12-30T10:05:00+07:00",
+  "sentiment": "bearish",
   "bullets": [
     {
-      "id": "Emas membuka pekan Fed dengan bolak-balik. Spot sempat naik hingga 0,6% ke sekitar $3.819 pada 00:34 GMT, kenaikan hari keempat beruntun, lalu berbalik turun 0,8% ke $3.759,57 pada pagi Asia setelah menyentuh level tertinggi dua pekan. Trading Economics mencatat emas di $3.770,78, turun 0,69% dari penutupan Jumat sekitar $3.797.",
-      "en": "Gold opened Fed week with a whipsaw. Spot rose as much as 0.6% to around $3,819 at 00:34 GMT, a fourth straight daily gain, then turned down 0.8% to $3,759.57 in the Asian morning after touching a two-week high. Trading Economics showed gold at $3,770.78, down 0.69% from Friday’s close near $3,797."
+      "id": "Emas tergelincir di bawah $3.550. Spot turun 1,5% ke $3.540,74 pada Selasa sore waktu New York, dan emas berjangka Februari turun 1,1% ke $3.564,20. Dari pembukaan sekitar $3.603, harga ditutup di sekitar $3.542, lalu bergerak di $3.549 pada 09:12 WIB Rabu. Perak ikut turun 2,1% ke $40,99.",
+      "en": "Gold slipped below $3,550. Spot fell 1.5% to $3,540.74 by Tuesday afternoon in New York, and February gold futures fell 1.1% to $3,564.20. From an open near $3,603, the price closed around $3,542, then traded at $3,549 at 09:12 WIB on Wednesday. Silver fell 2.1% to $40.99."
     },
     {
-      "id": "Pemicunya adalah reposisi jelang keputusan Fed Rabu (9/12). CME FedWatch memperhitungkan peluang 95% kenaikan 25 bps, dan swap suku bunga masih mengarah ke pengetatan lanjutan tahun depan, meski ekspektasinya mereda setelah data tenaga kerja melemah. Gambaran besarnya masih berat: emas turun 8,93% sebulan, 10,01% setahun, dan berada di jalur kinerja tahunan terlemah sejak 2013.",
-      "en": "The trigger is repositioning before Wednesday’s Fed decision (Dec 9). CME FedWatch prices a 95% chance of a 25 bp hike, and rate swaps still point to more tightening next year, though those expectations eased after weaker labour data. The big picture is still heavy: gold is down 8.93% on the month, 10.01% on the year and on track for its weakest annual performance since 2013."
+      "id": "Tekanannya datang dari dolar dan imbal hasil. Yield Treasury 10 tahun sempat ke 5,105%, tertinggi hampir empat pekan, dan ditutup naik 2,8 bps di 5,063%. Indeks dolar di sekitar 106,77 dan di jalur kenaikan tahunan terkuat sejak 2015. CME FedWatch memperhitungkan peluang 83,8% kenaikan 25 bps pada Januari dan 62,1% pada Maret. Emas turun sekitar 17,8% tahun ini, penurunan tahunan terdalam sejak 2013.",
+      "en": "The pressure comes from the dollar and yields. The 10-year Treasury yield reached 5.105%, a near four-week high, and closed 2.8 bps higher at 5.063%. The dollar index is around 106.77 and on track for its strongest yearly gain since 2015. CME FedWatch prices an 83.8% chance of a 25 bp hike in January and 62.1% in March. Gold is down about 17.8% this year, its steepest annual drop since 2013."
     },
     {
-      "id": "Level yang diawasi: area $3.800–$3.819 menjadi hambatan terdekat setelah gagal bertahan di atasnya. Di bawah, Marc Chandler dari Bannockburn menyebut support sekitar $3.740, dan Terri-Leigh Bennett dari CMS Prime menilai penurunan kemungkinan dibeli selama $3.700 bertahan. Setelah Fed pada Rabu, CPI AS November rilis Kamis (10/12).",
-      "en": "Levels to watch: the $3,800–$3,819 area is the nearest hurdle after gold failed to hold above it. Below, Bannockburn’s Marc Chandler cites support around $3,740, and CMS Prime’s Terri-Leigh Bennett says dips are likely to be bought as long as $3,700 holds. After the Fed on Wednesday, US November CPI is due on Thursday (Dec 10)."
+      "id": "Level yang diawasi: support terdekat $3.530–$3.540, di batas bawah Bollinger. Hambatan pertama $3.550–$3.568, lalu SMA 20 hari di sekitar $3.680 dan batas atas Bollinger di $3.830. RSI 37,25 belum jenuh jual. Pemicu berikutnya adalah risalah rapat Fed Desember yang rilis Rabu (30/12) waktu AS.",
+      "en": "Levels to watch: nearest support is $3,530–$3,540, at the lower Bollinger band. The first hurdle is $3,550–$3,568, then the 20-day SMA near $3,680 and the upper Bollinger band at $3,830. An RSI of 37.25 is not yet oversold. The next trigger is the Fed’s December meeting minutes, due on Wednesday (Dec 30) US time."
     },
     {
-      "id": "Antam 1 gram naik Rp10.000 ke Rp2.550.000 dan buyback naik Rp16.000 ke Rp2.275.000, sehingga spread menyempit ke Rp275.000 (sekitar 10,8%). Galeri24 tetap Rp2.407.000 dengan buyback Rp2.267.000 (sekitar 5,8%) dan UBS tetap Rp2.430.000 dengan buyback Rp2.243.000 (sekitar 7,7%). Pembelian bank sentral dan pulihnya arus ETF emas fisik masih menopang harga.",
-      "en": "Antam’s 1-gram bar rose Rp10,000 to Rp2,550,000 and buyback rose Rp16,000 to Rp2,275,000, narrowing the spread to Rp275,000 (about 10.8%). Galeri24 held at Rp2,407,000 with a Rp2,267,000 buyback (about 5.8%) and UBS held at Rp2,430,000 with a Rp2,243,000 buyback (about 7.7%). Central-bank buying and a recovery in physically backed gold ETF flows continue to support prices."
+      "id": "Antam 1 gram turun Rp10.000 ke Rp2.414.000 dan buyback turun lebih dalam, Rp28.000, ke Rp2.120.000, sehingga spread melebar ke Rp294.000 (sekitar 12,2%). Galeri24 di Rp2.318.000 dengan buyback Rp2.184.000 (sekitar 5,8%) dan UBS di Rp2.341.000 dengan buyback Rp2.160.000 (sekitar 7,7%). Rupiah di sekitar Rp18.479 per dolar ikut meredam penurunan harga lokal.",
+      "en": "Antam’s 1-gram bar fell Rp10,000 to Rp2,414,000 and buyback fell further, by Rp28,000, to Rp2,120,000, widening the spread to Rp294,000 (about 12.2%). Galeri24 is at Rp2,318,000 with a Rp2,184,000 buyback (about 5.8%) and UBS at Rp2,341,000 with a Rp2,160,000 buyback (about 7.7%). A rupiah near Rp18,479 per dollar is cushioning the local price drop."
     }
   ],
   "sources": [
     {
-      "title": "Investing.com: Gold rises for fourth day as traders reassess Fed rate outlook ahead of meeting",
-      "url": "https://www.investing.com/news/commodities-news/gold-rises-for-fourth-day-as-traders-reassess-fed-rate-outlook-ahead-of-meeting-5069815"
+      "title": "GazeWire: Gold Falls as Dollar Rises Ahead of Fed Minutes",
+      "url": "https://gazewire.com/economy/precious-metals/gold-drops-over-1-on-strengthening-dollar-and-yields"
     },
     {
-      "title": "IUX: Gold retreats from over two-week high as investors await US Federal Reserve meeting",
-      "url": "https://www.iux24.com/news/gold-retreats-from-over-two-week-high-as-investors-await-us-federal-reserve-meeting-20261207/"
+      "title": "TMGM: Gold drops below $3,550 ahead of Fed Minutes, on course for worst year since 2013",
+      "url": "https://www.tmgm.com/en-eu/analysis/market-news/article/gold-slumps-below-3-550-set-for-weakest-year-since-2013-ahead-of-fed-minutes-202612292258"
     },
     {
       "title": "Trading Economics: Gold",
       "url": "https://tradingeconomics.com/commodity/gold"
     },
     {
-      "title": "Kitco: Wall Street abandons bearish bias after gold flirts with $3,800, Main Street reclaims bullish belief ahead of the Fed",
-      "url": "https://www.kitco.com/news/article/2026-12-04/wall-street-abandons-bearish-bias-after-gold-flirts-3800-main-street"
+      "title": "Industry.co.id: Harga Emas Hari Ini 30 Desember 2026: Antam Rp2.414.000, Buyback Turun Rp28.000 ke Rp2.120.000",
+      "url": "https://www.industry.co.id/read/161405/harga-emas-hari-ini-30-desember-2026-antam-rp2-414-000-buyback-turun-rp28-000-ke-rp2-120-000"
     },
     {
-      "title": "CNN Indonesia: Harga Emas Antam Berkilau ke Level Rp2,550 Juta Hari Ini",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261207090000-92-1435710/harga-emas-antam-berkilau-ke-level-rp2550-juta-hari-ini"
-    },
-    {
-      "title": "Investor Trust: Harga Emas Antam (ANTM) dan Buyback Hari Ini, Simak Daftar Terbarunya",
-      "url": "https://investortrust.id/business/124772/harga-emas-antam-antm-dan-buyback-hari-ini-simak-daftar-terbarunya"
+      "title": "Liputan6: Harga Emas Antam 30 Desember 2026 Lebih Murah Rp 10 Ribu, Simak Rincian di Sini",
+      "url": "https://www.liputan6.com/bisnis/read/8362061/harga-emas-antam-30-desember-2026-lebih-murah-rp-10-ribu-simak-rincian-di-sini"
     },
     {
       "title": "Galeri 24: Harga emas hari ini",
