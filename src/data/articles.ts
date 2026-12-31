@@ -55,9 +55,104 @@ const TEAM = { id: 'Tim EmasKuy', en: 'EmasKuy Team' };
 
 export const ARTICLES: Article[] = [
   {
+    slug: 'gold-near-five-week-low-hawkish-fed-minutes-antam-2412000',
+    category: 'macro',
+    featured: true,
+    title: {
+      id: 'Risalah Fed Hawkish, Emas Dekat Terendah Lima Pekan di $3.522',
+      en: 'Hawkish Fed Minutes Leave Gold Near a Five-Week Low at $3,522',
+    },
+    excerpt: {
+      id: 'Risalah rapat Desember menunjukkan hampir semua pejabat Fed melihat kenaikan suku bunga lanjutan, dan dua sempat menimbang 50 bps. Emas turun 0,57% ke $3.522 saat dolar menyentuh 107,02. Antam 1 gram turun Rp2.000 ke Rp2.412.000, buyback turun Rp7.000, dan spread melebar ke sekitar 12,4%.',
+      en: 'The December minutes showed almost all Fed officials expect further rate hikes, and two weighed 50 bp. Gold fell 0.57% to $3,522 as the dollar touched 107.02. Antam’s 1-gram bar fell Rp2,000 to Rp2,412,000, buyback fell Rp7,000, and the spread widened to about 12.4%.',
+    },
+    sections: [
+      {
+        heading: { id: 'Isi Risalah: Kenaikan Lanjutan', en: 'What the Minutes Said: More Hikes' },
+        paragraphs: [
+          {
+            id: 'Risalah rapat Fed 8–9 Desember yang rilis Rabu sore waktu AS menegaskan arah pengetatan. Kenaikan 25 bps ke kisaran 4,00%–4,25% disetujui bulat, tetapi dua peserta sempat melihat alasan untuk kenaikan 50 bps. Hampir semua peserta menilai kenaikan lanjutan kemungkinan tepat, dan sebagian besar menilai kemajuan menuju target inflasi 2% telah macet.',
+            en: 'Minutes of the Fed’s Dec 8–9 meeting, released Wednesday afternoon US time, confirmed the tightening path. The 25 bp hike to a 4.00%–4.25% range was unanimous, but two participants had seen merit in a 50 bp move. Almost all participants judged further increases likely appropriate, and most judged that progress toward the 2% inflation target had stalled.',
+          },
+          {
+            id: 'Beberapa peserta bahkan menyebut kenaikan lebih dari 25 bps bisa tepat jika inflasi tidak menunjukkan kemajuan meyakinkan. Staf Fed menaikkan proyeksi inflasinya dibanding Oktober dan menilai risikonya condong ke atas, dengan inflasi baru diperkirakan sekitar 2% pada 2029.',
+            en: 'A couple of participants even said hikes larger than 25 bp could become appropriate if inflation fails to show convincing progress. Fed staff raised their inflation forecast from October and saw the risks skewed to the upside, with inflation only expected to reach about 2% in 2029.',
+          },
+        ],
+      },
+      {
+        heading: { id: 'Reaksi Emas, Dolar dan Yield', en: 'How Gold, the Dollar and Yields Reacted' },
+        paragraphs: [
+          {
+            id: 'Emas spot turun $20,20 atau 0,57% ke $3.522,00 pada pukul 16.38 waktu New York, setelah bergerak antara $3.513,00 dan $3.573,70. Sehari sebelumnya emas sudah turun 1,5% ke $3.540-an. Perak turun 1,83% ke $40,32 dan mendekati $40, sementara Dow turun 0,98% dan S&P 500 turun 0,84%.',
+            en: 'Spot gold fell $20.20, or 0.57%, to $3,522.00 at 4:38 p.m. New York time, after trading between $3,513.00 and $3,573.70. A day earlier gold had already fallen 1.5% to the $3,540s. Silver fell 1.83% to $40.32, approaching $40, while the Dow fell 0.98% and the S&P 500 fell 0.84%.',
+          },
+          {
+            id: 'Indeks dolar sempat menyentuh 107,02, dekat tertinggi 22 bulan, dan yield Treasury 30 tahun naik ke 5,470%, kenaikan sepuluh sesi beruntun. Yield 10 tahun sedikit turun tetapi tetap di atas 5%. Pasar kini memperhitungkan peluang sekitar 60% untuk kenaikan 25 bps pada Januari dan Maret, naik dari sekitar 40% sebulan lalu. Satu-satunya keringanan datang dari minyak: WTI turun 3,26% ke $76,36.',
+            en: 'The dollar index touched 107.02, near a 22-month high, and the 30-year Treasury yield rose to 5.470%, a tenth straight session of gains. The 10-year yield eased slightly but stayed above 5%. Markets now price about a 60% chance of 25 bp hikes in both January and March, up from about 40% a month ago. The only relief came from oil: WTI fell 3.26% to $76.36.',
+          },
+        ],
+      },
+      {
+        heading: { id: 'Tutup Tahun dan Level Kunci', en: 'Year-End and Key Levels' },
+        paragraphs: [
+          {
+            id: 'Emas menutup 2026 sebagai tahun terburuk sejak 2013, turun lebih dari 17% dan lebih dari 36% di bawah rekor Januari $5.594,82. Sejak update kami pada 7 Desember, saat emas di $3.770,78, harga sudah turun sekitar 6,6%.',
+            en: 'Gold is closing 2026 as its worst year since 2013, down more than 17% and more than 36% below January’s $5,594.82 record. Since our update on December 7, when gold was at $3,770.78, the price has fallen about 6.6%.',
+          },
+          {
+            id: 'Support pertama ada di $3.513, low hari Rabu, lalu $3.503 dan $3.422. Hambatan ada di $3.567, $3.573 dan $3.595. Data berikutnya adalah klaim pengangguran mingguan AS pada Kamis, yang diperkirakan sekitar 188.000 dari 181.000. Klaim yang tetap rendah akan memperkuat argumen Fed untuk terus menaikkan suku bunga.',
+            en: 'First support is $3,513, Wednesday’s low, then $3,503 and $3,422. Resistance sits at $3,567, $3,573 and $3,595. The next data point is Thursday’s US weekly jobless claims, expected around 188,000 from 181,000. Claims that stay low would strengthen the Fed’s case for further hikes.',
+          },
+        ],
+      },
+      {
+        heading: { id: 'Antam Hanya Turun Rp2.000', en: 'Antam Down Only Rp2,000' },
+        paragraphs: [
+          {
+            id: 'Logam Mulia menurunkan Antam 1 gram Rp2.000 ke Rp2.412.000, sementara buyback turun Rp7.000 ke Rp2.113.000 per gram. Spread melebar dari Rp294.000 ke Rp299.000, atau sekitar 12,4% dari harga beli. Artinya, buyback perlu naik sekitar 14,2% agar sama dengan harga beli hari ini.',
+            en: 'Logam Mulia cut Antam’s 1-gram bar by Rp2,000 to Rp2,412,000, while buyback fell Rp7,000 to Rp2,113,000 per gram. The spread widened from Rp294,000 to Rp299,000, or about 12.4% of the purchase price. That means buyback would need to rise about 14.2% to match today’s purchase price.',
+          },
+          {
+            id: 'Merek lain turun lebih banyak. Galeri24 turun Rp11.000 ke Rp2.307.000 dengan buyback Rp2.173.000 (spread sekitar 5,8%), dan UBS turun Rp12.000 ke Rp2.329.000 dengan buyback Rp2.149.000 (sekitar 7,7%). Galeri24 kini Rp105.000 lebih murah dari Antam dan UBS Rp83.000 lebih murah, sementara buyback Antam Rp60.000 di bawah Galeri24 dan Rp36.000 di bawah UBS.',
+            en: 'Other brands fell more. Galeri24 fell Rp11,000 to Rp2,307,000 with a Rp2,173,000 buyback (a spread of about 5.8%), and UBS fell Rp12,000 to Rp2,329,000 with a Rp2,149,000 buyback (about 7.7%). Galeri24 is now Rp105,000 cheaper than Antam and UBS Rp83,000 cheaper, while Antam’s buyback is Rp60,000 below Galeri24’s and Rp36,000 below UBS’s.',
+          },
+        ],
+      },
+      {
+        heading: { id: 'Playbook Menyambut 2027', en: 'A Playbook for 2027' },
+        paragraphs: [
+          {
+            id: 'Selama Fed memberi sinyal kenaikan lanjutan dan dolar bertahan di dekat 107, tekanan terhadap emas kemungkinan berlanjut. Jika $3.513 jebol, area $3.422 menjadi ujian berikutnya. Sebaliknya, data tenaga kerja yang melunak atau dolar yang mundur bisa membuka ruang pemantulan ke $3.567–$3.595. Likuiditas tipis di sekitar tahun baru bisa membuat gerakan lebih tajam.',
+            en: 'As long as the Fed signals further hikes and the dollar holds near 107, pressure on gold is likely to persist. If $3,513 breaks, the $3,422 area is the next test. Conversely, softer labour data or a retreating dollar could open room for a bounce to $3,567–$3,595. Thin liquidity around New Year can make moves sharper.',
+          },
+          {
+            id: 'Bagi yang menabung emas, harga yang lebih rendah adalah kesempatan mencicil (DCA) dengan jumlah tetap, bukan alasan membeli sekaligus. Dengan spread Antam di sekitar 12,4%, emas fisik paling cocok untuk jangka panjang, dan selisih harga antarmerek layak dibandingkan. Artikel ini analisis edukatif, bukan nasihat keuangan personal. Sesuaikan keputusan dengan tujuan dan profil risiko Anda.',
+            en: 'For those saving in gold, lower prices are a chance to buy in fixed instalments (DCA), not a reason for a lump-sum purchase. With Antam’s spread around 12.4%, physical gold suits the long term best, and price gaps between brands are worth comparing. This article is educational analysis, not personal financial advice. Match decisions to your own goals and risk profile.',
+          },
+        ],
+      },
+    ],
+    pullQuote: {
+      id: 'Fed belum selesai menaikkan suku bunga, dan emas menutup tahun dengan beban itu.',
+      en: 'The Fed is not done hiking, and gold is closing the year under that weight.',
+    },
+    callout: 'rates',
+    image: withBase('/article-gold-hawkish-fed-minutes.png'),
+    publishedAt: Date.parse('2026-12-31T02:55:00Z'),
+    readMinutes: 5,
+    author: TEAM,
+    sources: [
+      { title: 'Kitco: FOMC minutes show Fed sees more hikes needed in 2027, two voters favored 50-bps hike in December', url: 'https://www.kitco.com/news/article/2026-12-30/fomc-minutes-show-fed-sees-more-hikes-needed-2027-two-voters-favored-50-bps' },
+      { title: 'Kitco: Gold and silver extend losses as hawkish Fed minutes sink Wall Street, crude oil tumbles', url: 'https://www.kitco.com/news/article/2026-12-30/gold-and-silver-extend-losses-hawkish-fed-minutes-sink-wall-street-crude' },
+      { title: 'Liputan6: Harga Emas Antam 31 Desember 2026 Melemah, Buyback Turun Rp 7.000', url: 'https://www.liputan6.com/bisnis/read/8362614/harga-emas-antam-31-desember-2026-melemah-buyback-turun-rp-7000' },
+      { title: 'CNBC Indonesia: Harga Emas Antam Logam Mulia Hari Ini Turun Lagi, Buyback Jatuh Rp7000', url: 'https://www.cnbcindonesia.com/research/20261231084818-128-798639/harga-emas-antam-logam-mulia-hari-ini-turun-lagi-buyback-jatuh-rp7000' },
+      { title: 'Galeri 24: Harga emas hari ini', url: 'https://galeri24.co.id/harga-emas/' },
+    ],
+  },
+  {
     slug: 'gold-slips-below-3550-yields-fed-minutes-antam-2414000',
     category: 'market',
-    featured: true,
     title: {
       id: 'Emas Tergelincir di Bawah $3.550 Jelang Risalah Fed, Antam Turun ke Rp2.414.000',
       en: 'Gold Slips Below $3,550 Ahead of the Fed Minutes as Antam Falls to Rp2,414,000',
