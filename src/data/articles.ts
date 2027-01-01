@@ -55,9 +55,105 @@ const TEAM = { id: 'Tim EmasKuy', en: 'EmasKuy Team' };
 
 export const ARTICLES: Article[] = [
   {
+    slug: 'gold-ends-2026-with-rebound-3576-antam-2427000',
+    category: 'market',
+    featured: true,
+    title: {
+      id: 'Emas Tutup 2026 dengan Rebound ke $3.576, Antam Naik ke Rp2.427.000',
+      en: 'Gold Ends 2026 With a Rebound to $3,576 as Antam Rises to Rp2,427,000',
+    },
+    excerpt: {
+      id: 'Di hari perdagangan terakhir 2026, emas naik 1,45% ke $3.576 karena ketegangan geopolitik dan tarif tembaga AS. Tetapi yield 10 tahun di atas 5% dan peluang kenaikan Fed Januari sekitar 87% masih membebani. Antam 1 gram naik Rp2.000 ke Rp2.427.000 dan buyback naik Rp4.000 ke Rp2.143.000.',
+      en: 'On the last trading day of 2026, gold rose 1.45% to $3,576 on geopolitical tension and US copper tariffs. But a 10-year yield above 5% and roughly 87% odds of a January Fed hike still weigh on it. Antam’s 1-gram bar rose Rp2,000 to Rp2,427,000 and buyback rose Rp4,000 to Rp2,143,000.',
+    },
+    sections: [
+      {
+        heading: { id: 'Rebound di Hari Terakhir', en: 'A Rebound on the Last Day' },
+        paragraphs: [
+          {
+            id: 'Emas menutup 2026 dengan kenaikan. Spot naik $51,10 atau 1,45% ke $3.576,20 pada Kamis sore waktu New York, setelah bergerak di kisaran $3.508,50–$3.594,80. Artinya emas sempat menguji level di bawah low Rabu sebelum berbalik naik lebih dari $80 dari titik terendahnya.',
+            en: 'Gold closed out 2026 with a gain. Spot rose $51.10, or 1.45%, to $3,576.20 by Thursday afternoon in New York, after trading in a $3,508.50–$3,594.80 range. That means gold tested below Wednesday’s low before turning more than $80 higher from its bottom.',
+          },
+          {
+            id: 'Perak bergerak lebih tajam, naik 4,41% ke $42,15. Kitco mencatat pemicunya adalah kekhawatiran eskalasi di Timur Tengah, termasuk kemungkinan serangan baru AS ke Iran, serta tarif AS 15% atas impor tembaga olahan yang berlaku mulai 1 Januari 2027. Tembaga berjangka New York sempat melonjak hingga 18% dalam sehari.',
+            en: 'Silver moved more sharply, rising 4.41% to $42.15. Kitco said the drivers were fears of escalation in the Middle East, including possible new US strikes on Iran, and a 15% US tariff on refined copper imports that takes effect on Jan 1, 2027. New York copper futures jumped as much as 18% intraday.',
+          },
+        ],
+      },
+      {
+        heading: { id: 'Kenapa Rebound Belum Cukup', en: 'Why the Rebound Is Not Enough' },
+        paragraphs: [
+          {
+            id: 'Faktor yang menekan emas sepanjang Desember belum berubah. Yield obligasi AS 10 tahun sekitar 5,208%, penutupan akhir tahun pertama di atas 5% sejak 2001, dan indeks dolar sekitar 107,46, dekat level tertinggi hampir dua tahun. Emas tidak memberi bunga, sehingga yield setinggi itu membuat biaya memegangnya terasa mahal.',
+            en: 'The forces that pressed gold through December have not changed. The US 10-year yield is about 5.208%, the first year-end close above 5% since 2001, and the dollar index is about 107.46, near its highest in almost two years. Gold pays no interest, so yields that high make holding it feel expensive.',
+          },
+          {
+            id: 'Pasar juga makin yakin Fed akan menaikkan suku bunga lagi. Peluang kenaikan pada Januari sekitar 87% menurut CME FedWatch, naik dari sekitar 85%. Klaim pengangguran awal AS 188.000, sesuai perkiraan, menandakan pasar kerja masih kuat. Minyak WTI naik 5,58% ke $80,62, yang bisa menambah tekanan inflasi.',
+            en: 'Markets are also more convinced the Fed will hike again. Odds of a January hike are about 87% on CME FedWatch, up from about 85%. US initial jobless claims came in at 188,000, in line with forecasts, a sign the labour market is still solid. WTI crude rose 5.58% to $80.62, which could add to inflation pressure.',
+          },
+        ],
+      },
+      {
+        heading: { id: 'Tahun Terburuk sejak 2013 dan Level Penting', en: 'The Worst Year Since 2013 and Key Levels' },
+        paragraphs: [
+          {
+            id: 'Meski ditutup dengan rebound, 2026 menjadi tahun dengan penurunan tahunan terbesar bagi emas sejak 2013. Di $3.576, emas sekitar 36% di bawah rekor Januari $5.594,82. Perak dan paladium masing-masing turun sekitar 43% sepanjang tahun, sementara minyak WTI naik sekitar 41%.',
+            en: 'Despite the rebound at the close, 2026 was gold’s biggest annual decline since 2013. At $3,576, gold is about 36% below January’s $5,594.82 record. Silver and palladium each lost about 43% over the year, while WTI crude gained about 41%.',
+          },
+          {
+            id: 'Support terdekat ada di $3.508 (low Kamis), lalu sekitar $3.427 (low 25 November). Hambatan ada di $3.595 (high Kamis), sekitar $3.700 dan $3.855 (high 9 Desember). Pasar libur Tahun Baru, dan pemicu berikutnya adalah data tenaga kerja AS 8 Januari, CPI 13 Januari dan keputusan Fed 27 Januari.',
+            en: 'The nearest support is $3,508 (Thursday’s low), then about $3,427 (the Nov 25 low). Resistance sits at $3,595 (Thursday’s high), about $3,700 and $3,855 (the Dec 9 high). Markets are closed for New Year, and the next triggers are the US jobs report on Jan 8, CPI on Jan 13 and the Fed decision on Jan 27.',
+          },
+        ],
+      },
+      {
+        heading: { id: 'Antam dan Merek Lain', en: 'Antam and Other Brands' },
+        paragraphs: [
+          {
+            id: 'Harga Antam 1 gram pada Jumat, 1 Januari 2027, naik Rp2.000 ke Rp2.427.000, dan buyback naik Rp4.000 ke Rp2.143.000 per gram, menurut Liputan6 dan Okezone. Spread-nya Rp284.000, sekitar 11,7% dari harga jual. Pecahan 10 gram dijual Rp23.765.000 dan 100 gram Rp236.912.000.',
+            en: 'Antam’s 1-gram price on Friday, Jan 1, 2027, rose Rp2,000 to Rp2,427,000, and buyback rose Rp4,000 to Rp2,143,000 per gram, according to Liputan6 and Okezone. The spread is Rp284,000, about 11.7% of the selling price. The 10-gram bar sells for Rp23,765,000 and the 100-gram bar for Rp236,912,000.',
+          },
+          {
+            id: 'Merek lain lebih murah dan spread-nya lebih tipis. Galeri24 1 gram di Rp2.302.000 dengan buyback Rp2.167.000 (spread sekitar 5,9%), dan UBS di Rp2.324.000 dengan buyback Rp2.143.000 (sekitar 7,8%). Selisih harga jual Antam dengan Galeri24 Rp125.000 dan dengan UBS Rp103.000 per gram.',
+            en: 'Other brands are cheaper with thinner spreads. Galeri24’s 1-gram bar is at Rp2,302,000 with a Rp2,167,000 buyback (a spread of about 5.9%), and UBS is at Rp2,324,000 with a Rp2,143,000 buyback (about 7.8%). Antam’s selling price is Rp125,000 above Galeri24 and Rp103,000 above UBS per gram.',
+          },
+        ],
+      },
+      {
+        heading: { id: 'Cara Menyikapi Awal 2027', en: 'How to Approach Early 2027' },
+        paragraphs: [
+          {
+            id: 'Pandangan untuk 2027 terbelah. Deutsche Bank memproyeksikan emas $4.500 di akhir 2027, didukung defisit anggaran AS yang besar, diversifikasi cadangan dari dolar dan pembelian bank sentral. MKS PAMP melihat kemungkinan turun ke $3.300 dulu sebelum naik ke $5.000. Dalam jangka pendek, Fed dan yield tetap penentunya.',
+            en: 'Views for 2027 are split. Deutsche Bank projects gold at $4,500 by the end of 2027, supported by large US budget deficits, reserve diversification away from the dollar and central-bank buying. MKS PAMP sees a possible drop to $3,300 first before a rise to $5,000. In the short term, the Fed and yields remain the deciding factors.',
+          },
+          {
+            id: 'Bagi penabung emas, rebound satu hari bukan sinyal untuk membeli sekaligus. Mencicil (DCA) dengan jumlah tetap tetap menjadi cara yang lebih tenang di tengah volatilitas, dan spread Antam sekitar 11,7% berarti emas fisik paling cocok untuk jangka panjang. Artikel ini analisis edukatif, bukan nasihat keuangan personal. Sesuaikan keputusan dengan tujuan dan profil risiko Anda.',
+            en: 'For gold savers, a one-day rebound is not a signal to buy in a lump sum. Buying in fixed instalments (DCA) remains a calmer approach amid the volatility, and Antam’s spread of about 11.7% means physical gold suits the long term best. This article is educational analysis, not personal financial advice. Match decisions to your own goals and risk profile.',
+          },
+        ],
+      },
+    ],
+    pullQuote: {
+      id: 'Emas menutup tahun terburuknya sejak 2013 dengan senyum tipis, tetapi Fed masih memegang kendali.',
+      en: 'Gold closed its worst year since 2013 with a thin smile, but the Fed is still in control.',
+    },
+    callout: 'rates',
+    image: withBase('/article-gold-year-end-rebound.png'),
+    publishedAt: Date.parse('2027-01-01T02:50:00Z'),
+    readMinutes: 5,
+    author: TEAM,
+    sources: [
+      { title: 'Kitco: Precious metals rally on final trading day of 2026 as copper tariffs and geopolitical tensions roil markets', url: 'https://www.kitco.com/news/article/2026-12-31/precious-metals-rally-final-trading-day-2026-copper-tariffs-and' },
+      { title: 'Kitco: Gold price will reach $4,500/oz, copper will hit $14,500/t as structural demand for bullion and electricity increases in 2027', url: 'https://www.kitco.com/news/article/2026-12-30/gold-price-will-reach-4500oz-copper-will-hit-14500t-structural-demand' },
+      { title: 'Admiral Markets: Gold Price Forecast January 2027: 4 Key Dates to Watch', url: 'https://admiralmarkets.com/analytics/traders-blog/gold-price-forecast-january-2027' },
+      { title: 'Liputan6: Harga Emas Antam 1 Januari 2027 Naik, Ini Rincian Terbarunya', url: 'https://www.liputan6.com/bisnis/read/8363025/harga-emas-antam-1-januari-2027-naik-ini-rincian-terbarunya' },
+      { title: 'Okezone: Harga Emas Antam Hari Ini 1 Januari 2027 Naik Rp2.000', url: 'https://economy.okezone.com/read/2027/01/01/622/3263164/harga-emas-antam-hari-ini-1-januari-2027-naik-rp2-000' },
+      { title: 'Galeri 24: Harga emas hari ini', url: 'https://galeri24.co.id/harga-emas/' },
+    ],
+  },
+  {
     slug: 'gold-near-five-week-low-hawkish-fed-minutes-antam-2412000',
     category: 'macro',
-    featured: true,
     title: {
       id: 'Risalah Fed Hawkish, Emas Dekat Terendah Lima Pekan di $3.522',
       en: 'Hawkish Fed Minutes Leave Gold Near a Five-Week Low at $3,522',
