@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { PAGE_KEYS, PAGE_PATHS, alternate, articlePath, langOfPath, pathFor } from './routes';
+import { PAGE_KEYS, PAGE_PATHS, alternate, articlePath, brandFromSlug, langOfPath, pathFor } from './routes';
 
 describe('routes', () => {
   it('gives every page an Indonesian path at the root and an English one under /en', () => {
@@ -33,6 +33,13 @@ describe('routes', () => {
     expect(alternate('/logam/perak', 'en')).toBe('/en/metals/silver');
     expect(alternate('/en/metals/palladium', 'id')).toBe('/logam/paladium');
     expect(alternate('/logam/emas', 'en')).toBe('/en');
+  });
+
+  it('maps brand price pages, which share a slug', () => {
+    expect(alternate('/harga-emas/antam', 'en')).toBe('/en/gold-price/antam');
+    expect(alternate('/en/gold-price/galeri24', 'id')).toBe('/harga-emas/galeri24');
+    expect(alternate('/harga-emas/lainnya', 'en')).toBe('/en');
+    expect(brandFromSlug(undefined)).toBeNull();
   });
 
   it('stays put in the same language and sends unknown pages home', () => {

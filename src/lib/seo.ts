@@ -7,8 +7,11 @@
  * "kalkulator zakat emas", …
  */
 import type { Article } from '@/data/articles';
+import type { AntamData } from './antam';
+import { BRAND_NAME, brandQuote } from './brands';
+import { formatDateOnly, formatIdr } from './gold';
 import { ogImagePath } from './img';
-import { PAGE_PATHS, articlePath, isPageKey, metalPath, type MetalPageSymbol } from './routes';
+import { PAGE_PATHS, articlePath, brandPath, isPageKey, metalPath, type GoldBrand, type MetalPageSymbol } from './routes';
 import type { Lang } from './strings';
 
 export const SITE_NAME = 'EmasKuy';
@@ -205,6 +208,53 @@ export function metalHead(symbol: MetalPageSymbol, lang: Lang): HeadData {
     description: meta.description[lang],
     canonical: absoluteUrl(metalPath(symbol, lang)),
     alternates: { id: absoluteUrl(metalPath(symbol, 'id')), en: absoluteUrl(metalPath(symbol, 'en')) },
+    ogImage: absoluteUrl(DEFAULT_OG_IMAGE),
+    ogType: 'website',
+    noindex: false,
+  };
+}
+
+const BRAND_TITLES: Record<GoldBrand, L10n> = {
+  antam: {
+    id: 'Harga Emas Antam Hari Ini: 1 Gram, Buyback & Semua Ukuran',
+    en: 'Antam Gold Price Today: 1 Gram, Buyback & All Sizes',
+  },
+  ubs: {
+    id: 'Harga Emas UBS Hari Ini: 1 Gram & Buyback',
+    en: 'UBS Gold Price Today in Indonesia: 1 Gram & Buyback',
+  },
+  galeri24: {
+    id: 'Harga Emas Galeri24 Hari Ini: 1 Gram & Buyback',
+    en: 'Galeri24 Gold Price Today: 1 Gram & Buyback',
+  },
+};
+
+export function brandTitle(brand: GoldBrand, lang: Lang): string {
+  return BRAND_TITLES[brand][lang];
+}
+
+/** The description carries the latest price and its date, when the brand is quoted. */
+export function brandHead(brand: GoldBrand, lang: Lang, d: AntamData): HeadData {
+  const name = BRAND_NAME[brand];
+  const q = brandQuote(d, brand);
+  const date = formatDateOnly(d.priceDate, lang);
+  const lead = q
+    ? lang === 'id'
+      ? `Harga emas ${name} 1 gram ${formatIdr(q.sellPerGram, lang)}, buyback ${formatIdr(q.buybackPerGram, lang)} (${date}).`
+      : `${name} 1-gram gold bar ${formatIdr(q.sellPerGram, lang)}, buyback ${formatIdr(q.buybackPerGram, lang)} (${date}).`
+    : lang === 'id'
+      ? `Harga jual dan buyback emas ${name} per gram.`
+      : `${name} gold selling and buyback prices per gram.`;
+  const rest =
+    lang === 'id'
+      ? 'Bandingkan selisih Antam, UBS, dan Galeri24, lalu hitung hasil jual kembali.'
+      : 'Compare the Antam, UBS and Galeri24 spreads and work out what you get when you sell back.';
+  return {
+    lang,
+    title: fullTitle(brandTitle(brand, lang)),
+    description: `${lead} ${rest}`,
+    canonical: absoluteUrl(brandPath(brand, lang)),
+    alternates: { id: absoluteUrl(brandPath(brand, 'id')), en: absoluteUrl(brandPath(brand, 'en')) },
     ogImage: absoluteUrl(DEFAULT_OG_IMAGE),
     ogType: 'website',
     noindex: false,
