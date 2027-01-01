@@ -1,76 +1,76 @@
 {
   "schemaVersion": 1,
-  "priceDate": "2026-12-31",
-  "updatedAt": "2026-12-31T09:55:00+07:00",
+  "priceDate": "2027-01-01",
+  "updatedAt": "2027-01-01T09:52:00+07:00",
   "source": {
     "name": "Logam Mulia (dikutip Liputan6)",
-    "url": "https://www.liputan6.com/bisnis/read/8362614/harga-emas-antam-31-desember-2026-melemah-buyback-turun-rp-7000"
+    "url": "https://www.liputan6.com/bisnis/read/8363025/harga-emas-antam-1-januari-2027-naik-ini-rincian-terbarunya"
   },
   "note": {
-    "id": "Harga Antam 1 gram turun Rp2.000 ke Rp2.412.000 pada Kamis, dan buyback turun Rp7.000 ke Rp2.113.000/gram. Spread melebar ke Rp299.000 (sekitar 12,4%) dari Rp294.000 kemarin.",
-    "en": "Antam’s 1-gram price fell Rp2,000 to Rp2,412,000 on Thursday, and buyback fell Rp7,000 to Rp2,113,000/gram. The spread widened to Rp299,000 (about 12.4%) from Rp294,000 yesterday."
+    "id": "Antam 1 gram naik Rp2.000 ke Rp2.427.000 pada Jumat (1/1), dan buyback naik Rp4.000 ke Rp2.143.000/gram, menurut Liputan6 dan Okezone. Spread Rp284.000 (sekitar 11,7%).",
+    "en": "Antam’s 1-gram bar rose Rp2,000 to Rp2,427,000 on Friday (Jan 1), and buyback rose Rp4,000 to Rp2,143,000/gram, per Liputan6 and Okezone. The spread is Rp284,000 (about 11.7%)."
   },
   "antam": {
-    "buybackPerGram": 2113000,
+    "buybackPerGram": 2143000,
     "sizes": [
       {
         "grams": 0.5,
-        "sell": 1256000
+        "sell": 1263500
       },
       {
         "grams": 1,
-        "sell": 2412000
+        "sell": 2427000
       },
       {
         "grams": 2,
-        "sell": 4764000
+        "sell": 4794000
       },
       {
         "grams": 3,
-        "sell": 7121000
+        "sell": 7166000
       },
       {
         "grams": 5,
-        "sell": 11835000
+        "sell": 11910000
       },
       {
         "grams": 10,
-        "sell": 23615000
+        "sell": 23765000
       },
       {
         "grams": 25,
-        "sell": 58912000
+        "sell": 59287000
       },
       {
         "grams": 50,
-        "sell": 117745000
+        "sell": 118495000
       },
       {
         "grams": 100,
-        "sell": 235412000
+        "sell": 236912000
       },
       {
         "grams": 250,
-        "sell": 588265000
+        "sell": 592015000
       },
       {
         "grams": 500,
-        "sell": 1176320000
+        "sell": 1183820000
       },
       {
         "grams": 1000,
-        "sell": 2352600000
+        "sell": 2367600000
       }
     ]
   },
   "others": {
     "galeri24": {
-      "sellPerGram": 2307000,
-      "buybackPerGram": 2173000
+      "sellPerGram": 2302000,
+      "buybackPerGram": 2167000
     },
     "ubs": {
-      "sellPerGram": 2329000,
-      "buybackPerGram": 2149000
+      "sellPerGram": 2324000,
+      "buybackPerGram": 2143000
     }
   },
   "history": [
@@ -398,6 +398,11 @@
       "date": "2026-12-31",
       "sell1g": 2412000,
       "buyback": 2113000
+    },
+    {
+      "date": "2027-01-01",
+      "sell1g": 2427000,
+      "buyback": 2143000
     }
   ]
 }
