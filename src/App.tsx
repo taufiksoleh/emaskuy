@@ -17,6 +17,7 @@ const Article = lazy(() => import('@/pages/Article'));
 const CalculatorHub = lazy(() => import('@/pages/calculator/CalculatorHub'));
 const CalculatorPage = lazy(() => import('@/pages/Calculator'));
 const ZakatPage = lazy(() => import('@/pages/calculator/Zakat'));
+const IncomeZakatPage = lazy(() => import('@/pages/calculator/ZakatPenghasilan'));
 const PerhiasanPage = lazy(() => import('@/pages/calculator/Perhiasan'));
 const TargetPage = lazy(() => import('@/pages/calculator/Target'));
 const Portfolio = lazy(() => import('@/pages/Portfolio'));
@@ -56,6 +57,7 @@ function routesFor(lang: Lang) {
     <Route key={`${lang}-calculator`} path={p('calculator')} element={<CalculatorHub />}>
       <Route index element={<CalculatorPage />} />
       <Route path={child('calcZakat')} element={<ZakatPage />} />
+      <Route path={child('calcIncomeZakat')} element={<IncomeZakatPage />} />
       <Route path={child('calcJewelry')} element={<PerhiasanPage />} />
       <Route path={child('calcTarget')} element={<TargetPage />} />
     </Route>,

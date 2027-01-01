@@ -31,6 +31,7 @@ registerStrings({
   // Calculator names: also used by the footer and home CTA.
   'calc.tab.investment': { id: 'Investasi', en: 'Investment' },
   'calc.tab.zakat': { id: 'Zakat Emas', en: 'Gold Zakat' },
+  'calc.tab.incomeZakat': { id: 'Zakat Penghasilan', en: 'Income Zakat' },
   'calc.tab.jewelry': { id: 'Perhiasan', en: 'Jewelry' },
   'calc.tab.target': { id: 'Target Emas', en: 'Gold Target' },
   'nav.language': { id: 'Bahasa', en: 'Language' },

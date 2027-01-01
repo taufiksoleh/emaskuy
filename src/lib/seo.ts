@@ -9,6 +9,7 @@
 import type { Article } from '@/data/articles';
 import type { AntamData } from './antam';
 import { BRAND_NAME, brandQuote } from './brands';
+import { INCOME_NISAB } from './incomeZakat';
 import { formatDateOnly, formatIdr } from './gold';
 import { ogImagePath } from './img';
 import { PAGE_PATHS, articlePath, brandPath, isPageKey, metalPath, type GoldBrand, type MetalPageSymbol } from './routes';
@@ -77,6 +78,17 @@ const ROUTES = {
     description: {
       id: 'Hitung zakat emas dan perhiasan dengan harga emas hari ini: nisab 85 gram emas murni, zakat 2,5% setelah haul.',
       en: "Calculate zakat on gold and jewelry at today's gold price: an 85-gram nisab of pure gold and 2.5% after a lunar year.",
+    },
+  },
+  calcIncomeZakat: {
+    kind: 'app',
+    title: {
+      id: 'Kalkulator Zakat Penghasilan & Gaji: Nisab BAZNAS',
+      en: 'Income Zakat Calculator Indonesia: BAZNAS Nisab',
+    },
+    description: {
+      id: `Hitung zakat gaji, THR, dan bonus: 2,5% jika mencapai nisab ${formatIdr(INCOME_NISAB.monthly, 'id')} per bulan atau ${formatIdr(INCOME_NISAB.annual, 'id')} per tahun (BAZNAS ${INCOME_NISAB.year}).`,
+      en: `Calculate zakat on salary and bonuses: 2.5% above the nisab of ${formatIdr(INCOME_NISAB.monthly, 'en')} a month or ${formatIdr(INCOME_NISAB.annual, 'en')} a year (BAZNAS ${INCOME_NISAB.year}).`,
     },
   },
   calcJewelry: {

@@ -7,6 +7,7 @@ import { useLocation } from 'react-router';
 import { motion } from 'framer-motion';
 import { HandCoins, Info, Wallet } from 'lucide-react';
 import { toast } from 'sonner';
+import { useAntam } from '@/lib/antam';
 import { registerStrings, useI18n } from '@/lib/i18n';
 import { pathFor } from '@/lib/routes';
 import { useRouteMeta } from '@/hooks/useDocumentMeta';
@@ -17,10 +18,12 @@ import type { PriceBasis } from '@/lib/gramPrice';
 import { formatRaw, parseAmount } from '@/lib/number';
 import { loadHoldings, summarize } from '@/lib/portfolio';
 import { NISAB_GRAMS, computeZakat } from '@/lib/zakat';
+import { goldZakatFaq } from '@/lib/zakatFaq';
 import { buildResultText } from '@/lib/share';
 import { WhatsAppButton } from '@/components/share/WhatsAppButton';
 import { useGoldPrice } from '@/hooks/useGoldPrice';
 import { cn, fill } from '@/lib/utils';
+import { FaqPanel } from '@/components/ui-atoms/FaqPanel';
 import { Panel } from '@/components/ui-atoms/Panel';
 import { MoneyInput } from '@/components/ui-atoms/MoneyInput';
 import { SegToggle } from '@/components/ui-atoms/SegToggle';
@@ -28,6 +31,7 @@ import { StatCard } from '@/components/ui-atoms/StatCard';
 import { CalcHeader } from '@/components/calculator/CalcHeader';
 import { Field } from '@/components/calculator/Field';
 import { KaratPicker } from '@/components/calculator/KaratPicker';
+import { PayZakat } from '@/components/calculator/PayZakat';
 import { PriceBasisField } from '@/components/calculator/PriceBasisField';
 
 registerStrings({
@@ -79,23 +83,6 @@ registerStrings({
     id: 'Harga emas belum tersedia. Nilai dalam uang muncul setelah harga dimuat atau diisi.',
     en: 'No gold price yet. Money values appear once a price loads or is entered.',
   },
-  'zakat.about': { id: 'Tentang zakat emas', en: 'About zakat on gold' },
-  'zakat.about.1': {
-    id: 'Nisab zakat emas adalah 85 gram emas murni. Di bawah itu belum wajib zakat.',
-    en: 'The nisab for gold is 85 grams of pure gold. Below that, no zakat is due.',
-  },
-  'zakat.about.2': {
-    id: 'Zakat sebesar 2,5% dikeluarkan setelah emas dimiliki selama satu tahun hijriah (haul).',
-    en: 'Zakat of 2.5% is due once the gold has been held for one lunar year (haul).',
-  },
-  'zakat.about.3': {
-    id: 'Zakat boleh dibayar dengan emas, atau dengan uang senilai emas tersebut pada hari pembayaran.',
-    en: 'Zakat may be paid in gold, or in money worth that gold on the day you pay.',
-  },
-  'zakat.about.4': {
-    id: 'Perhiasan dihitung dari kandungan emas murninya: 10 gram emas 18K (75%) = 7,5 gram emas murni.',
-    en: 'Jewelry counts by its pure-gold content: 10 g of 18K gold (75%) = 7.5 g of pure gold.',
-  },
   'zakat.disclaimer': {
     id: 'Perhitungan ini bersifat panduan. Untuk kepastian hukum dan penyaluran zakat, konsultasikan dengan BAZNAS atau lembaga amil zakat resmi.',
     en: 'This calculation is guidance only. For rulings and to pay your zakat, consult BAZNAS or an official zakat institution.',
@@ -120,6 +107,7 @@ export default function ZakatPage() {
   const { lang, t } = useI18n();
   useRouteMeta('calcZakat');
   const currency = useCalcCurrency();
+  const antam = useAntam();
   const prefill = readPrefill(useLocation().state);
 
   const [investRaw, setInvestRaw] = useState(() => (prefill?.investGrams ? formatRaw(prefill.investGrams, lang, 4) : ''));
@@ -131,7 +119,8 @@ export default function ZakatPage() {
   const [use, setUse] = useState<JewelryUse>('stored');
   const [includeWorn, setIncludeWorn] = useState(false);
   const [haul, setHaul] = useState<'yes' | 'no'>('yes');
-  const [basis, setBasis] = useState<PriceBasis>('spot');
+  // BAZNAS values gold at Antam's buyback price.
+  const [basis, setBasis] = useState<PriceBasis>(currency === 'IDR' ? 'buyback' : 'spot');
   const [manualRaw, setManualRaw] = useState('');
 
   const num = (raw: string) => {
@@ -241,6 +230,8 @@ export default function ZakatPage() {
                 </div>
               </div>
 
+              {r.due && <PayZakat />}
+
               {perGram === null && !loading && <p className="text-xs text-t3">{t('zakat.noPrice')}</p>}
 
               <WhatsAppButton
@@ -348,20 +339,12 @@ export default function ZakatPage() {
         </div>
       </div>
 
-      <Panel title={t('zakat.about')} className="mb-12 mt-4">
-        <ul className="space-y-3">
-          {(['zakat.about.1', 'zakat.about.2', 'zakat.about.3', 'zakat.about.4'] as const).map((key) => (
-            <li key={key} className="flex items-start gap-3">
-              <span className="mt-[7px] h-1.5 w-1.5 shrink-0 rounded-full bg-gold" />
-              <p className="text-sm leading-relaxed text-t2">{t(key)}</p>
-            </li>
-          ))}
-        </ul>
+      <FaqPanel items={goldZakatFaq(antam, lang)} className="mb-12 mt-4">
         <p className="mt-4 flex gap-2 border-t border-hairline pt-3 text-[12px] leading-relaxed text-t3">
           <Info className="mt-0.5 h-3.5 w-3.5 shrink-0" aria-hidden />
           {t('zakat.disclaimer')}
         </p>
-      </Panel>
+      </FaqPanel>
     </>
   );
 }

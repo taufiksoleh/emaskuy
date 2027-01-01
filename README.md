@@ -66,7 +66,8 @@ Silver, platinum and palladium, each with:
 - **Investment:** a lump-sum or monthly DCA purchase over 1 to 30 years.
   - Inputs: assumed growth and dealer spread, in the local currency or USD.
   - Output: a year-by-year table and projection chart, plus a Scenario Lab comparing 5/8/12 % growth.
-- **Zakat** (`/zakat`): nisab 85 g of pure gold and 2.5 % after a lunar year. It covers stored or worn jewelry and shows progress toward the nisab.
+- **Zakat** (`/zakat`): nisab 85 g of pure gold and 2.5 % after a lunar year. Values use Antam's buyback price by default (the BAZNAS reference) for rupiah users. It covers stored or worn jewelry and shows progress toward the nisab.
+- **Income zakat** (`/zakat-penghasilan`, `/income-zakat`): 2.5% of salary, other income and bonuses against the BAZNAS nisab, monthly or on the year's total. BAZNAS sets the nisab by decree each year: update `INCOME_NISAB` in `src/lib/incomeZakat.ts` when a new one comes out.
 - **Jewelry** (`/perhiasan`, `/jewelry`): the gold value of jewelry by karat or purity, with an estimated resale price.
 - **Target** (`/target`): how much to save each month to own a set amount of gold (dowry, umrah, education, …).
 - **Price basis:** every calculator can use the live spot price, Antam's selling or buyback price, or a typed price.

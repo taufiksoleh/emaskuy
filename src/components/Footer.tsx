@@ -90,6 +90,9 @@ export function Footer() {
             <Link to={pathFor('calcZakat', lang)} className={linkCls}>
               {t('calc.tab.zakat')}
             </Link>
+            <Link to={pathFor('calcIncomeZakat', lang)} className={linkCls}>
+              {t('calc.tab.incomeZakat')}
+            </Link>
             <Link to={pathFor('calcJewelry', lang)} className={linkCls}>
               {t('calc.tab.jewelry')}
             </Link>

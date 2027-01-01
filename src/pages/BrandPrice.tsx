@@ -16,6 +16,7 @@ import { AntamSizeTable } from '@/components/prices/AntamSizeTable';
 import { BrandTable } from '@/components/prices/BrandTable';
 import { StaleBadge } from '@/components/prices/StaleBadge';
 import { SummaryCard } from '@/components/prices/SummaryCard';
+import { FaqPanel } from '@/components/ui-atoms/FaqPanel';
 import { MoneyInput } from '@/components/ui-atoms/MoneyInput';
 import { Panel } from '@/components/ui-atoms/Panel';
 import { SourceChips } from '@/components/ui-atoms/SourceChips';
@@ -60,7 +61,6 @@ registerStrings({
   },
   'brand.compare': { id: 'Bandingkan merek', en: 'Compare brands' },
   'brand.sizesAndHistory': { id: 'Ukuran dan riwayat harga', en: 'Sizes and price history' },
-  'brand.faq': { id: 'Pertanyaan umum', en: 'Common questions' },
   'brand.toPortfolio': { id: 'Catat emas Anda di portofolio', en: 'Track your gold in the portfolio' },
   'brand.toZakat': { id: 'Hitung zakat emas', en: 'Calculate gold zakat' },
   'brand.source': { id: 'Cek harga di sumber', en: 'Check the price at the source' },
@@ -168,16 +168,7 @@ function BrandView({ brand }: { brand: GoldBrand }) {
         </Panel>
       )}
 
-      <Panel title={t('brand.faq')} className="mt-4">
-        <div className="grid gap-x-8 gap-y-5 md:grid-cols-2">
-          {brandFaq(antam, brand, lang).map(({ q, a }) => (
-            <div key={q}>
-              <h3 className="font-display text-base font-medium text-t1">{q}</h3>
-              <p className="mt-1.5 text-sm leading-[1.65] text-t2">{a}</p>
-            </div>
-          ))}
-        </div>
-      </Panel>
+      <FaqPanel items={brandFaq(antam, brand, lang)} className="mt-4" />
 
       <div className="mt-6 flex flex-wrap gap-3">
         {(

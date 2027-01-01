@@ -15,7 +15,7 @@
 import { sortedArticles, type Article } from '@/data/articles';
 import '@/lib/about-strings';
 import { antamData, antamOneGram, antamRows, brandRows } from '@/lib/antam';
-import { BRAND_NAME, brandFaq } from '@/lib/brands';
+import { BRAND_NAME, brandFaq, type FaqItem } from '@/lib/brands';
 import { formatDateOnly, formatIdr, formatNumber, isoDateUtc } from '@/lib/gold';
 import {
   GOLD_BRANDS,
@@ -43,6 +43,7 @@ import {
   type HeadData,
 } from '@/lib/seo';
 import { translate, type Lang } from '@/lib/strings';
+import { goldZakatFaq, incomeZakatFaq } from '@/lib/zakatFaq';
 
 export interface PrerenderFile {
   /** Path inside dist/ */
@@ -61,6 +62,12 @@ const WORDS: Record<Lang, { home: string; analysis: string; latest: string; allA
 };
 
 const antam = antamData();
+
+/** Pages that answer questions below the tool; the text goes into the HTML and the FAQ markup. */
+const PAGE_FAQ: Partial<Record<PageKey, (lang: Lang) => FaqItem[]>> = {
+  calcZakat: (lang) => goldZakatFaq(antam, lang),
+  calcIncomeZakat: (lang) => incomeZakatFaq(antam, lang),
+};
 
 const escapeHtml = (s: string) =>
   s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -218,6 +225,7 @@ function routeLd(key: PageKey, h: HeadData, articles: Article[]): object[] {
           [WORDS[lang].home, pathFor('home', lang)],
           [meta.title[lang], pathFor(key, lang)],
         ]),
+        ...(PAGE_FAQ[key] ? [faqLd(PAGE_FAQ[key](lang), lang)] : []),
       ];
     case 'faq': {
       const items = [1, 2, 3, 4, 5].map((i) => ({
@@ -265,10 +273,14 @@ function routeBody(key: PageKey, articles: Article[], lang: Lang): string {
       .join('');
     return `${intro}${faq}${nav}`;
   }
-  return `${intro}${nav}`;
+  return `${intro}${faqHtml(PAGE_FAQ[key]?.(lang) ?? [])}${nav}`;
 }
 
-function faqLd(items: Array<{ q: string; a: string }>, lang: Lang): object {
+function faqHtml(items: FaqItem[]): string {
+  return items.map(({ q, a }) => `<h2>${escapeHtml(q)}</h2><p>${escapeHtml(a)}</p>`).join('');
+}
+
+function faqLd(items: FaqItem[], lang: Lang): object {
   return {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
@@ -310,9 +322,7 @@ function brandBody(brand: GoldBrand, h: HeadData): string {
           ]),
         )
       : '';
-  const faq = brandFaq(antam, brand, lang)
-    .map(({ q, a }) => `<h2>${escapeHtml(q)}</h2><p>${escapeHtml(a)}</p>`)
-    .join('');
+  const faq = faqHtml(brandFaq(antam, brand, lang));
   return (
     `<h1>${escapeHtml(brandTitle(brand, lang))}</h1><p>${escapeHtml(h.description)}</p>` +
     `${sizes}${brands}${faq}${siteNav(lang, brandPath(brand, id ? 'en' : 'id'))}`

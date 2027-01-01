@@ -11,6 +11,7 @@ export const PAGE_PATHS = {
   analysis: { id: '/analisis', en: '/en/analysis' },
   calculator: { id: '/kalkulator', en: '/en/calculator' },
   calcZakat: { id: '/kalkulator/zakat', en: '/en/calculator/zakat' },
+  calcIncomeZakat: { id: '/kalkulator/zakat-penghasilan', en: '/en/calculator/income-zakat' },
   calcJewelry: { id: '/kalkulator/perhiasan', en: '/en/calculator/jewelry' },
   calcTarget: { id: '/kalkulator/target', en: '/en/calculator/target' },
   portfolio: { id: '/portofolio', en: '/en/portfolio' },
