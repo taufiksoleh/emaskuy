@@ -21,6 +21,7 @@ export type { Lang, StringEntry } from './strings';
 
 registerStrings({
   'nav.dashboard': { id: 'Dasbor', en: 'Dashboard' },
+  'nav.prices': { id: 'Harga', en: 'Prices' },
   'nav.analysis': { id: 'Analisis', en: 'Analysis' },
   'nav.calculator': { id: 'Kalkulator', en: 'Calculator' },
   'nav.portfolio': { id: 'Portofolio', en: 'Portfolio' },

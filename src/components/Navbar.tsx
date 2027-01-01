@@ -3,29 +3,37 @@
  * Left: logo + wordmark + LIVE badge. Center: nav links with gold underline
  * (layoutId). Right: live price chip (tick-flash) + currency/unit picker +
  * ID|EN pill + theme.
- * Mobile: bottom navigation bar fixed (gaya trading app modern).
+ * Mobile: bottom navigation bar fixed (gaya trading app modern), five items;
+ * About is in the footer there.
  */
 import { useEffect, useRef, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router';
-import { Briefcase, Calculator, Info, LayoutDashboard, Moon, Newspaper, Sun } from 'lucide-react';
-import { useI18n } from '@/lib/i18n';
+import { Briefcase, Calculator, Coins, Info, LayoutDashboard, Moon, Newspaper, Sun } from 'lucide-react';
+import { useI18n, type Lang } from '@/lib/i18n';
 import { useTheme } from '@/hooks/useTheme';
 import { useDisplay } from '@/hooks/useDisplay';
 import { useGoldPrice, useXauChange } from '@/hooks/useGoldPrice';
 import { SLIDE_CLASS, useSlidingIndicator } from '@/hooks/useSlidingIndicator';
 import { formatPct } from '@/lib/gold';
-import { pathFor } from '@/lib/routes';
+import { BRAND_BASE, brandPath, pathFor } from '@/lib/routes';
 import { cn, withBase } from '@/lib/utils';
 import { DisplayPicker } from './DisplayPicker';
 import { SegToggle } from './ui-atoms/SegToggle';
 
 const LINKS = [
   { page: 'home', key: 'nav.dashboard', icon: LayoutDashboard },
+  { page: 'prices', key: 'nav.prices', icon: Coins },
   { page: 'analysis', key: 'nav.analysis', icon: Newspaper },
   { page: 'calculator', key: 'nav.calculator', icon: Calculator },
   { page: 'portfolio', key: 'nav.portfolio', icon: Briefcase },
   { page: 'about', key: 'nav.about', icon: Info },
 ] as const;
+
+/** The price pages have no index: the menu opens Antam, and stays lit on the other brands. */
+function linkTo(page: (typeof LINKS)[number]['page'], lang: Lang, pathname: string): string {
+  if (page !== 'prices') return pathFor(page, lang);
+  return pathname.startsWith(BRAND_BASE[lang]) ? pathname : brandPath('antam', lang);
+}
 
 function LivePriceChip() {
   const { lang } = useI18n();
@@ -143,7 +151,7 @@ export function Navbar() {
             {LINKS.map((l) => (
               <NavLink
                 key={l.page}
-                to={pathFor(l.page, lang)}
+                to={linkTo(l.page, lang, pathname)}
                 end={l.page === 'home'}
                 className="relative px-3 py-2 font-display text-sm font-medium text-t2 transition-colors duration-150 hover:text-t1"
               >
@@ -185,10 +193,10 @@ export function Navbar() {
               style={{ width: Math.max(0, bottomBox.w - 48), transform: `translateX(${bottomBox.x + 24}px)` }}
             />
           )}
-          {LINKS.map((l) => (
+          {LINKS.filter((l) => l.page !== 'about').map((l) => (
             <NavLink
               key={l.page}
-              to={pathFor(l.page, lang)}
+              to={linkTo(l.page, lang, pathname)}
               end={l.page === 'home'}
               className={({ isActive }) =>
                 cn(

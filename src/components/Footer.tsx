@@ -1,5 +1,5 @@
 /**
- * Footer — bg1, top hairline, 3 columns + bottom row (design.md §9).
+ * Footer — bg1, top hairline, five columns + bottom row (design.md §9).
  */
 import { Link } from 'react-router';
 import { Reveal } from './ui-atoms/Reveal';
@@ -7,11 +7,14 @@ import { registerStrings, useI18n } from '@/lib/i18n';
 import { useGoldPrice } from '@/hooks/useGoldPrice';
 import { useInstallPrompt } from '@/hooks/useInstallPrompt';
 import { Download } from 'lucide-react';
-import { pathFor } from '@/lib/routes';
-import { withBase } from '@/lib/utils';
+import { BRAND_NAME } from '@/lib/brands';
+import { GOLD_BRANDS, brandPath, pathFor } from '@/lib/routes';
+import { fill, withBase } from '@/lib/utils';
 
 registerStrings({
   'footer.calculators': { id: 'Kalkulator', en: 'Calculators' },
+  'footer.prices': { id: 'Harga emas', en: 'Gold prices' },
+  'footer.brandPrice': { id: 'Harga emas {brand}', en: '{brand} gold price' },
   'footer.install': { id: 'Pasang aplikasi EmasKuy', en: 'Install the EmasKuy app' },
   'footer.installIos': {
     id: 'Pasang di iPhone: ketuk Bagikan lalu "Tambah ke Layar Utama".',
@@ -28,7 +31,7 @@ export function Footer() {
 
   return (
     <Reveal as="footer" y={20} className="mt-8 border-t border-hairline bg-bg1 pb-24 lg:pb-0">
-      <div className="mx-auto grid max-w-[1440px] gap-8 px-4 py-10 md:grid-cols-4 md:px-6">
+      <div className="mx-auto grid max-w-[1440px] gap-8 px-4 py-10 sm:grid-cols-2 lg:grid-cols-5 md:px-6">
         <div>
           <div className="flex items-center gap-2.5">
             <img src={withBase('/logo.svg')} alt="EmasKuy" className="h-6 w-6" />
@@ -66,6 +69,16 @@ export function Footer() {
             <Link to={pathFor('about', lang)} className="text-sm text-t2 transition-colors hover:text-gold">
               {t('nav.about')}
             </Link>
+          </nav>
+        </div>
+        <div>
+          <div className="label-micro">{t('footer.prices')}</div>
+          <nav className="mt-3 flex flex-col gap-2">
+            {GOLD_BRANDS.map((b) => (
+              <Link key={b} to={brandPath(b, lang)} className={linkCls}>
+                {fill(t('footer.brandPrice'), { brand: BRAND_NAME[b] })}
+              </Link>
+            ))}
           </nav>
         </div>
         <div>

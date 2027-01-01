@@ -1,7 +1,9 @@
 /**
- * Section 1 — Hero price band: main price panel (glow) + 2×2 quick stats.
+ * Section 1 — Hero price band: main price panel (glow, world spot price) + 2×2 quick
+ * stats led by the Antam selling and buyback prices.
  */
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
+import { Link } from 'react-router';
 import { RefreshCw } from 'lucide-react';
 import { registerStrings, useI18n } from '@/lib/i18n';
 import { antamOneGram, useAntam } from '@/lib/antam';
@@ -9,8 +11,9 @@ import { useDisplay } from '@/hooks/useDisplay';
 import { useDisplayHistory } from '@/hooks/useDisplayHistory';
 import { useGoldPrice, useXauChange } from '@/hooks/useGoldPrice';
 import { pointAtOrBefore, sliceSince } from '@/lib/history';
-import { CURRENCY, WEIGHT, rateOf } from '@/lib/money';
+import { WEIGHT, rateOf } from '@/lib/money';
 import { formatClockZone } from '@/lib/time';
+import { brandPath } from '@/lib/routes';
 import { buildDailyPriceText, formatShareDate } from '@/lib/share';
 import type { ShareCardModel } from '@/lib/shareCard';
 import { formatPct, formatUsd, formatIdr, formatNumber, formatDateOnly, xauUsdToIdrGram } from '@/lib/gold';
@@ -27,6 +30,9 @@ registerStrings({
   'share.perOz': { id: 'per troy ounce', en: 'per troy ounce' },
   'share.perUnit': { id: 'per {unit} · emas murni', en: 'per {unit} · pure gold' },
   'home.stats.usdRate': { id: 'Kurs USD/{cur}', en: 'USD/{cur} Rate' },
+  'home.hero.spot': { id: 'Harga spot dunia', en: 'World spot price' },
+  'home.stats.antam': { id: 'Antam 1 gram', en: 'Antam 1 gram' },
+  'home.stats.buyback': { id: 'Buyback Antam', en: 'Antam buyback' },
   'share.gramLine': { id: 'Emas per gram', en: 'Gold per gram' },
   'share.last30': { id: '30 hari terakhir', en: 'Last 30 days' },
 });
@@ -41,6 +47,7 @@ export function HeroBand() {
   const gramChange = useXauChange('IDR', 'g');
   const antam = useAntam();
   const antamGram = antamOneGram(antam);
+  const antamDate = formatDateOnly(antam.priceDate, lang);
 
   const price = gold?.price ?? 0;
   const display = d.price(price);
@@ -209,7 +216,7 @@ export function HeroBand() {
           {/* Row 4: meta + refresh */}
           <div className="mt-4 flex items-center gap-2 border-t border-hairline pt-4 font-mono text-[13px] tabular text-t3">
             <span className="min-w-0 flex-1 leading-relaxed">
-              {CURRENCY[d.currency].name[lang]}, {perUnit} · {t('home.hero.source')}: gold-api.com{' '}
+              {t('home.hero.spot')} {perUnit} · {t('home.hero.source')}: gold-api.com{' '}
               {/* Hidden until the first update; same width either way (mono digits). */}
               <span className={cn(lastUpdated === 0 && 'invisible')}>
                 · {t('home.hero.updated')} {formatClockZone(lastUpdated, lang, { seconds: true })}
@@ -226,17 +233,28 @@ export function HeroBand() {
           </div>
         </div>
 
-        {/* Quick stats (5 cols, 2×2) */}
-        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:col-span-5">
-          <div>
+        {/* Quick stats (5 cols, 2×2): what a bar costs and returns first, then the market */}
+        <div className="grid grid-cols-2 gap-3 md:gap-4 xl:col-span-5">
+          <Link to={brandPath('antam', lang)} className="block rounded-[10px]">
             <StatCard
-              className="h-full"
-              label={t('home.stats.gramIdr')}
-              value={gramIdr}
-              format={(v) => (v > 0 ? formatIdr(v, lang) : '—')}
-              delta={gramChange.pct}
+              className="h-full border-goldline"
+              label={t('home.stats.antam')}
+              value={antamGram}
+              format={(v) => formatIdr(v, lang)}
+              sub={antamDate}
+              disableCountUp
             />
-          </div>
+          </Link>
+          <Link to={brandPath('antam', lang)} className="block rounded-[10px]">
+            <StatCard
+              className="h-full border-goldline"
+              label={t('home.stats.buyback')}
+              value={antam.antam.buybackPerGram}
+              format={(v) => formatIdr(v, lang)}
+              sub={antamDate}
+              disableCountUp
+            />
+          </Link>
           <div>
             <StatCard
               className="h-full"
@@ -249,26 +267,17 @@ export function HeroBand() {
           <div>
             <StatCard
               className="h-full"
-              label={t('home.stats.change24')}
-              value={change.pct}
-              format={(v) => formatPct(v, lang)}
-              sub={
-                <span
-                  className={cn(!(gold && change.abs !== 0) && 'invisible')}
-                  style={{ color: change.pct >= 0 ? 'var(--up)' : 'var(--down)' }}
-                >
-                  {formatAbs(Math.abs(change.abs))}
-                </span>
-              }
-            />
-          </div>
-          <div>
-            <StatCard
-              className="h-full"
               label={t('home.stats.change30')}
               value={change30 ?? 0}
               format={(v) => formatPct(v, lang)}
-              sparkline={spark30.length > 1 ? <Sparkline data={spark30} width={72} height={24} /> : undefined}
+              // Two cards share a phone's width: the number needs the room.
+              sparkline={
+                spark30.length > 1 ? (
+                  <div className="hidden sm:block">
+                    <Sparkline data={spark30} width={72} height={24} />
+                  </div>
+                ) : undefined
+              }
             />
           </div>
         </div>

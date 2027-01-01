@@ -36,7 +36,17 @@ EmasKuy (*emas* is Indonesian for gold) is a real-time gold analysis terminal. I
   - a chart of Antam, buyback and spot.
 
   Antam is the state-owned miner PT Aneka Tambang, whose gold bars are Indonesia's most common retail reference price.
+- **First-screen prices:** the Antam 1 g and buyback prices sit directly under the spot price and link to the Antam page.
 - **Market stats:** 52-week high/low, 30-day volatility, a metals table and a quick converter.
+
+### Brand price pages (`/harga-emas/antam`, `/en/gold-price/antam`, …)
+
+Antam, UBS and Galeri24, each with:
+- the 1 g selling price, the buyback price, the spread and the rise needed to break even;
+- a resale calculator (weight and the price paid against today's buyback);
+- a comparison of the quoted brands and common questions, both also in the prerendered HTML.
+
+The Antam page adds every bar size and the price history. UBS and Galeri24 come from the optional `others` in `antam.json`; on a day without a quote the page says so and shows no price for the brand.
 
 ### Metal pages (`/logam/perak`, `/en/metals/silver`, …)
 
@@ -225,8 +235,8 @@ The site uses no trackers or cookies.
 ├── src/
 │   ├── main.tsx              # entry: router, storage migration, alert watcher
 │   ├── App.tsx               # providers, layout, routes for both languages
-│   ├── pages/                # Home, Analysis, Article, Calculator + calculator/*, Portfolio, Metal, About, NotFound
-│   ├── components/           # home/, analysis/, calculator/, portfolio/, share/, about/, ui-atoms/, ui/, Navbar, Footer, DisplayPicker
+│   ├── pages/                # Home, Analysis, Article, Calculator + calculator/*, Portfolio, BrandPrice, Metal, About, NotFound
+│   ├── components/           # home/, prices/, analysis/, calculator/, portfolio/, share/, about/, ui-atoms/, ui/, Navbar, Footer, DisplayPicker
 │   ├── hooks/                # useGoldPrice (poller), useHistory, useDisplay, usePriceAlerts, usePortfolio, …
 │   ├── lib/                  # api, money, history, routes, seo, i18n, calc, zakat, portfolio, alerts, antam, …
 │   ├── seo/prerender.ts      # prerendered HTML, sitemap, RSS
