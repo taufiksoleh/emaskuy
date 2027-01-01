@@ -5,7 +5,7 @@
  */
 import { NavLink } from 'react-router';
 import { motion } from 'framer-motion';
-import { Gem, HandCoins, Target, TrendingUp } from 'lucide-react';
+import { Banknote, Gem, HandCoins, Target, TrendingUp } from 'lucide-react';
 import { registerStrings, useI18n } from '@/lib/i18n';
 import { pathFor } from '@/lib/routes';
 import { cn } from '@/lib/utils';
@@ -17,6 +17,7 @@ registerStrings({
 const TABS = [
   { page: 'calculator', key: 'calc.tab.investment', icon: TrendingUp },
   { page: 'calcZakat', key: 'calc.tab.zakat', icon: HandCoins },
+  { page: 'calcIncomeZakat', key: 'calc.tab.incomeZakat', icon: Banknote },
   { page: 'calcJewelry', key: 'calc.tab.jewelry', icon: Gem },
   { page: 'calcTarget', key: 'calc.tab.target', icon: Target },
 ] as const;

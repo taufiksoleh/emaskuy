@@ -14,15 +14,28 @@
  */
 import { sortedArticles, type Article } from '@/data/articles';
 import '@/lib/about-strings';
-import { antamData, antamOneGram } from '@/lib/antam';
-import { formatDateOnly, formatIdr, isoDateUtc } from '@/lib/gold';
-import { METAL_PAGES, PAGE_KEYS, articlePath, metalPath, pathFor, type PageKey } from '@/lib/routes';
+import { antamData, antamOneGram, antamRows, brandRows } from '@/lib/antam';
+import { BRAND_NAME, brandFaq, type FaqItem } from '@/lib/brands';
+import { formatDateOnly, formatIdr, formatNumber, isoDateUtc } from '@/lib/gold';
+import {
+  GOLD_BRANDS,
+  METAL_PAGES,
+  PAGE_KEYS,
+  articlePath,
+  brandPath,
+  metalPath,
+  pathFor,
+  type GoldBrand,
+  type PageKey,
+} from '@/lib/routes';
 import {
   ROUTE_META,
   SITE_NAME,
   SITE_URL,
   absoluteUrl,
   articleHead,
+  brandHead,
+  brandTitle,
   metalHead,
   metalMeta,
   metalName,
@@ -30,6 +43,7 @@ import {
   type HeadData,
 } from '@/lib/seo';
 import { translate, type Lang } from '@/lib/strings';
+import { goldZakatFaq, incomeZakatFaq } from '@/lib/zakatFaq';
 
 export interface PrerenderFile {
   /** Path inside dist/ */
@@ -48,6 +62,12 @@ const WORDS: Record<Lang, { home: string; analysis: string; latest: string; allA
 };
 
 const antam = antamData();
+
+/** Pages that answer questions below the tool; the text goes into the HTML and the FAQ markup. */
+const PAGE_FAQ: Partial<Record<PageKey, (lang: Lang) => FaqItem[]>> = {
+  calcZakat: (lang) => goldZakatFaq(antam, lang),
+  calcIncomeZakat: (lang) => incomeZakatFaq(antam, lang),
+};
 
 const escapeHtml = (s: string) =>
   s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -133,6 +153,7 @@ function page(template: string, lang: Lang, head: string, body: string): string 
 function siteNav(lang: Lang, otherPath: string | null): string {
   const links = [
     ...PAGE_KEYS.map((k) => `<li><a href="${pathFor(k, lang)}">${escapeHtml(ROUTE_META[k].title[lang])}</a></li>`),
+    ...GOLD_BRANDS.map((b) => `<li><a href="${brandPath(b, lang)}">${escapeHtml(brandTitle(b, lang))}</a></li>`),
     ...METAL_PAGES.map((s) => `<li><a href="${metalPath(s, lang)}">${escapeHtml(metalMeta(s).title[lang])}</a></li>`),
   ];
   const other: Lang = lang === 'id' ? 'en' : 'id';
@@ -204,14 +225,14 @@ function routeLd(key: PageKey, h: HeadData, articles: Article[]): object[] {
           [WORDS[lang].home, pathFor('home', lang)],
           [meta.title[lang], pathFor(key, lang)],
         ]),
+        ...(PAGE_FAQ[key] ? [faqLd(PAGE_FAQ[key](lang), lang)] : []),
       ];
     case 'faq': {
-      const faqs = [1, 2, 3, 4, 5].map((i) => ({
-        '@type': 'Question',
-        name: translate(`about.faq.${i}.q`, lang),
-        acceptedAnswer: { '@type': 'Answer', text: translate(`about.faq.${i}.a`, lang) },
+      const items = [1, 2, 3, 4, 5].map((i) => ({
+        q: translate(`about.faq.${i}.q`, lang),
+        a: translate(`about.faq.${i}.a`, lang),
       }));
-      return [{ '@context': 'https://schema.org', '@type': 'FAQPage', inLanguage, mainEntity: faqs }];
+      return [faqLd(items, lang)];
     }
     default:
       return [];
@@ -252,7 +273,60 @@ function routeBody(key: PageKey, articles: Article[], lang: Lang): string {
       .join('');
     return `${intro}${faq}${nav}`;
   }
-  return `${intro}${nav}`;
+  return `${intro}${faqHtml(PAGE_FAQ[key]?.(lang) ?? [])}${nav}`;
+}
+
+function faqHtml(items: FaqItem[]): string {
+  return items.map(({ q, a }) => `<h2>${escapeHtml(q)}</h2><p>${escapeHtml(a)}</p>`).join('');
+}
+
+function faqLd(items: FaqItem[], lang: Lang): object {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    inLanguage: LOCALE[lang].bcp47,
+    mainEntity: items.map(({ q, a }) => ({
+      '@type': 'Question',
+      name: q,
+      acceptedAnswer: { '@type': 'Answer', text: a },
+    })),
+  };
+}
+
+/** Prices as plain tables, so crawlers see the numbers without running the app. */
+function brandBody(brand: GoldBrand, h: HeadData): string {
+  const { lang } = h;
+  const id = lang === 'id';
+  const idr = (v: number) => formatIdr(v, lang);
+  const table = (head: string[], rows: string[][]) =>
+    `<table><tr>${head.map((c) => `<th>${escapeHtml(c)}</th>`).join('')}</tr>${rows
+      .map((r) => `<tr>${r.map((c) => `<td>${escapeHtml(c)}</td>`).join('')}</tr>`)
+      .join('')}</table>`;
+  const brands = table(
+    id ? ['Merek (1 gram)', 'Harga jual', 'Buyback', 'Selisih'] : ['Brand (1 gram)', 'Selling price', 'Buyback', 'Spread'],
+    brandRows(antam).map((r) => [
+      BRAND_NAME[r.brand],
+      idr(r.sellPerGram),
+      idr(r.buybackPerGram),
+      `${formatNumber(r.spreadPct, lang, { decimals: 1 })}%`,
+    ]),
+  );
+  const sizes =
+    brand === 'antam'
+      ? table(
+          id ? ['Ukuran', 'Harga', 'Buyback'] : ['Size', 'Price', 'Buyback'],
+          antamRows(antam, null).map((r) => [
+            `${formatNumber(r.grams, lang, { decimals: 1, minDecimals: 0 })} gr`,
+            idr(r.sell),
+            idr(r.buybackTotal),
+          ]),
+        )
+      : '';
+  const faq = faqHtml(brandFaq(antam, brand, lang));
+  return (
+    `<h1>${escapeHtml(brandTitle(brand, lang))}</h1><p>${escapeHtml(h.description)}</p>` +
+    `${sizes}${brands}${faq}${siteNav(lang, brandPath(brand, id ? 'en' : 'id'))}`
+  );
 }
 
 function sourceList(a: Article, lang: Lang): string {
@@ -319,6 +393,7 @@ function sitemap(articles: Article[]): string {
   const lastmod: Partial<Record<PageKey, string>> = { home: antam.priceDate, analysis: newest };
   const pages = [
     ...PAGE_KEYS.map((key) => ({ path: (l: Lang) => pathFor(key, l), lastmod: lastmod[key] })),
+    ...GOLD_BRANDS.map((b) => ({ path: (l: Lang) => brandPath(b, l), lastmod: antam.priceDate })),
     ...METAL_PAGES.map((s) => ({ path: (l: Lang) => metalPath(s, l), lastmod: undefined })),
     ...articles.map((a) => ({ path: (l: Lang) => articlePath(a.slug, l), lastmod: isoDateUtc(a.publishedAt) })),
   ];
@@ -401,6 +476,17 @@ export function renderSite({ template, now }: { template: string; now: Date }): 
         `<h1>${escapeHtml(meta.title[lang])}</h1><p>${escapeHtml(meta.description[lang])}</p>` +
         siteNav(lang, metalPath(symbol, lang === 'id' ? 'en' : 'id'));
       files.push({ file: fileFor(metalPath(symbol, lang)), content: page(template, lang, headTags(h, { ld }), body) });
+    }
+    for (const brand of GOLD_BRANDS) {
+      const h = brandHead(brand, lang, antam);
+      const ld = [
+        breadcrumbs([
+          [WORDS[lang].home, pathFor('home', lang)],
+          [brandTitle(brand, lang), brandPath(brand, lang)],
+        ]),
+        faqLd(brandFaq(antam, brand, lang), lang),
+      ];
+      files.push({ file: fileFor(brandPath(brand, lang)), content: page(template, lang, headTags(h, { ld }), brandBody(brand, h)) });
     }
     for (const a of articles) {
       const h = articleHead(a, lang);

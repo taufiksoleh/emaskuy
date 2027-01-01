@@ -3,7 +3,7 @@ import { MotionConfig } from 'framer-motion';
 import { Link, Routes, Route, useLocation } from 'react-router';
 import { Toaster } from 'sonner';
 import { I18nProvider, registerStrings, useI18n, type Lang } from '@/lib/i18n';
-import { METAL_BASE, pathFor, type PageKey } from '@/lib/routes';
+import { BRAND_BASE, METAL_BASE, pathFor, type PageKey } from '@/lib/routes';
 import { ThemeProvider, useTheme } from '@/hooks/useTheme';
 import { Layout } from '@/components/Layout';
 import { AppCrashFallback, ErrorBoundary } from '@/components/ErrorBoundary';
@@ -17,10 +17,12 @@ const Article = lazy(() => import('@/pages/Article'));
 const CalculatorHub = lazy(() => import('@/pages/calculator/CalculatorHub'));
 const CalculatorPage = lazy(() => import('@/pages/Calculator'));
 const ZakatPage = lazy(() => import('@/pages/calculator/Zakat'));
+const IncomeZakatPage = lazy(() => import('@/pages/calculator/ZakatPenghasilan'));
 const PerhiasanPage = lazy(() => import('@/pages/calculator/Perhiasan'));
 const TargetPage = lazy(() => import('@/pages/calculator/Target'));
 const Portfolio = lazy(() => import('@/pages/Portfolio'));
 const MetalPage = lazy(() => import('@/pages/Metal'));
+const BrandPricePage = lazy(() => import('@/pages/BrandPrice'));
 const About = lazy(() => import('@/pages/About'));
 const NotFound = lazy(() => import('@/pages/NotFound'));
 
@@ -55,11 +57,13 @@ function routesFor(lang: Lang) {
     <Route key={`${lang}-calculator`} path={p('calculator')} element={<CalculatorHub />}>
       <Route index element={<CalculatorPage />} />
       <Route path={child('calcZakat')} element={<ZakatPage />} />
+      <Route path={child('calcIncomeZakat')} element={<IncomeZakatPage />} />
       <Route path={child('calcJewelry')} element={<PerhiasanPage />} />
       <Route path={child('calcTarget')} element={<TargetPage />} />
     </Route>,
     <Route key={`${lang}-portfolio`} path={p('portfolio')} element={<Portfolio />} />,
     <Route key={`${lang}-metal`} path={`${METAL_BASE[lang]}:slug`} element={<MetalPage />} />,
+    <Route key={`${lang}-brand`} path={`${BRAND_BASE[lang]}:slug`} element={<BrandPricePage />} />,
     <Route key={`${lang}-about`} path={p('about')} element={<About />} />,
   ];
 }

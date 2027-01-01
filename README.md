@@ -36,7 +36,17 @@ EmasKuy (*emas* is Indonesian for gold) is a real-time gold analysis terminal. I
   - a chart of Antam, buyback and spot.
 
   Antam is the state-owned miner PT Aneka Tambang, whose gold bars are Indonesia's most common retail reference price.
+- **First-screen prices:** the Antam 1 g and buyback prices sit directly under the spot price and link to the Antam page.
 - **Market stats:** 52-week high/low, 30-day volatility, a metals table and a quick converter.
+
+### Brand price pages (`/harga-emas/antam`, `/en/gold-price/antam`, …)
+
+Antam, UBS and Galeri24, each with:
+- the 1 g selling price, the buyback price, the spread and the rise needed to break even;
+- a resale calculator (weight and the price paid against today's buyback);
+- a comparison of the quoted brands and common questions, both also in the prerendered HTML.
+
+The Antam page adds every bar size and the price history. UBS and Galeri24 come from the optional `others` in `antam.json`; on a day without a quote the page says so and shows no price for the brand.
 
 ### Metal pages (`/logam/perak`, `/en/metals/silver`, …)
 
@@ -56,7 +66,8 @@ Silver, platinum and palladium, each with:
 - **Investment:** a lump-sum or monthly DCA purchase over 1 to 30 years.
   - Inputs: assumed growth and dealer spread, in the local currency or USD.
   - Output: a year-by-year table and projection chart, plus a Scenario Lab comparing 5/8/12 % growth.
-- **Zakat** (`/zakat`): nisab 85 g of pure gold and 2.5 % after a lunar year. It covers stored or worn jewelry and shows progress toward the nisab.
+- **Zakat** (`/zakat`): nisab 85 g of pure gold and 2.5 % after a lunar year. Values use Antam's buyback price by default (the BAZNAS reference) for rupiah users. It covers stored or worn jewelry and shows progress toward the nisab.
+- **Income zakat** (`/zakat-penghasilan`, `/income-zakat`): 2.5% of salary, other income and bonuses against the BAZNAS nisab, monthly or on the year's total. BAZNAS sets the nisab by decree each year: update `INCOME_NISAB` in `src/lib/incomeZakat.ts` when a new one comes out.
 - **Jewelry** (`/perhiasan`, `/jewelry`): the gold value of jewelry by karat or purity, with an estimated resale price.
 - **Target** (`/target`): how much to save each month to own a set amount of gold (dowry, umrah, education, …).
 - **Price basis:** every calculator can use the live spot price, Antam's selling or buyback price, or a typed price.
@@ -225,8 +236,8 @@ The site uses no trackers or cookies.
 ├── src/
 │   ├── main.tsx              # entry: router, storage migration, alert watcher
 │   ├── App.tsx               # providers, layout, routes for both languages
-│   ├── pages/                # Home, Analysis, Article, Calculator + calculator/*, Portfolio, Metal, About, NotFound
-│   ├── components/           # home/, analysis/, calculator/, portfolio/, share/, about/, ui-atoms/, ui/, Navbar, Footer, DisplayPicker
+│   ├── pages/                # Home, Analysis, Article, Calculator + calculator/*, Portfolio, BrandPrice, Metal, About, NotFound
+│   ├── components/           # home/, prices/, analysis/, calculator/, portfolio/, share/, about/, ui-atoms/, ui/, Navbar, Footer, DisplayPicker
 │   ├── hooks/                # useGoldPrice (poller), useHistory, useDisplay, usePriceAlerts, usePortfolio, …
 │   ├── lib/                  # api, money, history, routes, seo, i18n, calc, zakat, portfolio, alerts, antam, …
 │   ├── seo/prerender.ts      # prerendered HTML, sitemap, RSS

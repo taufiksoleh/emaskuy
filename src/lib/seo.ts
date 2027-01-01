@@ -7,8 +7,12 @@
  * "kalkulator zakat emas", …
  */
 import type { Article } from '@/data/articles';
+import type { AntamData } from './antam';
+import { BRAND_NAME, brandQuote } from './brands';
+import { INCOME_NISAB } from './incomeZakat';
+import { formatDateOnly, formatIdr } from './gold';
 import { ogImagePath } from './img';
-import { PAGE_PATHS, articlePath, isPageKey, metalPath, type MetalPageSymbol } from './routes';
+import { PAGE_PATHS, articlePath, brandPath, isPageKey, metalPath, type GoldBrand, type MetalPageSymbol } from './routes';
 import type { Lang } from './strings';
 
 export const SITE_NAME = 'EmasKuy';
@@ -74,6 +78,17 @@ const ROUTES = {
     description: {
       id: 'Hitung zakat emas dan perhiasan dengan harga emas hari ini: nisab 85 gram emas murni, zakat 2,5% setelah haul.',
       en: "Calculate zakat on gold and jewelry at today's gold price: an 85-gram nisab of pure gold and 2.5% after a lunar year.",
+    },
+  },
+  calcIncomeZakat: {
+    kind: 'app',
+    title: {
+      id: 'Kalkulator Zakat Penghasilan & Gaji: Nisab BAZNAS',
+      en: 'Income Zakat Calculator Indonesia: BAZNAS Nisab',
+    },
+    description: {
+      id: `Hitung zakat gaji, THR, dan bonus: 2,5% jika mencapai nisab ${formatIdr(INCOME_NISAB.monthly, 'id')} per bulan atau ${formatIdr(INCOME_NISAB.annual, 'id')} per tahun (BAZNAS ${INCOME_NISAB.year}).`,
+      en: `Calculate zakat on salary and bonuses: 2.5% above the nisab of ${formatIdr(INCOME_NISAB.monthly, 'en')} a month or ${formatIdr(INCOME_NISAB.annual, 'en')} a year (BAZNAS ${INCOME_NISAB.year}).`,
     },
   },
   calcJewelry: {
@@ -205,6 +220,53 @@ export function metalHead(symbol: MetalPageSymbol, lang: Lang): HeadData {
     description: meta.description[lang],
     canonical: absoluteUrl(metalPath(symbol, lang)),
     alternates: { id: absoluteUrl(metalPath(symbol, 'id')), en: absoluteUrl(metalPath(symbol, 'en')) },
+    ogImage: absoluteUrl(DEFAULT_OG_IMAGE),
+    ogType: 'website',
+    noindex: false,
+  };
+}
+
+const BRAND_TITLES: Record<GoldBrand, L10n> = {
+  antam: {
+    id: 'Harga Emas Antam Hari Ini: 1 Gram, Buyback & Semua Ukuran',
+    en: 'Antam Gold Price Today: 1 Gram, Buyback & All Sizes',
+  },
+  ubs: {
+    id: 'Harga Emas UBS Hari Ini: 1 Gram & Buyback',
+    en: 'UBS Gold Price Today in Indonesia: 1 Gram & Buyback',
+  },
+  galeri24: {
+    id: 'Harga Emas Galeri24 Hari Ini: 1 Gram & Buyback',
+    en: 'Galeri24 Gold Price Today: 1 Gram & Buyback',
+  },
+};
+
+export function brandTitle(brand: GoldBrand, lang: Lang): string {
+  return BRAND_TITLES[brand][lang];
+}
+
+/** The description carries the latest price and its date, when the brand is quoted. */
+export function brandHead(brand: GoldBrand, lang: Lang, d: AntamData): HeadData {
+  const name = BRAND_NAME[brand];
+  const q = brandQuote(d, brand);
+  const date = formatDateOnly(d.priceDate, lang);
+  const lead = q
+    ? lang === 'id'
+      ? `Harga emas ${name} 1 gram ${formatIdr(q.sellPerGram, lang)}, buyback ${formatIdr(q.buybackPerGram, lang)} (${date}).`
+      : `${name} 1-gram gold bar ${formatIdr(q.sellPerGram, lang)}, buyback ${formatIdr(q.buybackPerGram, lang)} (${date}).`
+    : lang === 'id'
+      ? `Harga jual dan buyback emas ${name} per gram.`
+      : `${name} gold selling and buyback prices per gram.`;
+  const rest =
+    lang === 'id'
+      ? 'Bandingkan selisih Antam, UBS, dan Galeri24, lalu hitung hasil jual kembali.'
+      : 'Compare the Antam, UBS and Galeri24 spreads and work out what you get when you sell back.';
+  return {
+    lang,
+    title: fullTitle(brandTitle(brand, lang)),
+    description: `${lead} ${rest}`,
+    canonical: absoluteUrl(brandPath(brand, lang)),
+    alternates: { id: absoluteUrl(brandPath(brand, 'id')), en: absoluteUrl(brandPath(brand, 'en')) },
     ogImage: absoluteUrl(DEFAULT_OG_IMAGE),
     ogType: 'website',
     noindex: false,

@@ -5,46 +5,31 @@
  * source quoted, Galeri24 and UBS when quoted, and the recent history of
  * Antam, buyback and spot.
  */
-import { useState, type CSSProperties } from 'react';
-import { Reveal } from '../ui-atoms/Reveal';
-import { Scale } from 'lucide-react';
-import { registerStrings, useI18n } from '@/lib/i18n';
-import { formatDate, formatDateOnly, formatIdr, formatNumber, formatPct, xauUsdToIdrGram } from '@/lib/gold';
-import { antamOneGram, antamRows, brandRows, historyWithSpot, staleness, useAntam, type BrandRow } from '@/lib/antam';
+import { Link } from 'react-router';
+import { ArrowRight, Scale } from 'lucide-react';
 import { useDisplay } from '@/hooks/useDisplay';
 import { useGoldPrice } from '@/hooks/useGoldPrice';
-import { useHistory } from '@/hooks/useHistory';
+import { antamOneGram, useAntam } from '@/lib/antam';
+import { formatDateOnly, formatIdr, formatNumber, formatPct, xauUsdToIdrGram } from '@/lib/gold';
+import { registerStrings, useI18n } from '@/lib/i18n';
 import { convertMoney, formatMoney } from '@/lib/money';
-import { cn, fill } from '@/lib/utils';
-import { MultiLineChart } from '../ui-atoms/MultiLineChart';
+import { brandPath } from '@/lib/routes';
+import { fill } from '@/lib/utils';
+import { AntamHistoryChart } from '../prices/AntamHistoryChart';
+import { AntamSizeTable } from '../prices/AntamSizeTable';
+import { BrandTable } from '../prices/BrandTable';
+import { StaleBadge } from '../prices/StaleBadge';
+import { SummaryCard } from '../prices/SummaryCard';
 import { Panel } from '../ui-atoms/Panel';
+import { Reveal } from '../ui-atoms/Reveal';
 import { SourceChips } from '../ui-atoms/SourceChips';
 
 registerStrings({
   'antam.title': { id: 'Harga Emas Antam', en: 'Antam Gold Prices' },
-  'antam.asOf': { id: 'Data per {date}', en: 'As of {date}' },
-  'antam.stale': { id: 'Belum diperbarui {n} hari', en: 'Not updated for {n} days' },
   'antam.sell1g': { id: 'Antam 1 gram', en: 'Antam 1 gram' },
-  'antam.buyback': { id: 'Buyback per gram', en: 'Buyback per gram' },
-  'antam.spread': { id: 'Selisih jual–buyback', en: 'Sell–buyback spread' },
   'antam.premium': { id: 'Premium vs spot', en: 'Premium over spot' },
   'antam.premium.above': { id: 'di atas spot', en: 'above spot' },
   'antam.premium.below': { id: 'di bawah spot', en: 'below spot' },
-  'antam.sizes': { id: 'Harga per ukuran', en: 'Prices by bar size' },
-  'antam.col.size': { id: 'Ukuran', en: 'Size' },
-  'antam.col.price': { id: 'Harga', en: 'Price' },
-  'antam.col.perGram': { id: 'Per gram', en: 'Per gram' },
-  'antam.col.vsSpot': { id: 'vs spot', en: 'vs spot' },
-  'antam.col.buyback': { id: 'Buyback', en: 'Buyback' },
-  'antam.showAll': { id: 'Tampilkan semua ukuran ({n} lagi)', en: 'Show all sizes ({n} more)' },
-  'antam.brands': { id: 'Perbandingan merek · 1 gram', en: 'Brand comparison · 1 gram' },
-  'antam.col.brand': { id: 'Merek', en: 'Brand' },
-  'antam.col.sell': { id: 'Harga jual', en: 'Selling price' },
-  'antam.col.spread': { id: 'Selisih', en: 'Spread' },
-  'antam.history': { id: 'Riwayat harga per gram', en: 'Price history per gram' },
-  'antam.series.antam': { id: 'Antam 1 gram', en: 'Antam 1 gram' },
-  'antam.series.buyback': { id: 'Buyback Antam', en: 'Antam buyback' },
-  'antam.series.spot': { id: 'Spot (emas murni)', en: 'Spot (pure gold)' },
   'antam.bullet.1': {
     id: 'Premium di atas spot menutup biaya pencetakan, sertifikat, dan distribusi. Persentasenya paling tinggi di ukuran kecil.',
     en: 'The premium over spot covers minting, certification and distribution. It is highest on small bars.',
@@ -57,45 +42,15 @@ registerStrings({
     id: 'Penjualan kembali di atas nilai tertentu dapat dikenai PPh 22. Cek ketentuan terbaru di gerai sebelum menjual.',
     en: 'Sales above a certain amount may be subject to PPh 22 income tax. Check the current rules at the outlet before selling.',
   },
+  'antam.more': { id: 'Harga Antam lengkap & hitung hasil jual kembali', en: 'Full Antam prices & resale calculator' },
   'antam.source': { id: 'Sumber', en: 'Source' },
   'antam.disclaimer': { id: 'Bukan saran investasi', en: 'Not investment advice' },
 });
-
-
-/** Sizes shown on phones before "show all". */
-const COMMON_SIZES = new Set([1, 5, 10, 25, 50, 100]);
-const BRAND_LABEL: Record<BrandRow['brand'], string> = { antam: 'Antam', galeri24: 'Galeri24', ubs: 'UBS' };
-
-function SummaryCard({ label, value, sub, tone }: { label: string; value: string; sub?: string; tone?: 'gold' | 'down' }) {
-  // As in StatCard: the value shrinks to the card width (cqi) instead of overflowing it.
-  const fit = { '--fit': `calc(100cqi / ${Math.max(4, value.length) * 0.62})` } as CSSProperties;
-  return (
-    <div
-      className={cn(
-        'rounded-[10px] border bg-bg2 p-4 [container-type:inline-size]',
-        tone === 'gold' ? 'border-goldline bg-gold/5' : 'border-hairline',
-      )}
-      style={fit}
-    >
-      <p className="text-xs font-medium uppercase tracking-wider text-t3">{label}</p>
-      <p
-        className={cn(
-          'mt-2 font-mono text-[length:min(20px,var(--fit))] font-semibold tabular md:text-[length:min(24px,var(--fit))]',
-          tone === 'gold' ? 'text-gold' : tone === 'down' ? 'text-down' : 'text-t1',
-        )}
-      >
-        {value}
-      </p>
-      {sub && <p className="mt-1.5 text-[11px] text-t3">{sub}</p>}
-    </div>
-  );
-}
 
 export function AntamPanel() {
   const { lang, t } = useI18n();
   const { gold, usdIdr, rates, lastUpdated } = useGoldPrice();
   const { currency } = useDisplay();
-  const history = useHistory('1y');
   const antam = useAntam();
 
   const spot = gold && gold.price > 0 && usdIdr > 0 ? xauUsdToIdrGram(gold.price, usdIdr) : null;
@@ -103,20 +58,12 @@ export function AntamPanel() {
   const buyback = antam.antam.buybackPerGram;
   const spread = sell1g - buyback;
   const premium = spot !== null ? sell1g - spot : null;
-  const rows = antamRows(antam, spot);
-  const [allSizes, setAllSizes] = useState(false);
-  const moreSizes = rows.filter((r) => !COMMON_SIZES.has(r.grams)).length;
-  const brands = brandRows(antam);
-  const { ageDays, level } = staleness(antam, lastUpdated || undefined);
   const asOf = formatDateOnly(antam.priceDate, lang);
   // Antam prices are in rupiah; other currencies get an approximate figure.
   const approx = (idr: number) => {
     const v = currency === 'IDR' ? null : convertMoney(idr, 'IDR', currency, rates);
     return v === null ? asOf : `${asOf} · ≈ ${formatMoney(v, currency, lang)}`;
   };
-
-  const chartRows = historyWithSpot(antam, history.points);
-  const idrShort = (v: number) => `Rp${formatNumber(v / 1e6, lang, { decimals: 2, minDecimals: 2 })} jt`;
 
   return (
     <section className="mx-auto max-w-[1440px] px-4 py-4 md:px-6">
@@ -131,16 +78,7 @@ export function AntamPanel() {
               </span>
               {t('antam.title')}
               <span className="font-body text-xs font-normal text-t3">{fill(t('antam.asOf'), { date: asOf })}</span>
-              {level !== 'fresh' && (
-                <span
-                  className={cn(
-                    'rounded-full border px-2 py-0.5 font-body text-[11px] font-medium',
-                    level === 'stale' ? 'border-down/40 bg-down/10 text-down' : 'border-goldline bg-gold/10 text-gold',
-                  )}
-                >
-                  {fill(t('antam.stale'), { n: ageDays })}
-                </span>
-              )}
+              <StaleBadge data={antam} now={lastUpdated || undefined} />
             </h2>
           }
         >
@@ -164,95 +102,16 @@ export function AntamPanel() {
             />
           </div>
 
-          {rows.length > 1 && (
-            <div className="mt-5">
-              <h3 className="label-micro">{t('antam.sizes')}</h3>
-              <div className="mt-2 overflow-x-auto">
-                <table className="w-full text-left font-mono text-[13px] tabular sm:text-sm">
-                  <thead>
-                    <tr className="border-b border-hairline text-[11px] uppercase tracking-wider text-t3">
-                      <th className="py-2 pr-3 font-medium">{t('antam.col.size')}</th>
-                      <th className="py-2 pr-3 text-right font-medium">{t('antam.col.price')}</th>
-                      <th className="hidden py-2 pr-3 text-right font-medium sm:table-cell">{t('antam.col.perGram')}</th>
-                      <th className="hidden py-2 pr-3 text-right font-medium sm:table-cell">{t('antam.col.vsSpot')}</th>
-                      <th className="py-2 text-right font-medium">{t('antam.col.buyback')}</th>
-                    </tr>
-                  </thead>
-                  <tbody className="divide-y divide-hairline">
-                    {rows.map((r) => (
-                      <tr
-                        key={r.grams}
-                        className={cn('text-t2', !allSizes && !COMMON_SIZES.has(r.grams) && 'hidden md:table-row')}
-                      >
-                        <td className="py-2 pr-3 text-t1">{formatNumber(r.grams, lang, { decimals: 1, minDecimals: 0 })} gr</td>
-                        <td className="py-2 pr-3 text-right text-t1">{formatIdr(r.sell, lang)}</td>
-                        <td className="hidden py-2 pr-3 text-right sm:table-cell">{formatIdr(r.perGram, lang)}</td>
-                        <td className="hidden py-2 pr-3 text-right sm:table-cell">
-                          {r.vsSpotPct !== null ? formatPct(r.vsSpotPct, lang) : '—'}
-                        </td>
-                        <td className="py-2 text-right">{formatIdr(r.buybackTotal, lang)}</td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
-              {!allSizes && moreSizes > 0 && (
-                <button
-                  type="button"
-                  onClick={() => setAllSizes(true)}
-                  className="mt-2 text-xs font-medium text-gold underline decoration-dotted underline-offset-4 md:hidden"
-                >
-                  {fill(t('antam.showAll'), { n: moreSizes })}
-                </button>
-              )}
-            </div>
-          )}
-
-          {brands.length > 0 && (
-            <div className="mt-5">
-              <h3 className="label-micro">{t('antam.brands')}</h3>
-              <div className="mt-2 overflow-x-auto">
-                <table className="w-full text-left font-mono text-[13px] tabular sm:text-sm">
-                  <thead>
-                    <tr className="border-b border-hairline text-[11px] uppercase tracking-wider text-t3">
-                      <th className="py-2 pr-3 font-medium">{t('antam.col.brand')}</th>
-                      <th className="py-2 pr-3 text-right font-medium">{t('antam.col.sell')}</th>
-                      <th className="py-2 text-right font-medium sm:pr-3">{t('antam.col.buyback')}</th>
-                      <th className="hidden py-2 text-right font-medium sm:table-cell">{t('antam.col.spread')}</th>
-                    </tr>
-                  </thead>
-                  <tbody className="divide-y divide-hairline">
-                    {brands.map((b) => (
-                      <tr key={b.brand} className="text-t2">
-                        <td className="py-2 pr-3 font-body text-t1">{BRAND_LABEL[b.brand]}</td>
-                        <td className="py-2 pr-3 text-right text-t1">{formatIdr(b.sellPerGram, lang)}</td>
-                        <td className="py-2 text-right sm:pr-3">{formatIdr(b.buybackPerGram, lang)}</td>
-                        <td className="hidden py-2 text-right sm:table-cell">{formatNumber(b.spreadPct, lang, { decimals: 1 })}%</td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
-            </div>
-          )}
-
-          {chartRows.length > 1 && (
-            <div className="mt-5">
-              <h3 className="label-micro">{t('antam.history')}</h3>
-              <div className="mt-2">
-                <MultiLineChart
-                  ariaLabel={t('antam.history')}
-                  formatY={idrShort}
-                  formatX={(ms) => formatDate(ms, lang)}
-                  series={[
-                    { key: 'antam', label: t('antam.series.antam'), color: 'var(--gold)', points: chartRows.map((r) => ({ t: r.t, v: r.sell1g })) },
-                    { key: 'buyback', label: t('antam.series.buyback'), color: 'var(--info)', points: chartRows.map((r) => ({ t: r.t, v: r.buyback })) },
-                    { key: 'spot', label: t('antam.series.spot'), color: 'var(--text-3)', dashed: true, points: chartRows.map((r) => ({ t: r.t, v: r.spot })) },
-                  ]}
-                />
-              </div>
-            </div>
-          )}
+          <AntamSizeTable data={antam} spot={spot} className="mt-5" />
+          <BrandTable data={antam} className="mt-5" />
+          <AntamHistoryChart data={antam} className="mt-5" />
+          <Link
+            to={brandPath('antam', lang)}
+            className="mt-4 inline-flex items-center gap-1.5 font-display text-sm font-semibold text-gold hover:underline"
+          >
+            {t('antam.more')}
+            <ArrowRight className="h-4 w-4" aria-hidden />
+          </Link>
 
           <ul className="mt-5 space-y-3">
             {(['antam.bullet.1', 'antam.bullet.2', 'antam.bullet.3'] as const).map((key) => (
