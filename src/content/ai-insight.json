@@ -1,45 +1,57 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T09:53:00+07:00",
+  "generatedAt": "2027-01-02T09:55:00+07:00",
   "sentiment": "neutral",
   "bullets": [
     {
-      "id": "Emas menutup 2026 dengan rebound. Spot naik $51,10 (1,45%) ke $3.576,20 pada Kamis sore waktu New York, setelah bergerak di kisaran $3.508,50–$3.594,80. Pemicunya kekhawatiran geopolitik di Timur Tengah dan tarif tembaga AS 15% yang berlaku 1 Januari. Perak melonjak 4,41% ke $42,15. Klaim pengangguran awal AS 188.000, sesuai perkiraan.",
-      "en": "Gold ended 2026 with a rebound. Spot rose $51.10 (1.45%) to $3,576.20 by Thursday afternoon in New York, after trading in a $3,508.50–$3,594.80 range. The drivers were Middle East geopolitical worries and a 15% US copper tariff that takes effect Jan 1. Silver jumped 4.41% to $42.15. US initial jobless claims came in at 188,000, in line with forecasts."
+      "id": "Pasar emas global libur Tahun Baru dan akhir pekan, jadi harga spot bertahan sekitar $3.575–$3.578 setelah naik sekitar 1,5% pada 31 Desember. Kabar besarnya datang saat pasar tutup: AS dan Israel melancarkan serangan rudal, udara dan drone ke Iran pada Jumat malam waktu AS, dan Iran membalas dengan meluncurkan rudal ke arah Israel.",
+      "en": "Global gold markets were shut for New Year and the weekend, so spot held around $3,575–$3,578 after gaining about 1.5% on Dec 31. The big news came while markets were closed: the US and Israel launched missile, air and drone strikes on Iran on Friday evening US time, and Iran responded by launching missiles toward Israel."
     },
     {
-      "id": "Latar belakangnya tetap berat. Yield 10 tahun AS sekitar 5,208%, penutupan akhir tahun pertama di atas 5% sejak 2001, dan indeks dolar sekitar 107,46. Peluang kenaikan suku bunga Fed pada Januari sekitar 87% menurut CME FedWatch. WTI naik 5,58% ke $80,62. Emas mencatat penurunan tahunan terbesar sejak 2013 dan masih sekitar 36% di bawah rekor $5.594,82.",
-      "en": "The backdrop is still heavy. The US 10-year yield is about 5.208%, the first year-end close above 5% since 2001, and the dollar index is about 107.46. Odds of a Fed hike in January are about 87% on CME FedWatch. WTI rose 5.58% to $80.62. Gold posted its biggest annual decline since 2013 and is still about 36% below its $5,594.82 record."
+      "id": "Serangan ini bisa mengangkat permintaan aset aman saat pasar dibuka Senin (4/1), tetapi juga berisiko mendorong minyak dan inflasi. Brent terakhir ditutup $90,33 pada 31 Desember. Peluang kenaikan suku bunga Fed pada Januari sekitar 85% dan Maret sekitar 65% menurut CME FedWatch. Emas turun sekitar 17,4% sepanjang 2026 dan sekitar 36% di bawah rekor $5.594,82.",
+      "en": "The strikes could lift safe-haven demand when markets reopen on Monday (Jan 4), but they also risk pushing oil and inflation higher. Brent last settled at $90.33 on Dec 31. Odds of a Fed hike are about 85% for January and about 65% for March on CME FedWatch. Gold fell about 17.4% over 2026 and is about 36% below its $5,594.82 record."
     },
     {
-      "id": "Level yang diawasi: support di $3.508 (low Kamis), lalu sekitar $3.427 (low 25 November). Hambatan di $3.595 (high Kamis), sekitar $3.700 dan $3.855 (high 9 Desember). Pasar libur Tahun Baru; pemicu berikutnya adalah data tenaga kerja AS 8 Januari, CPI 13 Januari dan keputusan Fed 27 Januari.",
-      "en": "Levels to watch: support at $3,508 (Thursday’s low), then about $3,427 (the Nov 25 low). Resistance sits at $3,595 (Thursday’s high), about $3,700 and $3,855 (the Dec 9 high). Markets are closed for New Year; the next triggers are the US jobs report on Jan 8, CPI on Jan 13 and the Fed decision on Jan 27."
+      "id": "Untuk emas berjangka, support 20 sesi ada di $3.533,60 dan low satu tahun di $3.515,40 (20 November). Hambatannya rata-rata 20 hari di $3.685 dan resisten 20 sesi di $3.801,80, dekat rata-rata 50 hari $3.802,56. Data berikutnya: laporan tenaga kerja AS 8 Januari, CPI 13 Januari dan keputusan Fed 27 Januari.",
+      "en": "For gold futures, 20-session support is at $3,533.60 and the one-year low is $3,515.40 (Nov 20). Resistance is the 20-day average at $3,685 and 20-session resistance at $3,801.80, near the 50-day average of $3,802.56. Next data: the US jobs report on Jan 8, CPI on Jan 13 and the Fed decision on Jan 27."
     },
     {
-      "id": "Antam 1 gram naik Rp2.000 ke Rp2.427.000 dan buyback naik Rp4.000 ke Rp2.143.000, spread Rp284.000 (sekitar 11,7%). Galeri24 di Rp2.302.000 dengan buyback Rp2.167.000 (sekitar 5,9%) dan UBS di Rp2.324.000 dengan buyback Rp2.143.000 (sekitar 7,8%). Untuk 2027, Deutsche Bank memproyeksikan emas $4.500 di akhir tahun, dengan dukungan struktural dari pembelian bank sentral.",
-      "en": "Antam’s 1-gram bar rose Rp2,000 to Rp2,427,000 and buyback rose Rp4,000 to Rp2,143,000, a Rp284,000 spread (about 11.7%). Galeri24 is at Rp2,302,000 with a Rp2,167,000 buyback (about 5.9%) and UBS at Rp2,324,000 with a Rp2,143,000 buyback (about 7.8%). For 2027, Deutsche Bank projects gold at $4,500 by year-end, with structural support from central-bank buying."
+      "id": "Antam 1 gram stagnan di Rp2.427.000 dengan buyback Rp2.143.000, spread Rp284.000 (sekitar 11,7%). Galeri24 naik Rp16.000 ke Rp2.318.000 (buyback Rp2.181.000, spread sekitar 5,9%) dan UBS naik Rp17.000 ke Rp2.341.000 (buyback Rp2.158.000, sekitar 7,8%). J.P. Morgan memproyeksikan emas $4.500 pada kuartal IV 2027, dengan rata-rata tahunan $4.100.",
+      "en": "Antam’s 1-gram bar was flat at Rp2,427,000 with a Rp2,143,000 buyback, a Rp284,000 spread (about 11.7%). Galeri24 rose Rp16,000 to Rp2,318,000 (buyback Rp2,181,000, spread about 5.9%) and UBS rose Rp17,000 to Rp2,341,000 (buyback Rp2,158,000, about 7.8%). J.P. Morgan projects gold at $4,500 in Q4 2027, averaging $4,100 for the year."
     }
   ],
   "sources": [
     {
-      "title": "Kitco: Precious metals rally on final trading day of 2026 as copper tariffs and geopolitical tensions roil markets",
-      "url": "https://www.kitco.com/news/article/2026-12-31/precious-metals-rally-final-trading-day-2026-copper-tariffs-and"
+      "title": "Marketcalls: US-Israel strikes on Iran resume as Trump warns Tehran",
+      "url": "https://www.marketcalls.in/commodities/us-israel-strikes-on-iran-resume-as-trump-warns-tehran.html"
+    },
+    {
+      "title": "JournalArta: Harga Emas Dunia Hari Ini Bertahan di US$3.575 per Ons",
+      "url": "https://journalarta.com/news/2027/01/02/harga-emas-dunia-hari-ini-4/"
+    },
+    {
+      "title": "Trading Economics: Gold - Price - Chart - Historical Data - News",
+      "url": "https://tradingeconomics.com/commodity/gold"
+    },
+    {
+      "title": "JournalArta: Harga Emas Dunia Catat Penurunan Tahunan Terburuk, Turun 17%",
+      "url": "https://journalarta.com/news/2027/01/01/kenaikan-suku-bunga-the-fed-tekan-emas-berjangka-turun-3252-dari-puncak"
+    },
+    {
+      "title": "Kitco: Gold price will rise to $4,500/oz in 2027, silver will reach $56/oz as inflation cools and the Fed pauses – J.P. Morgan",
+      "url": "https://www.kitco.com/news/article/2026-12-31/gold-price-will-rise-4500oz-2027-silver-will-reach-56oz-inflation-cools-and"
     },
     {
       "title": "Admiral Markets: Gold Price Forecast January 2027: 4 Key Dates to Watch",
       "url": "https://admiralmarkets.com/analytics/traders-blog/gold-price-forecast-january-2027"
     },
     {
-      "title": "Kitco: Gold price will reach $4,500/oz, copper will hit $14,500/t as structural demand for bullion and electricity increases in 2027",
-      "url": "https://www.kitco.com/news/article/2026-12-30/gold-price-will-reach-4500oz-copper-will-hit-14500t-structural-demand"
+      "title": "Liputan6: Harga Emas Antam 2 Januari 2027 Stabil, Simak Rincian di Sini",
+      "url": "https://www.liputan6.com/bisnis/read/8363325/harga-emas-antam-2-januari-2027-stabil-simak-rincian-di-sini"
     },
     {
-      "title": "Liputan6: Harga Emas Antam 1 Januari 2027 Naik, Ini Rincian Terbarunya",
-      "url": "https://www.liputan6.com/bisnis/read/8363025/harga-emas-antam-1-januari-2027-naik-ini-rincian-terbarunya"
-    },
-    {
-      "title": "Okezone: Harga Emas Antam Hari Ini 1 Januari 2027 Naik Rp2.000",
-      "url": "https://economy.okezone.com/read/2027/01/01/622/3263164/harga-emas-antam-hari-ini-1-januari-2027-naik-rp2-000"
+      "title": "Okezone: Harga Emas Antam 2 Januari 2027, Ini Daftar Terbarunya",
+      "url": "https://economy.okezone.com/read/2027/01/02/320/3263307/harga-emas-antam-2-januari-2027-ini-daftar-terbarunya"
     },
     {
       "title": "Galeri 24: Harga emas hari ini",

@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "priceDate": "2027-01-01",
-  "updatedAt": "2027-01-01T09:52:00+07:00",
+  "priceDate": "2027-01-02",
+  "updatedAt": "2027-01-02T09:55:00+07:00",
   "source": {
     "name": "Logam Mulia (dikutip Liputan6)",
-    "url": "https://www.liputan6.com/bisnis/read/8363025/harga-emas-antam-1-januari-2027-naik-ini-rincian-terbarunya"
+    "url": "https://www.liputan6.com/bisnis/read/8363325/harga-emas-antam-2-januari-2027-stabil-simak-rincian-di-sini"
   },
   "note": {
-    "id": "Antam 1 gram naik Rp2.000 ke Rp2.427.000 pada Jumat (1/1), dan buyback naik Rp4.000 ke Rp2.143.000/gram, menurut Liputan6 dan Okezone. Spread Rp284.000 (sekitar 11,7%).",
-    "en": "Antam’s 1-gram bar rose Rp2,000 to Rp2,427,000 on Friday (Jan 1), and buyback rose Rp4,000 to Rp2,143,000/gram, per Liputan6 and Okezone. The spread is Rp284,000 (about 11.7%)."
+    "id": "Antam 1 gram stagnan di Rp2.427.000 pada Sabtu (2/1), dan buyback tetap Rp2.143.000/gram, menurut Liputan6 dan Okezone. Spread Rp284.000 (sekitar 11,7%).",
+    "en": "Antam’s 1-gram bar was unchanged at Rp2,427,000 on Saturday (Jan 2), and buyback held at Rp2,143,000/gram, per Liputan6 and Okezone. The spread is Rp284,000 (about 11.7%)."
   },
   "antam": {
     "buybackPerGram": 2143000,
@@ -65,12 +65,12 @@
   },
   "others": {
     "galeri24": {
-      "sellPerGram": 2302000,
-      "buybackPerGram": 2167000
+      "sellPerGram": 2318000,
+      "buybackPerGram": 2181000
     },
     "ubs": {
-      "sellPerGram": 2324000,
-      "buybackPerGram": 2143000
+      "sellPerGram": 2341000,
+      "buybackPerGram": 2158000
     }
   },
   "history": [
@@ -401,6 +401,11 @@
     },
     {
       "date": "2027-01-01",
+      "sell1g": 2427000,
+      "buyback": 2143000
+    },
+    {
+      "date": "2027-01-02",
       "sell1g": 2427000,
       "buyback": 2143000
     }
