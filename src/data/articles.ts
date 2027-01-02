@@ -55,9 +55,108 @@ const TEAM = { id: 'Tim EmasKuy', en: 'EmasKuy Team' };
 
 export const ARTICLES: Article[] = [
   {
-    slug: 'gold-ends-2026-with-rebound-3576-antam-2427000',
+    slug: 'gold-holds-3575-iran-strikes-markets-closed-antam-2427000',
     category: 'market',
     featured: true,
+    title: {
+      id: 'Serangan ke Iran Saat Pasar Libur, Emas Bertahan di $3.575 dan Antam Stagnan Rp2.427.000',
+      en: 'Strikes on Iran Hit While Markets Are Shut; Gold Holds at $3,575 and Antam Stays at Rp2,427,000',
+    },
+    excerpt: {
+      id: 'AS dan Israel menyerang Iran pada Jumat malam waktu AS, saat pasar emas global masih libur. Emas spot bertahan sekitar $3.575 setelah rebound 1,5% di hari terakhir 2026, dan ujian sesungguhnya baru datang Senin. Antam 1 gram stagnan di Rp2.427.000, sementara Galeri24 dan UBS naik Rp16.000–Rp17.000.',
+      en: 'The US and Israel struck Iran on Friday evening US time, while global gold markets were still closed. Spot gold is holding near $3,575 after a 1.5% rebound on the last day of 2026, and the real test comes on Monday. Antam’s 1-gram bar is flat at Rp2,427,000, while Galeri24 and UBS rose Rp16,000–Rp17,000.',
+    },
+    sections: [
+      {
+        heading: { id: 'Serangan Datang Saat Pasar Tutup', en: 'Strikes Landed While Markets Were Shut' },
+        paragraphs: [
+          {
+            id: 'Pada Jumat malam waktu AS, Presiden Trump mengonfirmasi bahwa AS menyerang Iran dengan rudal, serangan udara dan drone. Militer Israel mengumumkan operasi bersama, lalu mendeteksi rudal yang diluncurkan dari Iran ke arah Israel. Trump juga memperingatkan bahwa jika Iran menyerang infrastruktur energi kawasan, energi dan infrastruktur Iran akan dihancurkan.',
+            en: 'On Friday evening US time, President Trump confirmed that the US struck Iran with missiles, air strikes and drones. The Israeli military announced a joint operation, then detected missiles launched from Iran toward Israel. Trump also warned that if Iran attacks regional energy infrastructure, Iran’s own energy and infrastructure would be destroyed.',
+          },
+          {
+            id: 'Waktunya penting. Pasar AS dan London libur Tahun Baru pada 1 Januari, lalu disusul akhir pekan. Karena itu emas spot belum sempat bereaksi dan bertahan sekitar $3.575,71, hampir sama dengan penutupan 31 Desember di kisaran $3.577–$3.578. Perdagangan reguler baru dibuka kembali Senin, 4 Januari.',
+            en: 'The timing matters. US and London markets were closed for New Year on Jan 1, followed by the weekend. So spot gold has not yet had a chance to react and is holding around $3,575.71, almost the same as the Dec 31 close in the $3,577–$3,578 area. Regular trading only resumes on Monday, Jan 4.',
+          },
+        ],
+      },
+      {
+        heading: { id: 'Aset Aman atau Tekanan Inflasi?', en: 'Safe Haven or Inflation Pressure?' },
+        paragraphs: [
+          {
+            id: 'Secara teori, konflik militer mendorong permintaan aset aman seperti emas. Tetapi serangan ke Iran juga menyangkut minyak. Brent terakhir ditutup $90,33 per barel pada 31 Desember, dan bursa ICE tutup pada 1 Januari. Jika minyak melonjak, inflasi AS bisa naik lagi, dan itu memberi Fed alasan untuk terus menaikkan suku bunga.',
+            en: 'In theory, military conflict lifts demand for safe havens like gold. But strikes on Iran also involve oil. Brent last settled at $90.33 a barrel on Dec 31, and ICE was closed on Jan 1. If oil jumps, US inflation could climb again, and that gives the Fed a reason to keep raising rates.',
+          },
+          {
+            id: 'Pasar sudah memperhitungkan Fed yang agresif. Suku bunga Fed kini 4,00%–4,25%, dan peluang kenaikan 25 bps pada Januari sekitar 85% serta Maret sekitar 65% menurut CME FedWatch. J.P. Morgan mencatat lonjakan harga energi dan kejutan inflasi sebagai risiko jangka pendek bagi emas, sehingga efek aset aman bisa tertahan oleh ekspektasi suku bunga.',
+            en: 'Markets already price an aggressive Fed. The Fed’s rate is now 4.00%–4.25%, and the odds of a 25 bp hike are about 85% for January and about 65% for March on CME FedWatch. J.P. Morgan lists an energy price spike and inflation surprises as near-term risks for gold, so the safe-haven effect could be capped by rate expectations.',
+          },
+        ],
+      },
+      {
+        heading: { id: 'Gambaran Besar dan Level Penting', en: 'The Big Picture and Key Levels' },
+        paragraphs: [
+          {
+            id: 'Emas turun sekitar 17,4% sepanjang 2026, penurunan tahunan terbesar sejak 2013, dan di $3.578 masih sekitar 36% di bawah rekor Januari $5.594,82. Rebound 1,5% di hari terakhir tahun lalu disebut sebagai pantulan teknis dari area terlemah sejak akhir November.',
+            en: 'Gold fell about 17.4% over 2026, its biggest annual decline since 2013, and at $3,578 it is still about 36% below January’s $5,594.82 record. The 1.5% rebound on the last day of the year was described as a technical bounce from the weakest area since late November.',
+          },
+          {
+            id: 'Untuk emas berjangka, support 20 sesi ada di $3.533,60 dan low satu tahun di $3.515,40 (20 November). Hambatan pertama adalah rata-rata 20 hari di $3.685, lalu resisten 20 sesi di $3.801,80, dekat rata-rata 50 hari $3.802,56. Setelah reaksi Senin, pemicu berikutnya adalah data tenaga kerja AS 8 Januari, CPI 13 Januari dan keputusan Fed 27 Januari.',
+            en: 'For gold futures, 20-session support is at $3,533.60 and the one-year low is $3,515.40 (Nov 20). The first resistance is the 20-day average at $3,685, then 20-session resistance at $3,801.80, near the 50-day average of $3,802.56. After Monday’s reaction, the next triggers are the US jobs report on Jan 8, CPI on Jan 13 and the Fed decision on Jan 27.',
+          },
+        ],
+      },
+      {
+        heading: { id: 'Antam Stagnan, Galeri24 dan UBS Naik', en: 'Antam Flat, Galeri24 and UBS Higher' },
+        paragraphs: [
+          {
+            id: 'Harga Antam 1 gram pada Sabtu, 2 Januari 2027, tidak berubah di Rp2.427.000, dan buyback tetap Rp2.143.000 per gram, menurut Liputan6 dan Okezone. Spread-nya Rp284.000, sekitar 11,7% dari harga jual. Pecahan 10 gram dijual Rp23.765.000 dan 100 gram Rp236.912.000, sementara 250 gram ke atas tercatat stok habis.',
+            en: 'Antam’s 1-gram price on Saturday, Jan 2, 2027, was unchanged at Rp2,427,000, and buyback held at Rp2,143,000 per gram, according to Liputan6 and Okezone. The spread is Rp284,000, about 11.7% of the selling price. The 10-gram bar sells for Rp23,765,000 and the 100-gram bar for Rp236,912,000, while 250 grams and above are listed as out of stock.',
+          },
+          {
+            id: 'Merek lain bergerak naik. Galeri24 1 gram naik Rp16.000 ke Rp2.318.000 dengan buyback naik Rp14.000 ke Rp2.181.000 (spread sekitar 5,9%). UBS naik Rp17.000 ke Rp2.341.000 dengan buyback naik Rp15.000 ke Rp2.158.000 (sekitar 7,8%). Selisih harga jual Antam dengan Galeri24 menyempit ke Rp109.000 dan dengan UBS ke Rp86.000 per gram.',
+            en: 'Other brands moved higher. Galeri24’s 1-gram bar rose Rp16,000 to Rp2,318,000 with buyback up Rp14,000 to Rp2,181,000 (a spread of about 5.9%). UBS rose Rp17,000 to Rp2,341,000 with buyback up Rp15,000 to Rp2,158,000 (about 7.8%). Antam’s price gap over Galeri24 narrowed to Rp109,000 and over UBS to Rp86,000 per gram.',
+          },
+        ],
+      },
+      {
+        heading: { id: 'Cara Menyikapi Pekan Depan', en: 'How to Approach the Week Ahead' },
+        paragraphs: [
+          {
+            id: 'Skenarionya dua arah. Jika konflik meluas dan menyentuh pasokan energi, emas bisa mendapat dorongan aset aman saat pasar dibuka, tetapi minyak yang lebih mahal juga memperkuat argumen Fed untuk menaikkan suku bunga. Jika ketegangan mereda cepat, fokus pasar kembali ke data tenaga kerja dan inflasi AS. Dalam jangka panjang, J.P. Morgan memproyeksikan emas $4.500 pada kuartal IV 2027, dengan rata-rata tahunan $4.100.',
+            en: 'The scenarios cut both ways. If the conflict widens and touches energy supply, gold could get a safe-haven lift when markets open, but pricier oil also strengthens the case for Fed hikes. If tensions ease quickly, the market’s focus returns to US jobs and inflation data. Longer term, J.P. Morgan projects gold at $4,500 in Q4 2027, averaging $4,100 for the year.',
+          },
+          {
+            id: 'Bagi penabung emas, berita geopolitik di akhir pekan bukan alasan untuk membeli sekaligus sebelum pasar bereaksi. Harga Antam biasanya baru menyesuaikan setelah harga global bergerak, dan spread sekitar 11,7% berarti emas fisik paling cocok untuk jangka panjang. Mencicil (DCA) dengan jumlah tetap tetap menjadi cara yang lebih tenang. Artikel ini analisis edukatif, bukan nasihat keuangan personal. Sesuaikan keputusan dengan tujuan dan profil risiko Anda.',
+            en: 'For gold savers, weekend geopolitical news is not a reason to buy in a lump sum before markets react. Antam’s price usually adjusts only after global prices move, and a spread of about 11.7% means physical gold suits the long term best. Buying in fixed instalments (DCA) remains a calmer approach. This article is educational analysis, not personal financial advice. Match decisions to your own goals and risk profile.',
+          },
+        ],
+      },
+    ],
+    pullQuote: {
+      id: 'Emas belum sempat bereaksi terhadap serangan ke Iran; Senin akan menunjukkan mana yang lebih kuat, aset aman atau Fed.',
+      en: 'Gold has not yet had a chance to react to the strikes on Iran; Monday will show which is stronger, the safe haven or the Fed.',
+    },
+    callout: 'compare',
+    image: withBase('/article-gold-iran-strikes-weekend.png'),
+    publishedAt: Date.parse('2027-01-02T02:55:00Z'),
+    readMinutes: 5,
+    author: TEAM,
+    sources: [
+      { title: 'Marketcalls: US-Israel strikes on Iran resume as Trump warns Tehran', url: 'https://www.marketcalls.in/commodities/us-israel-strikes-on-iran-resume-as-trump-warns-tehran.html' },
+      { title: 'JournalArta: Harga Emas Dunia Hari Ini Bertahan di US$3.575 per Ons', url: 'https://journalarta.com/news/2027/01/02/harga-emas-dunia-hari-ini-4/' },
+      { title: 'Trading Economics: Gold - Price - Chart - Historical Data - News', url: 'https://tradingeconomics.com/commodity/gold' },
+      { title: 'JournalArta: Harga Emas Dunia Catat Penurunan Tahunan Terburuk, Turun 17%', url: 'https://journalarta.com/news/2027/01/01/kenaikan-suku-bunga-the-fed-tekan-emas-berjangka-turun-3252-dari-puncak' },
+      { title: 'Kitco: Gold price will rise to $4,500/oz in 2027, silver will reach $56/oz as inflation cools and the Fed pauses – J.P. Morgan', url: 'https://www.kitco.com/news/article/2026-12-31/gold-price-will-rise-4500oz-2027-silver-will-reach-56oz-inflation-cools-and' },
+      { title: 'Admiral Markets: Gold Price Forecast January 2027: 4 Key Dates to Watch', url: 'https://admiralmarkets.com/analytics/traders-blog/gold-price-forecast-january-2027' },
+      { title: 'Liputan6: Harga Emas Antam 2 Januari 2027 Stabil, Simak Rincian di Sini', url: 'https://www.liputan6.com/bisnis/read/8363325/harga-emas-antam-2-januari-2027-stabil-simak-rincian-di-sini' },
+      { title: 'Okezone: Harga Emas Antam 2 Januari 2027, Ini Daftar Terbarunya', url: 'https://economy.okezone.com/read/2027/01/02/320/3263307/harga-emas-antam-2-januari-2027-ini-daftar-terbarunya' },
+      { title: 'Galeri 24: Harga emas hari ini', url: 'https://galeri24.co.id/harga-emas/' },
+    ],
+  },
+  {
+    slug: 'gold-ends-2026-with-rebound-3576-antam-2427000',
+    category: 'market',
     title: {
       id: 'Emas Tutup 2026 dengan Rebound ke $3.576, Antam Naik ke Rp2.427.000',
       en: 'Gold Ends 2026 With a Rebound to $3,576 as Antam Rises to Rp2,427,000',
